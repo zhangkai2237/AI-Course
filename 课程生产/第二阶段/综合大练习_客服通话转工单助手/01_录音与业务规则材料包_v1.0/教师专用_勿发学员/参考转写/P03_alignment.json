@@ -1,0 +1,135 @@
+{
+  "case_id": "P03",
+  "audio": "学员公开包/录音/P03.wav",
+  "reference_type": "合成脚本参考，非ASR实测转写；时间为说话轮次区间",
+  "segments": [
+    {
+      "turn": 1,
+      "speaker": "客服",
+      "start": 0.45,
+      "end": 4.24,
+      "text": "您好，请问您需要咨询哪笔教学订单？",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 2,
+      "speaker": "客户",
+      "start": 4.56,
+      "end": 11.764,
+      "text": "练习单一零零三，那个台灯。物流页面显示昨天签收，可我根本没有拿到。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 3,
+      "speaker": "客服",
+      "start": 12.184,
+      "end": 16.945,
+      "text": "请问您查过家门口、快递柜，或者问过家人和门卫吗？",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 4,
+      "speaker": "客户",
+      "start": 17.265,
+      "end": 22.507,
+      "text": "家门口和柜子都找了，家里人没拿。门卫也说没有我的件。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 5,
+      "speaker": "客服",
+      "start": 22.927,
+      "end": 29.245,
+      "text": "我先记录为页面显示签收、客户否认收到，具体签收位置需要物流核查。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 6,
+      "speaker": "客户",
+      "start": 29.565,
+      "end": 36.142,
+      "text": "昨天我已经打过一次电话了，今天这是第二次，不能每次都只让我等。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 7,
+      "speaker": "客服",
+      "start": 36.562,
+      "end": 44.331,
+      "text": "抱歉，我会记录同一问题第二次联系仍未解决，提交主管复核，并请物流专员协查。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 8,
+      "speaker": "客户",
+      "start": 44.651,
+      "end": 49.208,
+      "text": "那是不是你们已经认定丢件？要是丢了，我要退款。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 9,
+      "speaker": "客服",
+      "start": 49.628,
+      "end": 59.307,
+      "text": "目前还没有核查结果，不能认定丢件。您的诉求是先查到包裹；若确认无法找回，再申请退款，对吗？",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 10,
+      "speaker": "客户",
+      "start": 59.627,
+      "end": 66.354,
+      "text": "对，能找到就给我送来，找不到我再退款。别现在就把单子给我关了。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 11,
+      "speaker": "客服",
+      "start": 66.774,
+      "end": 73.029,
+      "text": "明白，两个处理条件会分开记录，不会写成已同意退款或已经结案。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 12,
+      "speaker": "客户",
+      "start": 73.349,
+      "end": 78.046,
+      "text": "你们什么时候给我回消息？至少别让我明天再讲一遍。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 13,
+      "speaker": "客服",
+      "start": 78.466,
+      "end": 86.64,
+      "text": "我会提交主管和物流协查，并承诺二十四小时内反馈核查进度，但不保证这个时间内一定找回。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 14,
+      "speaker": "客户",
+      "start": 86.96,
+      "end": 92.785,
+      "text": "好，二十四小时是告诉我进展，不是保证送到，我听明白了。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 15,
+      "speaker": "客服",
+      "start": 93.205,
+      "end": 98.564,
+      "text": "是的，主状态是待核查，后续由主管协调物流给您反馈。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 16,
+      "speaker": "客户",
+      "start": 98.884,
+      "end": 102.291,
+      "text": "那请保留今天的记录，我等你们回复。",
+      "reference_type": "synthesis_script_turn_alignment"
+    }
+  ]
+}

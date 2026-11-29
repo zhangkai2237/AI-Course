@@ -1,0 +1,135 @@
+{
+  "case_id": "H02",
+  "audio": "教师专用_勿发学员/隐藏录音/H02.wav",
+  "reference_type": "合成脚本参考，非ASR实测转写；时间为说话轮次区间",
+  "segments": [
+    {
+      "turn": 1,
+      "speaker": "客服",
+      "start": 0.45,
+      "end": 3.856,
+      "text": "您好，请问咨询哪一笔教学订单？",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 2,
+      "speaker": "客户",
+      "start": 4.176,
+      "end": 10.045,
+      "text": "练习单二零零二，那个厨房置物架，我想问退款怎么还没到账。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 3,
+      "speaker": "客服",
+      "start": 10.465,
+      "end": 13.706,
+      "text": "请问您看到的通知内容和金额是什么？",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 4,
+      "speaker": "客户",
+      "start": 14.026,
+      "end": 23.121,
+      "text": "页面写二十九块九，我以为都已经退了。等会儿，那是标价，我用了十元券，实付十九块九。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 5,
+      "speaker": "客服",
+      "start": 23.541,
+      "end": 31.667,
+      "text": "先记录您口述实付十九元九角，订单实际支付情况仍待核验。通知上写退款成功了吗？",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 6,
+      "speaker": "客户",
+      "start": 31.987,
+      "end": 40.978,
+      "text": "我念一下，写的是售后申请已受理，预计核验后反馈。没有写退款成功，是我刚才看快了。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 7,
+      "speaker": "客服",
+      "start": 41.398,
+      "end": 49.124,
+      "text": "明白，申请受理不能当成已批准或已打款。您现在是希望核查申请进度，对吗？",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 8,
+      "speaker": "客户",
+      "start": 49.444,
+      "end": 55.034,
+      "text": "对，问进度。我还没收到寄回地址，也没把置物架寄回去。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 9,
+      "speaker": "客服",
+      "start": 55.454,
+      "end": 63.645,
+      "text": "好的，记录未寄回、地址未收到。请补充订单页面和受理通知截图，售后核实当前流程。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 10,
+      "speaker": "客户",
+      "start": 63.965,
+      "end": 70.995,
+      "text": "截图等下发。你别把二十九块九记成退款金额，我实际说的是十九块九。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 11,
+      "speaker": "客服",
+      "start": 71.415,
+      "end": 78.389,
+      "text": "会保留金额纠正，十九元九角是客户陈述的实付，退款金额还没有审批结果。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 12,
+      "speaker": "客户",
+      "start": 78.709,
+      "end": 82.326,
+      "text": "那你能答应明天钱一定到吗？我有点急。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 13,
+      "speaker": "客服",
+      "start": 82.746,
+      "end": 89.602,
+      "text": "不能承诺明天到账。我可以承诺提交进度核查，在二十四小时内反馈进展。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 14,
+      "speaker": "客户",
+      "start": 89.922,
+      "end": 93.878,
+      "text": "好，反馈进展就行，别写已经退给我。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 15,
+      "speaker": "客服",
+      "start": 94.298,
+      "end": 100.169,
+      "text": "明白，待补截图并由售后核查，当前未确认退款批准和到账。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 16,
+      "speaker": "客户",
+      "start": 100.489,
+      "end": 103.042,
+      "text": "知道了，我现在去找截图。",
+      "reference_type": "synthesis_script_turn_alignment"
+    }
+  ]
+}

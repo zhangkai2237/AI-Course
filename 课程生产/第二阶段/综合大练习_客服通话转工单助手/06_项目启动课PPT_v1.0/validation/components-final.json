@@ -1,0 +1,53 @@
+{
+  "used_forms": [
+    "table"
+  ],
+  "form_total": 23,
+  "clusters": [
+    {
+      "slide": 3,
+      "pattern": "tile row",
+      "detail": "4 identical rects on an even pitch at y=2.15in",
+      "suggest": [
+        "scorecard",
+        "stat_row",
+        "columns"
+      ]
+    },
+    {
+      "slide": 9,
+      "pattern": "tile row",
+      "detail": "3 identical rects on an even pitch at y=2.14in",
+      "suggest": [
+        "scorecard",
+        "stat_row",
+        "columns"
+      ]
+    }
+  ],
+  "actionable": [
+    {
+      "slide": 3,
+      "pattern": "tile row",
+      "detail": "4 identical rects on an even pitch at y=2.15in",
+      "suggest": [
+        "scorecard",
+        "stat_row",
+        "columns"
+      ]
+    },
+    {
+      "slide": 9,
+      "pattern": "tile row",
+      "detail": "3 identical rects on an even pitch at y=2.14in",
+      "suggest": [
+        "scorecard",
+        "stat_row",
+        "columns"
+      ]
+    }
+  ],
+  "suppressed_by": [],
+  "inspected": true,
+  "why": ""
+}

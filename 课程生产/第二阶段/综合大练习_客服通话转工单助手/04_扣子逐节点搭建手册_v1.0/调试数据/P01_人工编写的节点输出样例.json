@@ -1,0 +1,77 @@
+{
+  "notice": "仅供检查接线和代码，不是模型实跑结果",
+  "facts": {
+    "order_id": "练习单1001",
+    "order_raw": "练习单一零零一",
+    "product": "透明玻璃杯两只装，客户称其中1只杯口缺损",
+    "problem": "客户反馈杯口缺一块，尚未通过图片核验",
+    "final_request": "申请退款，不换货",
+    "request_changes": [],
+    "customer_claims": [
+      "另一只看着没事，客户称均未使用"
+    ],
+    "agent_commitments": [
+      "收到破损和外包装照片后提交售后申请"
+    ],
+    "completed_actions": [],
+    "approved_results": [],
+    "missing_information": [
+      "破损和外包装照片",
+      "金额及退款条件待确认"
+    ],
+    "has_explicit_complaint": false,
+    "contact_count": 0,
+    "has_compensation_dispute": false,
+    "unresolved": true,
+    "evidence": [
+      {
+        "field": "order_id",
+        "speaker": "客户",
+        "quote": "练习单一零零一"
+      },
+      {
+        "field": "product",
+        "speaker": "客户",
+        "quote": "透明的那个，两只装"
+      },
+      {
+        "field": "problem",
+        "speaker": "客户",
+        "quote": "杯口这儿就缺了一块"
+      },
+      {
+        "field": "final_request",
+        "speaker": "客户",
+        "quote": "我就是想退款，别给我换一个啊"
+      },
+      {
+        "field": "agent_commitments",
+        "speaker": "客服",
+        "quote": "我可以帮您提交售后申请"
+      }
+    ]
+  },
+  "decision": {
+    "primary_category": "商品破损",
+    "secondary_categories": [],
+    "suggested_business_status": "待补充",
+    "suggested_owner": "售后专员",
+    "collaborators": [],
+    "pending_items": [
+      "破损和外包装照片",
+      "金额及退款条件待确认"
+    ],
+    "next_actions": [
+      "客户补充照片；售后核验后反馈处理条件"
+    ],
+    "deadline_text": "",
+    "rule_ids": [
+      "R01",
+      "R02",
+      "R04",
+      "R05",
+      "R13"
+    ],
+    "reason": "客户反馈杯口缺损并最终要求退款，照片尚未提交，客服只承诺提交申请。"
+  }
+}

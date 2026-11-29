@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-29",
+  "documents": [
+    {
+      "document": "01_独立实战启动课_教师讲义.docx",
+      "pages": 6,
+      "sha256": "a2c99c9ad258f676ffaba8d26f725fbd202234af21add29cd5cfd410e46cb2f4"
+    },
+    {
+      "document": "02_客服通话转工单助手_学员任务书.docx",
+      "pages": 3,
+      "sha256": "4093eca810a2ba91f2a4edbf3b96f379ec550466f923cb123f7a4d54d9a9f096"
+    },
+    {
+      "document": "03_岗位JD整理与分析工具_个人任务书.docx",
+      "pages": 2,
+      "sha256": "6abaf11e9b3422abbb29d45d00aeadd528ca8d91d5ca92307494ab0822c1f8f5"
+    }
+  ],
+  "student_package": "8段公开录音、两份任务书、规则；无参考转写、答案、隐藏录音、提示词或代码",
+  "visual_review": "已逐页检查中文、表格与分页；字体配置修正后复核，教师页2和页6局部调整后复核",
+  "page_count": 11
+}

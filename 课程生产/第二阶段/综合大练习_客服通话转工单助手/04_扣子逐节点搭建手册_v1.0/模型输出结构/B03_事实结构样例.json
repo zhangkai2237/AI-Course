@@ -1,0 +1,38 @@
+{
+  "facts": {
+    "order_id": "完整订单号，未知空字符串",
+    "order_raw": "原转写中的订单口述片段，未知空字符串",
+    "product": "商品与规格数量，未知空字符串",
+    "problem": "问题现象与未核验事项",
+    "final_request": "最终诉求及条件",
+    "request_changes": [
+      "关键改口，若无内容实际输出空数组"
+    ],
+    "customer_claims": [
+      "客户陈述，实际无内容时输出空数组"
+    ],
+    "agent_commitments": [
+      "客服承诺的未来动作，实际无内容时输出空数组"
+    ],
+    "completed_actions": [
+      "明确已经执行的动作，实际无内容时输出空数组"
+    ],
+    "approved_results": [
+      "明确归属的批准陈述，实际无依据时输出空数组"
+    ],
+    "missing_information": [
+      "缺失或待核实信息，实际无内容时输出空数组"
+    ],
+    "has_explicit_complaint": false,
+    "contact_count": 0,
+    "has_compensation_dispute": false,
+    "unresolved": true,
+    "evidence": [
+      {
+        "field": "problem",
+        "speaker": "无法确认",
+        "quote": "必须复制本次转写里的连续原话"
+      }
+    ]
+  }
+}

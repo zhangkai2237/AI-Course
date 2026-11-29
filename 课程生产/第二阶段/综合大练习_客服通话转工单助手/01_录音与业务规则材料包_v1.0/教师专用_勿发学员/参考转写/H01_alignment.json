@@ -1,0 +1,135 @@
+{
+  "case_id": "H01",
+  "audio": "教师专用_勿发学员/隐藏录音/H01.wav",
+  "reference_type": "合成脚本参考，非ASR实测转写；时间为说话轮次区间",
+  "segments": [
+    {
+      "turn": 1,
+      "speaker": "客服",
+      "start": 0.45,
+      "end": 6.24,
+      "text": "您好，简木生活教学平台客服，请说明需要处理的情况。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 2,
+      "speaker": "客户",
+      "start": 6.56,
+      "end": 11.987,
+      "text": "我买的餐盘碎了两个，先帮我换吧，订单练习单二零零一。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 3,
+      "speaker": "客服",
+      "start": 12.407,
+      "end": 16.223,
+      "text": "记录一下，您购买的商品和总数量是什么？",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 4,
+      "speaker": "客户",
+      "start": 16.543,
+      "end": 25.659,
+      "text": "白色陶瓷餐盘，四个装。等一下，我刚看清，不是碎两个，是一个碎了，另一个只是泡沫压着。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 5,
+      "speaker": "客服",
+      "start": 26.079,
+      "end": 32.999,
+      "text": "确认受影响数量是一个，总共四个，其他三个您暂时没有发现破损，对吗？",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 6,
+      "speaker": "客户",
+      "start": 33.319,
+      "end": 41.347,
+      "text": "对，就一个。订单号我也念错一位，最后不是一，是七，完整的是练习单二零零七。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 7,
+      "speaker": "客服",
+      "start": 41.767,
+      "end": 49.078,
+      "text": "好的，订单采用您最后确认的练习单二零零七，前面的号码保留为口头纠正记录。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 8,
+      "speaker": "客户",
+      "start": 49.398,
+      "end": 57.297,
+      "text": "我又想了下，换了还得等，我还是退款吧，不换了。不过剩下三个怎么处理要先问我。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 9,
+      "speaker": "客服",
+      "start": 57.717,
+      "end": 66.254,
+      "text": "确认最终是申请退款，不再申请换货；退回范围和剩余餐盘处理方式都需要核验后与您确认。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 10,
+      "speaker": "客户",
+      "start": 66.574,
+      "end": 73.267,
+      "text": "对，别直接写四个都坏了，也别自己决定退多少钱，我想先听方案。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 11,
+      "speaker": "客服",
+      "start": 73.687,
+      "end": 81.157,
+      "text": "明白，请补充破损餐盘、整套商品和包装照片，由售后确认处理范围和金额。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 12,
+      "speaker": "客户",
+      "start": 81.477,
+      "end": 87.479,
+      "text": "照片还没有发。现在只是留个申请，你没有说退款已经通过吧？",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 13,
+      "speaker": "客服",
+      "start": 87.899,
+      "end": 93.129,
+      "text": "没有，目前是待补照片的退款申请，不是已批准退款。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 14,
+      "speaker": "客户",
+      "start": 93.45,
+      "end": 98.531,
+      "text": "好，今天我补照片，你先按最后说的订单和数量写。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 15,
+      "speaker": "客服",
+      "start": 98.951,
+      "end": 104.806,
+      "text": "会记录客户最终纠正值、诉求变化和待核验事项，交售后专员。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 16,
+      "speaker": "客户",
+      "start": 105.126,
+      "end": 105.571,
+      "text": "可以。",
+      "reference_type": "synthesis_script_turn_alignment"
+    }
+  ]
+}

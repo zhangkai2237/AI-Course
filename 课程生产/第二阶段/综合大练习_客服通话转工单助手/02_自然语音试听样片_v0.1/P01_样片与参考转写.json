@@ -1,0 +1,161 @@
+{
+  "title": "P01杯体破损与退款申请｜自然对话试听",
+  "synthetic": true,
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "voices": {
+    "客服": "zh-CN-XiaoxiaoNeural",
+    "客户": "zh-CN-YunxiNeural"
+  },
+  "seconds": 102.694,
+  "sample_rate": 24000,
+  "channels": 1,
+  "rms": 2922.82,
+  "peak": 24367,
+  "clipped_ratio": 0.0,
+  "sha256": "511021521441a88e5d9c5aa5b9cb888613c4677c0127b6c702badbcede86027d",
+  "reference_type": "合成文本对应轮次时间，非独立ASR结果",
+  "segments": [
+    {
+      "turn": 1,
+      "speaker": "客服",
+      "text": "您好，简木生活客服。有什么可以帮您？",
+      "start": 0.25,
+      "end": 4.075,
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "turn": 2,
+      "speaker": "客户",
+      "text": "喂，你好。我今天收到你们那个玻璃杯，刚拆开，杯口这儿就缺了一块。我想退了。",
+      "start": 4.335,
+      "end": 11.507,
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "turn": 3,
+      "speaker": "客服",
+      "text": "啊，杯口有缺口，是吗？您先别用。我帮您登记一下，订单号方便看一下吗？",
+      "start": 11.687,
+      "end": 19.109,
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "turn": 4,
+      "speaker": "客户",
+      "text": "等一下啊，我找找。嗯，是练习单一零零一。透明的那个，两只装。",
+      "start": 19.459,
+      "end": 26.392,
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "turn": 5,
+      "speaker": "客服",
+      "text": "好的。那是两只都有问题，还是其中一只？",
+      "start": 26.602,
+      "end": 30.484,
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "turn": 6,
+      "speaker": "客户",
+      "text": "就一只，另一只看着没事。我都还没用呢，刚打开就这样。",
+      "start": 30.654,
+      "end": 35.319,
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "turn": 7,
+      "speaker": "客服",
+      "text": "明白了。麻烦您拍一下杯口那个缺口，再拍一下外包装，可以吗？",
+      "start": 35.549,
+      "end": 41.079,
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "turn": 8,
+      "speaker": "客户",
+      "text": "我还没拍，纸箱倒是留着。那我把照片发了，就能直接退款吧？",
+      "start": 41.299,
+      "end": 46.309,
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "turn": 9,
+      "speaker": "客服",
+      "text": "照片发来以后，我可以帮您提交售后申请。能不能退、具体怎么退，还得等售后核实，我这边现在不能直接确认。",
+      "start": 46.679,
+      "end": 57.117,
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "turn": 10,
+      "speaker": "客户",
+      "text": "哦，行。不过我就是想退款，别给我换一个啊。我不想再买这个了。",
+      "start": 57.357,
+      "end": 63.369,
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "turn": 11,
+      "speaker": "客服",
+      "text": "嗯，给您记退款，不换货。金额您现在方便看一下吗？",
+      "start": 63.549,
+      "end": 68.542,
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "turn": 12,
+      "speaker": "客户",
+      "text": "现在看不到了，我刚退出去了。晚上拍照片的时候，我一起看吧，先别填金额。",
+      "start": 68.792,
+      "end": 74.958,
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "turn": 13,
+      "speaker": "客服",
+      "text": "好，金额先记待确认。您晚上把破损和外包装的照片补上，我们收到以后再提交售后。",
+      "start": 75.168,
+      "end": 83.295,
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "turn": 14,
+      "speaker": "客户",
+      "text": "那我现在就是先补照片，然后等你们核实、回复，是这个意思吧？",
+      "start": 83.535,
+      "end": 88.754,
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "turn": 15,
+      "speaker": "客服",
+      "text": "对，目前还没有批准退款。等售后看完资料，再跟您确认退款金额和要不要寄回。",
+      "start": 88.974,
+      "end": 96.542,
+      "voice": "zh-CN-XiaoxiaoNeural"
+    },
+    {
+      "turn": 16,
+      "speaker": "客户",
+      "text": "行，那我知道了。我先去拍照。",
+      "start": 96.742,
+      "end": 99.695,
+      "voice": "zh-CN-YunxiNeural"
+    },
+    {
+      "turn": 17,
+      "speaker": "客服",
+      "text": "好的，给您添麻烦了，再见。",
+      "start": 99.875,
+      "end": 102.394,
+      "voice": "zh-CN-XiaoxiaoNeural"
+    }
+  ],
+  "notes": [
+    "仅此一段试听，未替换原12段正式材料",
+    "重新口语化改写，保留P01核心业务事实",
+    "不是人工录制或真人音色克隆",
+    "音色自然度由用户试听确认；未做独立ASR验收"
+  ]
+}

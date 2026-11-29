@@ -1,0 +1,135 @@
+{
+  "case_id": "P08",
+  "audio": "学员公开包/录音/P08.wav",
+  "reference_type": "合成脚本参考，非ASR实测转写；时间为说话轮次区间",
+  "segments": [
+    {
+      "turn": 1,
+      "speaker": "客服",
+      "start": 0.45,
+      "end": 3.92,
+      "text": "您好，请问今天要处理什么问题？",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 2,
+      "speaker": "客户",
+      "start": 4.24,
+      "end": 11.106,
+      "text": "我买的台灯送晚了，收到后灯罩还有裂纹，我要投诉，至少赔我五十块。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 3,
+      "speaker": "客服",
+      "start": 11.526,
+      "end": 16.591,
+      "text": "抱歉，先帮您记录。教学订单号和商品数量是什么？",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 4,
+      "speaker": "客户",
+      "start": 16.911,
+      "end": 23.221,
+      "text": "练习单一零零八，一个台灯。灯罩裂纹我拍了，但是照片还没传。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 5,
+      "speaker": "客服",
+      "start": 23.641,
+      "end": 29.794,
+      "text": "请问您现在主要想申请退换，还是先核实问题并反馈处理方案？",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 6,
+      "speaker": "客户",
+      "start": 30.114,
+      "end": 37.002,
+      "text": "先给我一个处理方案吧，退款还是换灯罩我没决定，但我要求赔五十块。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 7,
+      "speaker": "客服",
+      "start": 37.422,
+      "end": 44.237,
+      "text": "明白，售后方案待您确认，五十元是您的赔偿要求，目前不是已批准金额。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 8,
+      "speaker": "客户",
+      "start": 44.557,
+      "end": 50.422,
+      "text": "上个客服好像说过可以赔，你去看一下，别又说没这回事。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 9,
+      "speaker": "客服",
+      "start": 50.842,
+      "end": 59.64,
+      "text": "我这通电话无法查看历史记录，会把您提到的说法作为待核实信息交主管，不能直接确认已承诺赔偿。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 10,
+      "speaker": "客户",
+      "start": 59.96,
+      "end": 64.632,
+      "text": "我就要主管来处理。我觉得送晚和破损都得有个解释。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 11,
+      "speaker": "客服",
+      "start": 65.052,
+      "end": 73.019,
+      "text": "会提交售后主管复核，关联物流时效和商品破损两个事项，请您补照片，便于核验。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 12,
+      "speaker": "客户",
+      "start": 73.339,
+      "end": 78.128,
+      "text": "那你能不能现在口头答应五十块，省得我再说一次？",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 13,
+      "speaker": "客服",
+      "start": 78.548,
+      "end": 85.858,
+      "text": "我没有批准赔偿的权限，可以承诺如实提交您的五十元诉求，不能承诺一定赔付。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 14,
+      "speaker": "客户",
+      "start": 86.178,
+      "end": 92.247,
+      "text": "好，我等主管联系，照片我今天补。退还是换先别替我选。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 15,
+      "speaker": "客服",
+      "start": 92.667,
+      "end": 101.241,
+      "text": "明白，主处理人是售后主管，商品破损与物流问题协作核查，退换方案及赔偿结果都待确认。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 16,
+      "speaker": "客户",
+      "start": 101.561,
+      "end": 104.145,
+      "text": "请把投诉这件事也写进去。",
+      "reference_type": "synthesis_script_turn_alignment"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "case_id": "P07",
+  "audio": "学员公开包/录音/P07.wav",
+  "reference_type": "神经语音合成脚本参考，非独立ASR转写；时间为轮次区间",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "voices": {
+    "客服": "zh-CN-XiaoxiaoNeural",
+    "客户": "zh-CN-YunxiNeural"
+  },
+  "segments": [
+    {
+      "turn": 1,
+      "speaker": "客服",
+      "text": "您好，简木生活客服。",
+      "start": 0.25,
+      "end": 2.285,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 2,
+      "speaker": "客户",
+      "text": "我收到那个收纳篮，少一个把手。能不能补一个啊？我不想整个退回去。",
+      "start": 2.545,
+      "end": 8.525,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 3,
+      "speaker": "客服",
+      "text": "我先帮您登记，订单号方便提供一下吗？",
+      "start": 8.705,
+      "end": 11.888,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 4,
+      "speaker": "客户",
+      "text": "等下，我打开看。是练习单。",
+      "start": 12.238,
+      "end": 15.153,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 5,
+      "speaker": "客户",
+      "text": "[信号中断，未听清的内容不可恢复]",
+      "start": 15.363,
+      "end": 16.863,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 6,
+      "speaker": "客服",
+      "text": "喂，您刚才后面的数字断了，没听到。方便再说一遍吗？",
+      "start": 17.033,
+      "end": 22.111,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 7,
+      "speaker": "客户",
+      "text": "哎，页面又打不开了。数字我也记不住，等我找到截图再补给你吧。",
+      "start": 22.341,
+      "end": 28.497,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 8,
+      "speaker": "客服",
+      "text": "好，订单号先等您补。商品名称和缺的部件，您再描述一下。",
+      "start": 28.717,
+      "end": 34.405,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 9,
+      "speaker": "客户",
+      "text": "藤纹收纳篮，一个。应该两边都有把手，现在只有一边有，篮子本身还能用。",
+      "start": 34.775,
+      "end": 41.149,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 10,
+      "speaker": "客服",
+      "text": "明白，少一个把手。需要订单截图和商品照片，交售后看能不能单独补发。",
+      "start": 41.389,
+      "end": 48.89,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 11,
+      "speaker": "客户",
+      "text": "行，照片也一会儿发。我就是想补个把手，不想整件换来换去。",
+      "start": 49.07,
+      "end": 54.127,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 12,
+      "speaker": "客服",
+      "text": "好，按补发部件的诉求记。能不能补，还得售后确认，现在不能直接答应。",
+      "start": 54.377,
+      "end": 61.225,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 13,
+      "speaker": "客户",
+      "text": "那你先记着啊，我找到截图，还用不用再从头说一遍？",
+      "start": 61.435,
+      "end": 64.902,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 14,
+      "speaker": "客服",
+      "text": "不用从头说，关联这条记录补充就行。订单号没听清，我不会替您猜。",
+      "start": 65.142,
+      "end": 71.614,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 15,
+      "speaker": "客户",
+      "text": "嗯，地址金额这通也没说，后面需要再问我吧。",
+      "start": 71.834,
+      "end": 75.99,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 16,
+      "speaker": "客服",
+      "text": "好，先等订单和照片，交售后核查补发条件。",
+      "start": 76.191,
+      "end": 80.428,
+      "reference_type": "synthesis_script_turn_alignment"
+    }
+  ]
+}

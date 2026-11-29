@@ -1,0 +1,75 @@
+工作流A：录音转文字｜按本文件逐节点搭建
+
+建议命名：JM_Audio_To_Text_v1
+节点连接：A01开始 -> A02大模型语音识别 -> A03整理识别结果 -> A04结束
+本工作流不需要系统提示词、语音合成插件或自由聊天模型。
+
+【1. A01开始】
+
+输入参数：
+call_id  String 必填 通话编号，例如P01；仅关联，不是订单号。
+audio    File   必填 待识别音频；试运行时上传本包调试数据/P01.wav。
+
+使用File而不是把电脑路径写成String。扣子会把上传文件转换为可供下游访问的链接。该行为由官方文件解析示例说明，实际插件绑定仍须在你的工作区试运行确认。
+不要把“/Users/.../P01.wav”、file://路径、localhost链接或纯文件ID填进audio_url。云端插件无法据此读取本机文件。
+
+【2. A02大模型语音识别｜插件节点】
+
+在工作流画布添加“插件”节点，搜索“大模型语音识别”，核对官方发布者与工具说明，选择asr_llm工具。
+官方插件信息文档示例提供的结构为：
+必填输入：audio_url String。
+输出：code Number、data Object（其中text String）、msg String、log_id String。
+code=0才表示成功。插件不需要手写系统提示词。
+
+输入绑定：
+audio_url <- A01.audio（用变量选择器选择上传的File参数）
+
+官方示例允许File自动转换String链接；若类型提示标红，先核对实际节点试运行输入是否已是https文件链接，不能直接假定报错可忽略。如果当前工作区禁止这种绑定，可另建开始参数audio_url String，传入实际可访问且未过期的音频URL，或按后面的本地API替代路径接入。
+
+不要猜插件ID或tool_id。实际插件输出字段可能随版本调整，必须展开输出结构和本次运行原始结果核对。若看到包装在额外data层内的结果，以实际节点字段路径绑定，不能照抄API外层路径。
+
+插件异常设置建议：整体超时180秒、重试0次、异常中断。先关闭模拟集，确认调用的是实际识别服务。错误码以运行记录为准，不把失败返回当空白正常文本。
+这些是教学初始配置，不保证任何账号的额度和响应速度；开课前用P01真实试跑。
+
+【3. A03整理识别结果｜代码节点】
+
+语言Python。输入绑定：
+call_id String <- A01.call_id
+code    Number <- A02.code
+text    String <- A02.data.text
+msg     String <- A02.msg（若该版本没有msg，设固定空字符串）
+
+代码复制“代码节点/A03_整理识别结果.py”。
+输出配置：
+ok Boolean、call_id String、status String、transcript String、error_json String。
+
+code不为0、code缺失、文本为空，返回ok=false/status=asr_failed，transcript为空，不生成假工单。
+即使插件运行成功，只要内容为空仍视为失败。插件抛出异常或网络超时时，可能直接中断而不进入A03，需由本地后端处理平台错误。
+
+【4. A04结束】
+
+模式：返回变量。
+返回5个参数并引用A03同名输出：ok Boolean、call_id String、status String、transcript String、error_json String。
+不要自动润色、翻译或总结转写。原始ASR文本必须保留，人工纠错另存版本。
+
+【5. 试运行】
+
+call_id填P01；audio上传本包P01.wav。
+先检查A02真实返回code=0且data.text非空，再看A04.ok=true。
+逐项核对：订单号、数量、否定词、“不换货”“申请”“还没有批准”等是否被正确识别。
+接到B时，把A.transcript原样作为B.transcript，call_id原样传递。只有A.ok=true才调用B。
+本手册用A03代码返回ok，由调用方做成功/失败分支，所以A画布内不再增加选择器。如果你后续再建一个扣子总工作流去串接A/B，应在调用A之后加入选择器，条件为A.ok等于true；false分支只返回错误，不进入B。
+
+【6. 说话人和时间戳】
+
+本手册依据的asr_llm输出只有text，没有确认到说话人或分段时间戳。
+不要让模型给原话“编”分钟秒数。首版在网页展示全文与原话摘录，支持人工标记；speaker无法明确时标“无法确认”。
+如果后续必须精确跳转音频或可靠区分客服/客户，应另选明确支持分段时间和说话人分离的ASR服务，并保存真实segments。换服务后需要重新验证接口，不把教师合成脚本的时间戳当作ASR识别结果。
+
+【7. 本地后端替代路径】
+
+如果先用插件上传音频遇到文件传递问题，可以让本地后端调用官方语音识别API：
+POST https://api.coze.cn/v1/audio/transcriptions
+使用服务端Token；需createTranscription权限；按multipart上传音频二进制。官方请求示例的表单字段是file，说明表存在body命名，接入时以官方Playground/当前请求示例验证。
+判断API code=0，取data.text，再调用工作流B。这样可暂不调用工作流A，业务能力不变；两条ASR路径选其一，不要重复识别造成双重收费。
+该API文档列出WAV支持、单文件10MB以内、时长小于30分钟；不要把其限制直接套给所有第三方插件。调用会产生语音识别费用。

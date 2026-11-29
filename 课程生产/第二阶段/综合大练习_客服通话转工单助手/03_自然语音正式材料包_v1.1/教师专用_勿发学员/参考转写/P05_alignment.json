@@ -1,0 +1,140 @@
+{
+  "case_id": "P05",
+  "audio": "学员公开包/录音/P05.wav",
+  "reference_type": "神经语音合成脚本参考，非独立ASR转写；时间为轮次区间",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "voices": {
+    "客服": "zh-CN-XiaoxiaoNeural",
+    "客户": "zh-CN-YunxiNeural"
+  },
+  "segments": [
+    {
+      "turn": 1,
+      "speaker": "客服",
+      "text": "您好，简木生活客服，您说。",
+      "start": 0.25,
+      "end": 2.819,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 2,
+      "speaker": "客户",
+      "text": "我那个保温杯盖子裂了。唉，我本来想直接退了，来回弄太麻烦。",
+      "start": 3.079,
+      "end": 8.652,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 3,
+      "speaker": "客服",
+      "text": "先帮您记一下。订单号，还有买了几个，方便说一下吗？",
+      "start": 8.832,
+      "end": 13.716,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 4,
+      "speaker": "客户",
+      "text": "练习单一零零五，就买一个。杯身看着还好，盖子边上有条裂纹。",
+      "start": 14.066,
+      "end": 19.797,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 5,
+      "speaker": "客服",
+      "text": "这个位置您拍照了吗？",
+      "start": 20.007,
+      "end": 21.861,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 6,
+      "speaker": "客户",
+      "text": "拍了，刚才传了，手机上说上传成功。你那边能看到吧？",
+      "start": 22.031,
+      "end": 27.289,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 7,
+      "speaker": "客服",
+      "text": "我现在没法确认照片内容，先记您已经上传，后面让售后查看核实。",
+      "start": 27.519,
+      "end": 33.82,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 8,
+      "speaker": "客户",
+      "text": "其实这个颜色我挺喜欢的。要不还是换一个吧，同款完整的就行。",
+      "start": 34.04,
+      "end": 39.22,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 9,
+      "speaker": "客服",
+      "text": "那我确认一下，您现在改成换同款，不申请退款了，是吗？",
+      "start": 39.59,
+      "end": 44.473,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 10,
+      "speaker": "客户",
+      "text": "嗯，不退钱了，就换同款。别两个申请都给我开，回头又弄混。",
+      "start": 44.713,
+      "end": 50.249,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 11,
+      "speaker": "客服",
+      "text": "好的，按最后说的换货记，不会同时按退款办理。",
+      "start": 50.429,
+      "end": 54.666,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 12,
+      "speaker": "客户",
+      "text": "今天能给我发新的吗？我下周还想带出去用。",
+      "start": 54.916,
+      "end": 58.306,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 13,
+      "speaker": "客服",
+      "text": "得先看照片、核实换货条件。我可以帮您提交，但今天能不能发，我没法保证。",
+      "start": 58.516,
+      "end": 65.835,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 14,
+      "speaker": "客户",
+      "text": "行，先核实吧。缺什么再问我，别给我换别的型号就行。",
+      "start": 66.075,
+      "end": 70.982,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 15,
+      "speaker": "客服",
+      "text": "明白，换同款，资料交售后核查，有结果再跟您确认具体安排。",
+      "start": 71.202,
+      "end": 77.016,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 16,
+      "speaker": "客户",
+      "text": "好，就这样。",
+      "start": 77.216,
+      "end": 78.424,
+      "reference_type": "synthesis_script_turn_alignment"
+    }
+  ]
+}

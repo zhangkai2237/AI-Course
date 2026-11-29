@@ -1,0 +1,79 @@
+[
+  {
+    "name": "业务发散后收敛",
+    "shape": "scqa",
+    "roles": [
+      "context",
+      "problem",
+      "discussion",
+      "experience",
+      "comparison",
+      "conclusion",
+      "call-to-action"
+    ],
+    "audience_question": "怎样从真实工作找到一个可验证的首版机会？",
+    "objection": "怕老师先给解法，最后只是照着做。",
+    "closing_ask": "带着自己的范围、方案和验证安排启动项目。",
+    "evidence": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C10"
+    ]
+  },
+  {
+    "name": "任务委托先行",
+    "shape": "recommendation-first",
+    "roles": [
+      "conclusion",
+      "scope",
+      "evidence",
+      "method",
+      "roadmap"
+    ],
+    "audience_question": "我接到什么任务，最终需要交什么成品？",
+    "objection": "不知道课程项目要做到什么程度。",
+    "closing_ask": "按委托书完成本地产品并准备验收演示。",
+    "evidence": [
+      "C7",
+      "C8",
+      "C9",
+      "C10",
+      "C2",
+      "C3",
+      "C5",
+      "C6"
+    ]
+  },
+  {
+    "name": "录音体验开场",
+    "shape": "worked-example",
+    "roles": [
+      "case-study",
+      "experience",
+      "diagnosis",
+      "framework",
+      "conclusion"
+    ],
+    "audience_question": "听到电话以后，为何无法直接交给同事？",
+    "objection": "认为把录音转成文字已经足够。",
+    "closing_ask": "先完成一个可靠的交接记录再设计工具。",
+    "evidence": [
+      "C5",
+      "C3",
+      "C2",
+      "C4",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C10"
+    ]
+  }
+]

@@ -1,0 +1,92 @@
+{
+  "schema": "slide-maker-codex-visual-contract/v1",
+  "zones": [
+    {
+      "id": "p05_audio_prompt",
+      "slide": 5,
+      "subject": {
+        "text": "▶  播放 P01 录音"
+      },
+      "clear_of": [
+        {
+          "text": "先听，再整理。"
+        }
+      ],
+      "min_gap": 0.12
+    },
+    {
+      "id": "p07_scope_explanation",
+      "slide": 7,
+      "subject": {
+        "text": "选择理由：使用者明确、材料可准备、结果可检验。\n需要保留人工核对与后续处理。"
+      },
+      "clear_of": [
+        {
+          "rect": [
+            2.65,
+            2.02,
+            4.9,
+            1.52
+          ]
+        }
+      ],
+      "min_gap": 0.12
+    },
+    {
+      "id": "p08_screenshot_source",
+      "slide": 8,
+      "subject": {
+        "rect": [
+          0.2,
+          0.78,
+          9.6,
+          4.22
+        ]
+      },
+      "clear_of": [
+        {
+          "text": "界面来源：智齿科技官方帮助中心 · SLA 使用指南（点击查看）"
+        }
+      ],
+      "min_gap": 0.12
+    }
+  ],
+  "icons": [
+    {
+      "id": "p2_shop",
+      "slide": 2,
+      "build_token": "lucide:shopping-bag",
+      "meaning": "购物袋对应提出售后问题的消费者，与客户文字并列。"
+    },
+    {
+      "id": "p2_list",
+      "slide": 2,
+      "build_token": "lucide:list-ordered",
+      "meaning": "列表对应一线客服有序了解和记录事项的工作。"
+    },
+    {
+      "id": "p2_route",
+      "slide": 2,
+      "build_token": "lucide:route",
+      "meaning": "路径对应接手同事根据已有记录继续业务处理。"
+    },
+    {
+      "id": "p8_data",
+      "slide": 9,
+      "build_token": "lucide:database",
+      "meaning": "数据图标标记提供的录音和规则材料类别。"
+    },
+    {
+      "id": "p8_shield",
+      "slide": 9,
+      "build_token": "lucide:shield-check",
+      "meaning": "盾牌勾标记产品须提供的核对和确认能力。"
+    },
+    {
+      "id": "p8_search",
+      "slide": 9,
+      "build_token": "lucide:search",
+      "meaning": "放大镜标记交付后现场抽查和验证的要求。"
+    }
+  ]
+}

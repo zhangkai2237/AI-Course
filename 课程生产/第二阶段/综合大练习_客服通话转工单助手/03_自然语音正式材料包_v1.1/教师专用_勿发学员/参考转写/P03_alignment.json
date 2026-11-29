@@ -1,0 +1,140 @@
+{
+  "case_id": "P03",
+  "audio": "学员公开包/录音/P03.wav",
+  "reference_type": "神经语音合成脚本参考，非独立ASR转写；时间为轮次区间",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "voices": {
+    "客服": "zh-CN-XiaoxiaoNeural",
+    "客户": "zh-CN-YunxiNeural"
+  },
+  "segments": [
+    {
+      "turn": 1,
+      "speaker": "客服",
+      "text": "您好，简木生活客服，您说。",
+      "start": 0.25,
+      "end": 2.819,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 2,
+      "speaker": "客户",
+      "text": "我台灯还没收到呢，物流倒是写签收了。练习单一零零三，你帮我查查。",
+      "start": 3.079,
+      "end": 9.233,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 3,
+      "speaker": "客服",
+      "text": "您那边显示是什么时候签收的？家门口、快递柜这些地方找过了吗？",
+      "start": 9.413,
+      "end": 15.453,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 4,
+      "speaker": "客户",
+      "text": "写的昨天。门口没有，柜子也没有，家里没人拿，门卫我也问了。",
+      "start": 15.803,
+      "end": 21.343,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 5,
+      "speaker": "客服",
+      "text": "好的，您这边没有收到，具体送到哪里了，需要物流去核查。",
+      "start": 21.553,
+      "end": 26.584,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 6,
+      "speaker": "客户",
+      "text": "昨天我就打过电话了，今天第二次了。你们别又只让我等啊。",
+      "start": 26.754,
+      "end": 31.252,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 7,
+      "speaker": "客服",
+      "text": "实在不好意思。我给您提交主管跟进，也请物流专员一起查，保留这两次联系的情况。",
+      "start": 31.482,
+      "end": 39.076,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 8,
+      "speaker": "客户",
+      "text": "是不是弄丢了？真丢了就给我退钱，我不能一直等着吧。",
+      "start": 39.296,
+      "end": 43.682,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 9,
+      "speaker": "客服",
+      "text": "现在还没查清，不能直接认定丢了。您是希望先找，找不到再申请退款，是吗？",
+      "start": 44.052,
+      "end": 51.138,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 10,
+      "speaker": "客户",
+      "text": "对，能找到就给我送来，实在找不到再退。别现在就说处理完了。",
+      "start": 51.377,
+      "end": 56.854,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 11,
+      "speaker": "客服",
+      "text": "明白，先找包裹，没解决之前会继续跟进。",
+      "start": 57.034,
+      "end": 60.99,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 12,
+      "speaker": "客户",
+      "text": "那总得给我个回信吧，明天别又让我重新说一遍。",
+      "start": 61.24,
+      "end": 64.416,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 13,
+      "speaker": "客服",
+      "text": "我会提交主管和物流核查，二十四小时内给您反馈进度。不过找到、送到的时间，现在还不能保证。",
+      "start": 64.626,
+      "end": 73.736,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 14,
+      "speaker": "客户",
+      "text": "嗯，至少告诉我查到哪一步了。",
+      "start": 73.976,
+      "end": 76.912,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 15,
+      "speaker": "客服",
+      "text": "好的，先交主管协调物流，您说的这些情况我一起留在记录里。",
+      "start": 77.132,
+      "end": 82.656,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 16,
+      "speaker": "客户",
+      "text": "行，那我等你们回复。",
+      "start": 82.856,
+      "end": 85.314,
+      "reference_type": "synthesis_script_turn_alignment"
+    }
+  ]
+}

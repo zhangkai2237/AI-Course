@@ -1,0 +1,135 @@
+{
+  "case_id": "P06",
+  "audio": "学员公开包/录音/P06.wav",
+  "reference_type": "合成脚本参考，非ASR实测转写；时间为说话轮次区间",
+  "segments": [
+    {
+      "turn": 1,
+      "speaker": "客服",
+      "start": 0.45,
+      "end": 5.472,
+      "text": "您好，简木生活教学平台客服，请问有什么问题？",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 2,
+      "speaker": "客户",
+      "start": 5.792,
+      "end": 10.569,
+      "text": "我买的按键杯，按半天盖子都打不开，是不是坏了？",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 3,
+      "speaker": "客服",
+      "start": 10.989,
+      "end": 16.571,
+      "text": "先确认商品型号，请问是按键杯零一，还是旋拧杯零二？",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 4,
+      "speaker": "客户",
+      "start": 16.891,
+      "end": 24.149,
+      "text": "包装上写按键杯零一，我没有教学订单号在手边，现在主要想知道怎么开。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 5,
+      "speaker": "客服",
+      "start": 24.569,
+      "end": 31.975,
+      "text": "明白，本次先处理使用咨询，不办理售后申请。请问杯子已经装入热水了吗？",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 6,
+      "speaker": "客户",
+      "start": 32.295,
+      "end": 36.994,
+      "text": "还没有，就是空杯子。我怕按坏了，就没敢使劲。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 7,
+      "speaker": "客服",
+      "start": 37.414,
+      "end": 44.799,
+      "text": "根据本练习提供的按键杯零一使用说明，按键前需要先把侧面的锁扣拨到解锁位置。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 8,
+      "speaker": "客户",
+      "start": 45.119,
+      "end": 50.824,
+      "text": "我看见一个小拨片了，刚才它在锁住的那边。现在拨过去了。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 9,
+      "speaker": "客服",
+      "start": 51.244,
+      "end": 59.7,
+      "text": "请您按说明正常按一下开盖键，不要用工具撬开。如果仍打不开，再停止操作并反馈。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 10,
+      "speaker": "客户",
+      "start": 60.02,
+      "end": 66.2,
+      "text": "哦，现在打开了，就是这个锁扣的问题。能合上，也能再打开。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 11,
+      "speaker": "客服",
+      "start": 66.62,
+      "end": 72.469,
+      "text": "请确认现在使用问题已经解决，是否还有其他需要我们跟进的事项？",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 12,
+      "speaker": "客户",
+      "start": 72.789,
+      "end": 77.356,
+      "text": "没有了，不用退也不用换，我只是没看懂那个锁扣。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 13,
+      "speaker": "客服",
+      "start": 77.776,
+      "end": 86.079,
+      "text": "好的，记录为使用咨询，客户按说明解锁后确认恢复正常，无其他待办，供人工确认结案。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 14,
+      "speaker": "客户",
+      "start": 86.399,
+      "end": 90.559,
+      "text": "行，你别帮我发起退货申请，我还要用。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 15,
+      "speaker": "客服",
+      "start": 90.979,
+      "end": 98.908,
+      "text": "不会记录为退货申请。订单号本次未提供，对这次已解决的使用咨询不作为强制补充项。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 16,
+      "speaker": "客户",
+      "start": 99.228,
+      "end": 101.019,
+      "text": "谢谢，已经弄好了。",
+      "reference_type": "synthesis_script_turn_alignment"
+    }
+  ]
+}

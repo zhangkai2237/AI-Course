@@ -1,0 +1,217 @@
+{
+  "purpose": "中文课堂投屏：以电商售后业务发散机会，经过录音体验与比较后，明确本次项目范围并发布两项作业。",
+  "rubric_overlay": "teaching / instructional",
+  "lens": "design",
+  "reviewer": {
+    "origin": "isolated",
+    "identity": "deck_design_review",
+    "fresh_context": true
+  },
+  "pptx_sha256": "01198e1eb33817b0a7e5c28a29f37b04b14dec2645936259ba41950bf766a3df",
+  "coverage": {
+    "slides_opened": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "passes": [
+      "design lens (full deck)"
+    ],
+    "stats_block_seen": true,
+    "contract_card_seen": true
+  },
+  "plan_audit": {
+    "lens_b": {
+      "concept_landed": "carried: 封面提出一通电话的业务问题，第3页展开完整路径，第5页保留开放记录面，第7页以深绿中段明确选定范围，业务路径与交接的图像成立。",
+      "skeleton_rhythm": "kept — 角色列、蛇形流程、讨论问题、录音练习、比较表格与范围窗口依次切换；第2和第8页的三栏构成有目的的视觉回声。",
+      "wow": [
+        {
+          "slide": 7,
+          "landed": true,
+          "why": "中央工作段获得深色主体和更大面积，与两端业务环境形成范围对比，承担从讨论到正式委托的转折。"
+        }
+      ],
+      "signature_move": {
+        "verdict": "landed",
+        "why": "范围页把原先完整的业务观看方式变成一个可交付工作段，录音页的开放面又把填写权留给学生；这比预填工单或统一要点列表更贴合本课。",
+        "carried": [
+          {
+            "slide": 3,
+            "structural": true,
+            "note": "八个不同业务动作共同构成首轮讨论所需的完整蛇形路径。"
+          },
+          {
+            "slide": 5,
+            "structural": true,
+            "note": "左侧音频入口与右侧未预填的交接面构成体验任务，留白是学员独立组织信息的空间。"
+          },
+          {
+            "slide": 7,
+            "structural": true,
+            "note": "中间深绿宽区域成为课程产品范围，两端浅色区域明确前后业务环境。"
+          }
+        ],
+        "proof": "matches — 第3、7、8页保持所声明的路径、范围窗口和可读三栏内容。"
+      },
+      "memorable_one_thing": "把整条售后工作中的一段框出来，并留下一个由学员自己填写的交接面。",
+      "composition": {
+        "cover_archetype": "kept — 深色底上的左侧问题主标题明确，缩略图仍可辨认。",
+        "home_skeleton_plurality": "kept — 开放带状工作区作为基底，角色列和范围窗口提供变化，并未反复复制卡片网格。"
+      },
+      "register_interiors": "kept — 暖白地、深绿标题、小节标记、细线与页码贯穿普通内页，封面与结束页用同系深色收口。",
+      "money_slide": "第7页的深色中段是合理的范围转折；第8页的信息密度增加但仍可逐栏解释。",
+      "semantic_colour": "ledger kept — 深绿用于强调任务/选定范围，浅色承载背景业务，未用颜色虚构评分或结论。",
+      "type_tokens": "最终渲染实际正文约16pt、内页标题26pt、封面34pt，层次清楚；合同记录仍写15pt属于元数据小幅滞后，不影响像素可读性。",
+      "eye_path_misses": []
+    }
+  },
+  "probes": {
+    "per_slide": [
+      {
+        "slide": 1,
+        "first_read": "售后电话的大问题",
+        "takeaway_guess": "今晚先找值得做的工作。"
+      },
+      {
+        "slide": 2,
+        "first_read": "三个角色标题",
+        "takeaway_guess": "一次售后要让不同的人都能接下去。"
+      },
+      {
+        "slide": 3,
+        "first_read": "八个顺序框",
+        "takeaway_guess": "先看这件事从头到尾怎么处理。"
+      },
+      {
+        "slide": 4,
+        "first_read": "选环节、说具体",
+        "takeaway_guess": "大家要说出某个实际困难并找证据。"
+      },
+      {
+        "slide": 5,
+        "first_read": "P01录音入口与白色记录区",
+        "takeaway_guess": "听过之后自己整理，让别人接着办。"
+      },
+      {
+        "slide": 6,
+        "first_read": "五行比较标准",
+        "takeaway_guess": "选机会不能只看想法，还要有条件和检查方式。"
+      },
+      {
+        "slide": 7,
+        "first_read": "中央整理核对交接",
+        "takeaway_guess": "课程决定做通话结束以后的这一段。"
+      },
+      {
+        "slide": 8,
+        "first_read": "本地产品及三类要求",
+        "takeaway_guess": "要拿能运行、能修改和查询的东西来验收。"
+      },
+      {
+        "slide": 9,
+        "first_read": "JD三个任务框",
+        "takeaway_guess": "自己把岗位材料整理、比较并归纳依据。"
+      },
+      {
+        "slide": 10,
+        "first_read": "明确、提出、验证三行动",
+        "takeaway_guess": "先决定做什么，再安排一次具体尝试。"
+      }
+    ],
+    "hotspot_checks": [
+      {
+        "id": "p05_audio_prompt",
+        "slide": 5,
+        "pass": true,
+        "observed_pixels": "播放文字位于左深绿面板下部，与上方先听再整理间有明显垂直空白，没有重叠或越出面板。",
+        "result": "pass",
+        "observed": "播放文字位于左深绿面板下部，与上方先听再整理间有明显垂直空白，没有重叠或越出面板。"
+      },
+      {
+        "id": "p07_scope_explanation",
+        "slide": 7,
+        "pass": true,
+        "observed_pixels": "选择理由两行在范围窗口下方，窗口底边与说明首行之间保留一整段留白，说明与底部细线也分离。",
+        "result": "pass",
+        "observed": "选择理由两行在范围窗口下方，窗口底边与说明首行之间保留一整段留白，说明与底部细线也分离。"
+      }
+    ],
+    "icon_checks": [
+      {
+        "id": "p2_shop",
+        "slide": 2,
+        "pass": true,
+        "observed_pixels": "购物袋轮廓清晰放在客户标题上方，标签使它明确指向消费者。",
+        "result": "pass",
+        "observed": "购物袋轮廓清晰放在客户标题上方，标签使它明确指向消费者。"
+      },
+      {
+        "id": "p2_list",
+        "slide": 2,
+        "pass": true,
+        "observed_pixels": "编号列表放在一线客服标题上方，表达有序了解和记录事项；线宽与同页图标一致。",
+        "result": "pass",
+        "observed": "编号列表放在一线客服标题上方，表达有序了解和记录事项；线宽与同页图标一致。"
+      },
+      {
+        "id": "p2_route",
+        "slide": 2,
+        "pass": true,
+        "observed_pixels": "连续路径图标与接手同事并列，传达后续流转；没有被误用成状态数据。",
+        "result": "pass",
+        "observed": "连续路径图标与接手同事并列，传达后续流转；没有被误用成状态数据。"
+      },
+      {
+        "id": "p8_data",
+        "slide": 8,
+        "pass": true,
+        "observed_pixels": "数据库圆柱与材料标题并排，下方列出录音和规则，含义由标签直接确定。",
+        "result": "pass",
+        "observed": "数据库圆柱与材料标题并排，下方列出录音和规则，含义由标签直接确定。"
+      },
+      {
+        "id": "p8_shield",
+        "slide": 8,
+        "pass": true,
+        "observed_pixels": "盾牌勾与产品标题并排，下方人工核对确认能力相符，未代替文字要求。",
+        "result": "pass",
+        "observed": "盾牌勾与产品标题并排，下方人工核对确认能力相符，未代替文字要求。"
+      },
+      {
+        "id": "p8_search",
+        "slide": 8,
+        "pass": true,
+        "observed_pixels": "放大镜位于交付标题左侧，与现场抽查和检查主题相符，轮廓干净完整。",
+        "result": "pass",
+        "observed": "放大镜位于交付标题左侧，与现场抽查和检查主题相符，轮廓干净完整。"
+      }
+    ]
+  },
+  "verdict": "consent",
+  "ceiling": "若后续扩展这门课，可把学员实际提出的两个候选直接填进比较页，形成这次课堂自己的讨论痕迹。",
+  "summary": "页面适合课堂投屏，流程与范围图承担了业务理解和收敛的任务，静态页面也便于学员持续查看讨论问题。没有发现必须返工的布局、对比度或图形语义问题；第6页上方间距有小幅润色空间。",
+  "strengths": [
+    "前六页没有预先展示标准工单或实现步骤，开放记录面保持了练习空间。",
+    "完整业务流程与范围窗口使用统一视觉语言，能看出课堂从全局走向局部。",
+    "正文、标题与图标对比足够，10页中文没有缺字、溢出和底部碰撞。"
+  ],
+  "findings": [
+    {
+      "id": "s6-subtitle-table-proximity",
+      "slide": 6,
+      "severity": "minor",
+      "dimension": "proximity",
+      "issue": "比较页副标题下方紧接表格顶线，段落间距比其他内页略紧。",
+      "why": "不影响当前阅读，但标题区与讨论工具区分开一点会更从容。",
+      "fix": "如继续润色，将表格整体下移约0.10in，保持表格末行与底部细线仍有空隙。",
+      "fix_risk": "low"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+请仅从下面本次通话转写提取事实。
+通话编号仅用于关联，不能据此猜订单号：{{call_id}}
+
+<transcript>
+{{transcript}}
+</transcript>
+
+输出符合facts结构的JSON。保留未知项和原话证据，不作售后批准。

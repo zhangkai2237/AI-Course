@@ -1,0 +1,42 @@
+官方资料与核实边界
+核对日期：2026-11-29（北京时间）。以下均为扣子官方文档，参数仍需在授课账号试运行。
+
+1. 大模型语音识别工具的输入输出
+官方“批量查询插件信息”示例列出asr_llm、audio_url、code、data.text、msg和log_id。
+https://docs.coze.cn/developer_guides_batch_get_plugins_info
+本手册不使用示例中的插件ID，避免把示例资源当成账号里已授权的资源。
+
+2. File输入自动转换为下游URL
+官方“解析文件”例子展示开始节点File到插件String URL的转换；“文件上传”解释文件ID与File处理的关系。
+https://docs.coze.cn/tutorial_workflow_read_link
+https://docs.coze.cn/guides_file_upload_web
+这不是对所有工作区/插件版本都已实测的承诺，因此手册要求检查实际运行参数。
+
+3. 模型节点输入、变量引用、JSON输出及异常处理
+https://docs.coze.cn/guides_llm_node
+温度0.1、4096输出tokens、关闭技能和历史等是本项目的教学建议；不是平台统一默认值，也不保证所有模型有相同参数。
+
+4. 代码节点签名、输入输出、单函数及运行环境
+https://docs.coze.cn/guides_code_node
+本包使用单个async def main(args: Args) -> Output、args.params和Python标准库。代码已在本地用等价输入自测，尚未在Coze运行时执行。
+
+5. 开始/结束返回变量
+https://docs.coze.cn/guides_start_end_node
+复杂工单通过ticket_json字符串返回，减少外层嵌套类型配置问题。
+
+6. 插件节点的输出和错误模式
+https://docs.coze.cn/guides_plugin_node
+模拟集不能当真实识别结果。技术异常中断时，应由调用端识别平台错误。
+
+7. 本地后端直接调用ASR的替代方案
+https://docs.coze.cn/developer_guides_audio_transcriptions
+该API返回文本，不据此声称具有说话人分离与分段时间戳。表单字段说明与请求示例命名存在差异，接入时用官方Playground或当前示例核实。
+
+8. 费用
+https://docs.coze.cn/coze_pro_asr_tts_fee
+ASR插件和模型调用会产生消耗，按账户当前权益与账单核实；本手册不承诺免费额度。
+
+9. 已发布低代码工作流的调用
+https://docs.coze.cn/guides_publish_api
+https://docs.coze.cn/guides_use_workflow
+本包提供手工搭建步骤和接线规范，不提供未经验证的可导入DSL。没有创建或更改用户扣子账号中的任何应用。

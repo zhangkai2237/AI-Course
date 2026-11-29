@@ -1,0 +1,60 @@
+{
+  "audio_count": 8,
+  "excluded": [
+    "参考工单",
+    "参考转写",
+    "隐藏录音与答案",
+    "技术实现材料",
+    "教师讲义"
+  ],
+  "recordings": [
+    {
+      "case_id": "P01",
+      "file": "公开录音/P01.wav",
+      "seconds": 102.69,
+      "sha256": "49e364e14dd9d6f504a6aaba567a02f3128544e2b50d3ad1294d675e80c0ef80"
+    },
+    {
+      "case_id": "P02",
+      "file": "公开录音/P02.wav",
+      "seconds": 94.18,
+      "sha256": "ccd56d195b1e179767c46b6116e70eb1c5910f0f34804b3e49978ed454467e12"
+    },
+    {
+      "case_id": "P03",
+      "file": "公开录音/P03.wav",
+      "seconds": 85.49,
+      "sha256": "bec0cdbd04ccc82be1640dcc737de0013f4b4dd33e436080a4a0d519be7ceedb"
+    },
+    {
+      "case_id": "P04",
+      "file": "公开录音/P04.wav",
+      "seconds": 89.09,
+      "sha256": "4169ed4a256aaed8054b56df2803e89a26af31996bfa47e7c9a1947989609198"
+    },
+    {
+      "case_id": "P05",
+      "file": "公开录音/P05.wav",
+      "seconds": 78.6,
+      "sha256": "2bc81dcd5c43db82382ae24c17fe43229da65b0aa8d3bb97ebbcb7d171204171"
+    },
+    {
+      "case_id": "P06",
+      "file": "公开录音/P06.wav",
+      "seconds": 76.99,
+      "sha256": "a04d0e27b73d3fc8103460bd6484bde2a0aaa2a8bf5aaccfdbbbffaf37b4f442"
+    },
+    {
+      "case_id": "P07",
+      "file": "公开录音/P07.wav",
+      "seconds": 80.61,
+      "sha256": "0033f74e9fd57fc3fe6686d3084ad61322d0977ee89c3cd4137ddcef3bdbdc82"
+    },
+    {
+      "case_id": "P08",
+      "file": "公开录音/P08.wav",
+      "seconds": 81.05,
+      "sha256": "2e7df72f47c90290994896becfd535df9aaf27305b210c053e6b4ab69284ba1d"
+    }
+  ]
+}

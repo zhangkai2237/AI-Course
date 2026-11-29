@@ -1,0 +1,79 @@
+{
+  "call_id": "P01",
+  "transcript": "客服：您好，简木生活客服。有什么可以帮您？\n客户：喂，你好。我今天收到你们那个玻璃杯，刚拆开，杯口这儿就缺了一块。我想退了。\n客服：啊，杯口有缺口，是吗？您先别用。我帮您登记一下，订单号方便看一下吗？\n客户：等一下啊，我找找。嗯，是练习单一零零一。透明的那个，两只装。\n客服：好的。那是两只都有问题，还是其中一只？\n客户：就一只，另一只看着没事。我都还没用呢，刚打开就这样。\n客服：明白了。麻烦您拍一下杯口那个缺口，再拍一下外包装，可以吗？\n客户：我还没拍，纸箱倒是留着。那我把照片发了，就能直接退款吧？\n客服：照片发来以后，我可以帮您提交售后申请。能不能退、具体怎么退，还得等售后核实，我这边现在不能直接确认。\n客户：哦，行。不过我就是想退款，别给我换一个啊。我不想再买这个了。\n客服：嗯，给您记退款，不换货。金额您现在方便看一下吗？\n客户：现在看不到了，我刚退出去了。晚上拍照片的时候，我一起看吧，先别填金额。\n客服：好，金额先记待确认。您晚上把破损和外包装的照片补上，我们收到以后再提交售后。\n客户：那我现在就是先补照片，然后等你们核实、回复，是这个意思吧？\n客服：对，目前还没有批准退款。等售后看完资料，再跟您确认退款金额和要不要寄回。\n客户：行，那我知道了。我先去拍照。\n客服：好的，给您添麻烦了，再见。",
+  "rule_version": "1.0",
+  "facts": {
+    "order_id": "练习单1001",
+    "order_raw": "练习单一零零一",
+    "product": "透明玻璃杯两只装，客户称其中1只杯口缺损",
+    "problem": "客户反馈杯口缺一块，尚未通过图片核验",
+    "final_request": "申请退款，不换货",
+    "request_changes": [],
+    "customer_claims": [
+      "另一只看着没事，客户称均未使用"
+    ],
+    "agent_commitments": [
+      "收到破损和外包装照片后提交售后申请"
+    ],
+    "completed_actions": [],
+    "approved_results": [],
+    "missing_information": [
+      "破损和外包装照片",
+      "金额及退款条件待确认"
+    ],
+    "has_explicit_complaint": false,
+    "contact_count": 0,
+    "has_compensation_dispute": false,
+    "unresolved": true,
+    "evidence": [
+      {
+        "field": "order_id",
+        "speaker": "客户",
+        "quote": "练习单一零零一"
+      },
+      {
+        "field": "product",
+        "speaker": "客户",
+        "quote": "透明的那个，两只装"
+      },
+      {
+        "field": "problem",
+        "speaker": "客户",
+        "quote": "杯口这儿就缺了一块"
+      },
+      {
+        "field": "final_request",
+        "speaker": "客户",
+        "quote": "我就是想退款，别给我换一个啊"
+      },
+      {
+        "field": "agent_commitments",
+        "speaker": "客服",
+        "quote": "我可以帮您提交售后申请"
+      }
+    ]
+  },
+  "decision": {
+    "primary_category": "商品破损",
+    "secondary_categories": [],
+    "suggested_business_status": "待补充",
+    "suggested_owner": "售后专员",
+    "collaborators": [],
+    "pending_items": [
+      "破损和外包装照片",
+      "金额及退款条件待确认"
+    ],
+    "next_actions": [
+      "客户补充照片；售后核验后反馈处理条件"
+    ],
+    "deadline_text": "",
+    "rule_ids": [
+      "R01",
+      "R02",
+      "R04",
+      "R05",
+      "R13"
+    ],
+    "reason": "客户反馈杯口缺损并最终要求退款，照片尚未提交，客服只承诺提交申请。"
+  }
+}

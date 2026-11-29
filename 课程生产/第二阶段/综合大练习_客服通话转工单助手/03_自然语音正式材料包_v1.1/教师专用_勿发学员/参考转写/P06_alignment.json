@@ -1,0 +1,140 @@
+{
+  "case_id": "P06",
+  "audio": "学员公开包/录音/P06.wav",
+  "reference_type": "神经语音合成脚本参考，非独立ASR转写；时间为轮次区间",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "voices": {
+    "客服": "zh-CN-XiaoxiaoNeural",
+    "客户": "zh-CN-YunxiNeural"
+  },
+  "segments": [
+    {
+      "turn": 1,
+      "speaker": "客服",
+      "text": "您好，简木生活客服，有什么可以帮您？",
+      "start": 0.25,
+      "end": 3.539,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 2,
+      "speaker": "客户",
+      "text": "你们那个按键杯怎么打不开啊？我按好几下了，是不是坏的？",
+      "start": 3.799,
+      "end": 8.542,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 3,
+      "speaker": "客服",
+      "text": "您看一下包装，写的是按键杯零一，还是旋拧杯零二？",
+      "start": 8.722,
+      "end": 13.207,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 4,
+      "speaker": "客户",
+      "text": "按键杯零一。订单号我现在找不到，先告诉我怎么开就行。",
+      "start": 13.557,
+      "end": 18.424,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 5,
+      "speaker": "客服",
+      "text": "可以。杯子里装热水了吗，还是空的？",
+      "start": 18.634,
+      "end": 22.267,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 6,
+      "speaker": "客户",
+      "text": "空的，还没用。我怕按坏了，也没敢特别使劲。",
+      "start": 22.437,
+      "end": 26.837,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 7,
+      "speaker": "客服",
+      "text": "按这个型号的说明，侧面有个小锁扣，要先拨到解锁那边，您找找看。",
+      "start": 27.067,
+      "end": 32.955,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 8,
+      "speaker": "客户",
+      "text": "哦，有个小拨片。刚才在锁住那边，我现在拨过去了。",
+      "start": 33.175,
+      "end": 37.831,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 9,
+      "speaker": "客服",
+      "text": "嗯，再正常按一下开盖键试试，别拿工具撬。还打不开的话，就先停下来。",
+      "start": 38.201,
+      "end": 45.019,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 10,
+      "speaker": "客户",
+      "text": "开了，开了。原来是这个。我再试一下，关上也能再打开。",
+      "start": 45.259,
+      "end": 51.018,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 11,
+      "speaker": "客服",
+      "text": "那现在开合正常了，对吧？还有其他地方需要我们帮您看吗？",
+      "start": 51.198,
+      "end": 56.448,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 12,
+      "speaker": "客户",
+      "text": "没了。不退不换，我就是没看懂这个锁扣。",
+      "start": 56.698,
+      "end": 60.387,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 13,
+      "speaker": "客服",
+      "text": "好，那这次就是操作方法的问题，您按说明解锁以后已经恢复正常。",
+      "start": 60.597,
+      "end": 66.659,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 14,
+      "speaker": "客户",
+      "text": "对，别给我弄成退货，我还要用呢。",
+      "start": 66.899,
+      "end": 69.71,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 15,
+      "speaker": "客服",
+      "text": "不会的，记使用咨询。这次也不用为了找订单号再耽误您。",
+      "start": 69.93,
+      "end": 75.434,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 16,
+      "speaker": "客户",
+      "text": "行，谢谢啊。",
+      "start": 75.634,
+      "end": 76.812,
+      "reference_type": "synthesis_script_turn_alignment"
+    }
+  ]
+}

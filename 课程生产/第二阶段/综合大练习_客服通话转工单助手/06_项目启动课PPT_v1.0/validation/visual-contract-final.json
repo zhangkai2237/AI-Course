@@ -1,0 +1,115 @@
+{
+  "schema": "slide-maker-codex-visual-contract-result/v1",
+  "pptx": "课程生产/第二阶段/综合大练习_客服通话转工单助手/06_项目启动课PPT_v1.0/电商售后业务提效与实战项目发布.pptx",
+  "pptx_sha256": "01198e1eb33817b0a7e5c28a29f37b04b14dec2645936259ba41950bf766a3df",
+  "manifest": "课程生产/第二阶段/综合大练习_客服通话转工单助手/06_项目启动课PPT_v1.0/visual-contract.json",
+  "manifest_sha256": "b4b13ad7f4f4a46a692048ac43c8f5f7262371c40242cd0b6869812bb9742d74",
+  "passed": true,
+  "zones": [
+    {
+      "id": "p05_audio_prompt",
+      "slide": 5,
+      "pass": true,
+      "checks": [
+        {
+          "pass": true,
+          "subject": [
+            0.74,
+            3.97,
+            2.8,
+            0.35
+          ],
+          "against": [
+            0.74,
+            3.02,
+            2.9,
+            0.58
+          ],
+          "horizontal_gap": 0.0,
+          "vertical_gap": 0.37,
+          "distance": 0.37,
+          "required_gap": 0.12
+        }
+      ],
+      "crop": "课程生产/第二阶段/综合大练习_客服通话转工单助手/06_项目启动课PPT_v1.0/validation/crops/p05_audio_prompt.png"
+    },
+    {
+      "id": "p07_scope_explanation",
+      "slide": 7,
+      "pass": true,
+      "checks": [
+        {
+          "pass": true,
+          "subject": [
+            0.58,
+            3.99,
+            8.9,
+            0.8
+          ],
+          "against": [
+            2.65,
+            2.02,
+            4.9,
+            1.52
+          ],
+          "horizontal_gap": 0.0,
+          "vertical_gap": 0.45,
+          "distance": 0.45,
+          "required_gap": 0.12
+        }
+      ],
+      "crop": "课程生产/第二阶段/综合大练习_客服通话转工单助手/06_项目启动课PPT_v1.0/validation/crops/p07_scope_explanation.png"
+    }
+  ],
+  "icons": [
+    {
+      "id": "p2_shop",
+      "slide": 2,
+      "pass": true,
+      "meaning": "购物袋对应提出售后问题的消费者，与客户文字并列。",
+      "build_token": "lucide:shopping-bag",
+      "reasons": []
+    },
+    {
+      "id": "p2_list",
+      "slide": 2,
+      "pass": true,
+      "meaning": "列表对应一线客服有序了解和记录事项的工作。",
+      "build_token": "lucide:list-ordered",
+      "reasons": []
+    },
+    {
+      "id": "p2_route",
+      "slide": 2,
+      "pass": true,
+      "meaning": "路径对应接手同事根据已有记录继续业务处理。",
+      "build_token": "lucide:route",
+      "reasons": []
+    },
+    {
+      "id": "p8_data",
+      "slide": 8,
+      "pass": true,
+      "meaning": "数据图标标记提供的录音和规则材料类别。",
+      "build_token": "lucide:database",
+      "reasons": []
+    },
+    {
+      "id": "p8_shield",
+      "slide": 8,
+      "pass": true,
+      "meaning": "盾牌勾标记产品须提供的核对和确认能力。",
+      "build_token": "lucide:shield-check",
+      "reasons": []
+    },
+    {
+      "id": "p8_search",
+      "slide": 8,
+      "pass": true,
+      "meaning": "放大镜标记交付后现场抽查和验证的要求。",
+      "build_token": "lucide:search",
+      "reasons": []
+    }
+  ],
+  "errors": []
+}

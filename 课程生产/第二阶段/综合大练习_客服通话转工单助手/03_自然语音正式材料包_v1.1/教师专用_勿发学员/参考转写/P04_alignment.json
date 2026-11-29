@@ -1,0 +1,140 @@
+{
+  "case_id": "P04",
+  "audio": "学员公开包/录音/P04.wav",
+  "reference_type": "神经语音合成脚本参考，非独立ASR转写；时间为轮次区间",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "voices": {
+    "客服": "zh-CN-XiaoxiaoNeural",
+    "客户": "zh-CN-YunxiNeural"
+  },
+  "segments": [
+    {
+      "turn": 1,
+      "speaker": "客服",
+      "text": "您好，简木生活客服。请问需要什么帮助？",
+      "start": 0.25,
+      "end": 4.42,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 2,
+      "speaker": "客户",
+      "text": "我那个桌面置物架买大了，往桌上一放太挤。我想退，不是坏了啊，就是不合适。",
+      "start": 4.68,
+      "end": 11.488,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 3,
+      "speaker": "客服",
+      "text": "好的，订单号是多少？收到以后有组装使用过吗？",
+      "start": 11.668,
+      "end": 16.414,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 4,
+      "speaker": "客户",
+      "text": "练习单一零零四。昨天收到的，只拆开比了一下，没装，也没用，包装都还在。",
+      "start": 16.764,
+      "end": 23.831,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 5,
+      "speaker": "客服",
+      "text": "嗯，尺寸不合适，想申请退货退款，对吧？",
+      "start": 24.041,
+      "end": 28.007,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 6,
+      "speaker": "客户",
+      "text": "对。但塑料袋拆了，这种还能退吗？我怕你们说包装不完整。",
+      "start": 28.177,
+      "end": 34.244,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 7,
+      "speaker": "客服",
+      "text": "要看一下商品和包装的具体情况，得售后确认，我现在不能直接答应能退。",
+      "start": 34.474,
+      "end": 41.029,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 8,
+      "speaker": "客户",
+      "text": "那帮我申请看看吧。还有寄回去的运费，谁出啊？",
+      "start": 41.249,
+      "end": 45.338,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 9,
+      "speaker": "客服",
+      "text": "我一起记上。麻烦补一下商品和包装照片，还有订单页面，运费也等售后看完再确认。",
+      "start": 45.708,
+      "end": 53.616,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 10,
+      "speaker": "客户",
+      "text": "照片还没拍。要是同意退，钱今天能回来吗？",
+      "start": 53.856,
+      "end": 57.81,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 11,
+      "speaker": "客服",
+      "text": "现在还没审批，后面可能还有寄回核验，今天到账我没法保证。您先别往没确认的地址寄。",
+      "start": 57.99,
+      "end": 66.041,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 12,
+      "speaker": "客户",
+      "text": "哦，那我先不寄了。你们把流程和地址确认好，再告诉我。",
+      "start": 66.291,
+      "end": 71.063,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 13,
+      "speaker": "客服",
+      "text": "好，先等您补照片，再核验能不能退、运费怎么处理，还有后续寄回流程。",
+      "start": 71.273,
+      "end": 77.834,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 14,
+      "speaker": "客户",
+      "text": "金额也先别填，我用了券，付了多少现在没记住。",
+      "start": 78.074,
+      "end": 82.269,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 15,
+      "speaker": "客服",
+      "text": "行，实付金额等您看订单确认，不直接按标价写。",
+      "start": 82.489,
+      "end": 87.135,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 16,
+      "speaker": "客户",
+      "text": "好，我等会儿找一下。",
+      "start": 87.335,
+      "end": 88.906,
+      "reference_type": "synthesis_script_turn_alignment"
+    }
+  ]
+}

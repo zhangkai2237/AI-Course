@@ -1,0 +1,140 @@
+{
+  "case_id": "H03",
+  "audio": "教师专用_勿发学员/隐藏录音/H03.wav",
+  "reference_type": "神经语音合成脚本参考，非独立ASR转写；时间为轮次区间",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "voices": {
+    "客服": "zh-CN-XiaoxiaoNeural",
+    "客户": "zh-CN-YunxiNeural"
+  },
+  "segments": [
+    {
+      "turn": 1,
+      "speaker": "客服",
+      "text": "您好，简木生活客服。",
+      "start": 0.25,
+      "end": 2.285,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 2,
+      "speaker": "客户",
+      "text": "我收纳架少了一箱。不是箱子里少东西啊，是两个包裹才到一个。",
+      "start": 2.545,
+      "end": 7.532,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 3,
+      "speaker": "客服",
+      "text": "订单号是多少？已经收到的那箱是什么？",
+      "start": 7.712,
+      "end": 11.305,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 4,
+      "speaker": "客户",
+      "text": "练习单二零零三，一套组合收纳架。两个物流号，配件箱收到了，框架那箱没有。",
+      "start": 11.655,
+      "end": 18.783,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 5,
+      "speaker": "客服",
+      "text": "配件箱里面目前没有发现缺东西，就是另外一箱还没到，是吧？",
+      "start": 18.993,
+      "end": 24.285,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 6,
+      "speaker": "客户",
+      "text": "对，不是漏发配件，也没说坏了。框架箱那个物流好像不动了。",
+      "start": 24.455,
+      "end": 30.228,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 7,
+      "speaker": "客服",
+      "text": "它现在显示什么状态，签收了吗？",
+      "start": 30.458,
+      "end": 33.136,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 8,
+      "speaker": "客户",
+      "text": "没签收，显示运输中，停那儿两天了。我也不知道到底在哪。",
+      "start": 33.356,
+      "end": 38.809,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 9,
+      "speaker": "客服",
+      "text": "好，先按另一包未到交物流核查，现在还不能说是漏发或者丢件。",
+      "start": 39.179,
+      "end": 44.739,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 10,
+      "speaker": "客户",
+      "text": "你先催一下吧。能送来我就用，真送不了了，再跟我商量整套退。",
+      "start": 44.98,
+      "end": 50.54,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 11,
+      "speaker": "客服",
+      "text": "明白，先催查、安排送达，确实送不了再商量退货。",
+      "start": 50.72,
+      "end": 55.616,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 12,
+      "speaker": "客户",
+      "text": "对，别现在就取消。我能发两个物流号的截图给你。",
+      "start": 55.866,
+      "end": 59.85,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 13,
+      "speaker": "客服",
+      "text": "好，截图也补过来。我把已经收到和还没收到的分开记，交物流查。",
+      "start": 60.06,
+      "end": 66.261,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 14,
+      "speaker": "客户",
+      "text": "下班发吧，现在还没发。明天能不能到也先别保证，查清楚再说。",
+      "start": 66.501,
+      "end": 72.443,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 15,
+      "speaker": "客服",
+      "text": "嗯，现在不承诺送达时间，有核查结果再跟您确认。",
+      "start": 72.663,
+      "end": 77.351,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 16,
+      "speaker": "客户",
+      "text": "行，先查那一箱。",
+      "start": 77.551,
+      "end": 79.352,
+      "reference_type": "synthesis_script_turn_alignment"
+    }
+  ]
+}

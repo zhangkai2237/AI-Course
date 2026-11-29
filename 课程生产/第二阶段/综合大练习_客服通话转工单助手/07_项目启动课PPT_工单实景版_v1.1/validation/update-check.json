@@ -1,0 +1,18 @@
+{
+  "slides": 11,
+  "notes": 11,
+  "inserted_page": 8,
+  "source_image_embedded_unchanged": true,
+  "source_image_sha256": "9957316818863c730850403ff3588ab9a3ea99b1fc17105ae7c8b6b18f7ca9b1",
+  "first_7_pages_pixel_identical": {
+    "1": true,
+    "2": true,
+    "3": true,
+    "4": true,
+    "5": true,
+    "6": true,
+    "7": true
+  },
+  "original_preserved": true,
+  "pptx_sha256": "1c7cdedb4435df80ab74326ce2b2ef9e3e3c5aa7c75e4bc7f3e133c514ec9dd0"
+}

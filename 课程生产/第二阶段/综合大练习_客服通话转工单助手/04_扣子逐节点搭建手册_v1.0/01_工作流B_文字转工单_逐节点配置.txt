@@ -1,0 +1,143 @@
+工作流B：文字转工单｜按本文件逐节点搭建
+
+【0. 创建】
+打开扣子的可视化“低代码工作流”入口，新建普通Workflow（不是Chatflow）。当前入口可能位于扣子编程的低代码项目/旧版入口；以账号实际可见入口为准。
+建议命名：JM_Call_To_Ticket_v1
+描述：从本次通话转写提取事实，依据简木生活教学规则v1.0生成待人工复核工单。
+
+节点按下面顺序连接；名称建议保持一致，后文用它们表示引用关系：
+B01开始 -> B02准备输入与规则 -> B03提取事实 -> B04应用规则 -> B05校验并组装 -> B06结束
+
+注意：“B01.call_id”是说明中的来源，不是在固定值框填写这串文字。变量值要通过扣子的变量选择器点选前置节点字段。提示词里的{{call_id}}引用的是当前模型节点输入区域声明的变量。
+
+【1. B01开始｜输入参数】
+
+call_id     String  必填  通话编号，例如P01，仅用于关联；不是订单号
+transcript  String  必填  本次转写文本；可以是ASR结果或人工纠正后的文本
+
+删除或不使用默认input，避免和transcript混用。开始节点不接收rules_text，也不由前端传入“业务规则”，防止误改规则版本。
+先在试运行面板手工填写call_id=P01，transcript粘贴调试数据/P01_转写参考.txt。
+
+【2. B02准备输入与规则｜代码节点】
+
+语言：Python。
+输入绑定：
+call_id     String <- B01开始.call_id
+transcript  String <- B01开始.transcript
+
+代码：完整复制“代码节点/B02_准备输入与规则.py”。保留单个async def main，不添加本地文件读取代码，不在扣子里运行import本项目文件。
+
+输出手动配置如下，名字和类型必须一致：
+call_id       String
+transcript    String
+rule_version  String
+rules_text    String
+
+异常处理：中断流程；重试0次。代码只校验输入并返回固定规则，不访问网络。
+空文本、通话编号为空、超过20000字符，明确报错；不截断录音转写，因为末尾可能有诉求改口。20000是本教学实现的保护值，不是扣子平台上限。
+规则完整内置代码，不需要同时上传知识库。修改业务规则时，要同步代码常量、版本号、B05允许版本与测试材料。
+
+【3. B03提取事实｜大模型节点】
+
+输入绑定：
+call_id     String <- B02.call_id
+transcript  String <- B02.transcript
+
+模型设置（本项目建议，非平台强制值）：
+选择当前账号可用、支持中文指令和JSON输出的文本模型，记录完整模型名和版本。
+若支持生成随机性/temperature，先设0.1；两个模型节点保持同一版本便于对比。
+最大输出长度先设4096 tokens（若该模型允许）；截断时再调整，不用续写拼接JSON。
+关闭会话历史、流式输出、联网与技能；本节点只做明确提取。
+整体超时先设180秒，重试0次，异常中断。模型额度、速度和可选参数须在授课账号实测。
+
+系统提示词：复制“提示词/01_提取事实_系统提示词.txt”。
+用户提示词：复制“提示词/02_提取事实_用户提示词.txt”。
+
+输出格式选择JSON。
+在输出结构区域导入“模型输出结构/B03_事实结构样例.json”。根输出参数名为facts，类型Object。
+导入后逐一检查：
+order_id/order_raw/product/problem/final_request：String。
+request_changes/customer_claims/agent_commitments/completed_actions/approved_results/missing_information：Array<String>。
+has_explicit_complaint/has_compensation_dispute/unresolved：Boolean。
+contact_count：Integer（未知为0；不要String或浮点Number）。
+evidence：Array<Object>；对象内field/speaker/quote均为String。
+如果界面未正确推断数组、整数类型，手动调整。结构样例的占位内容只是类型说明，不能当成本次事实。
+
+本项目用空字符串表达未知文本，[]表达空列表，避免结构样例导入时null的类型不明确。与旧教师答案中的null语义等价。
+
+【4. B04应用规则｜大模型节点】
+
+输入绑定：
+transcript    String <- B02.transcript
+rule_version  String <- B02.rule_version
+rules_text    String <- B02.rules_text
+facts         Object <- B03.facts（只选facts字段，不是整个节点输出）
+
+模型、随机性、输出长度、超时、历史、流式和技能设置与B03一致。
+系统提示词：复制“提示词/03_应用规则_系统提示词.txt”。
+用户提示词：复制“提示词/04_应用规则_用户提示词.txt”。
+
+输出格式JSON，导入“模型输出结构/B04_分流结构样例.json”。根输出decision，类型Object。
+字段类型：
+primary_category/suggested_business_status/suggested_owner/deadline_text/reason：String。
+secondary_categories/collaborators/pending_items/next_actions/rule_ids：Array<String>。
+
+分类枚举：商品破损、错发/少件、物流异常、非质量退货、使用咨询、售后进度、待确认。
+建议业务状态：待补充、待核查、待跟进、已结案。
+主负责人：售后专员、物流专员、售后主管、一线客服、待确认。
+协作方只能用上述明确业务角色，不含待确认。
+
+不要让B04重新生成订单、商品和诉求字段；事实只从B03保留，减少两次生成相互覆盖。
+
+【5. B05校验并组装｜代码节点】
+
+语言Python。
+输入绑定：
+call_id       String <- B02.call_id
+transcript    String <- B02.transcript
+rule_version  String <- B02.rule_version
+facts         Object <- B03.facts
+decision      Object <- B04.decision
+
+代码：复制“代码节点/B05_校验并组装工单.py”。
+输出必须逐项配置：
+ok             Boolean
+call_id        String
+status         String
+transcript     String
+ticket_json    String
+warnings_json  String
+error_json     String
+
+异常处理：中断流程；重试0次。代码能够处理可预期的内容校验错误，返回ok=false；未预期的运行异常仍交工作流错误机制处理。
+
+这段代码检查：
+字段类型和必要字段；证据引文能否在输入中找到；重要字段是否有证据；分类与状态枚举；规则编号；结案是否与未解决/待补事项冲突。
+按R10对已有升级信号建议主管；合并前后节点的待补事项；将draft_status和needs_human_review固定为“待复核”和true。
+它不能证明引文真的支持结论，不能证明说话人正确，也不能证明退款已经发生。即使ok=true，仍须人工确认。
+
+【6. B06结束｜返回变量】
+
+选择“返回变量”，不要选择返回文本，不要再接一个总结模型改写结果。
+配置7个返回参数，分别绑定B05的同名输出：
+ok Boolean、call_id String、status String、transcript String、ticket_json String、warnings_json String、error_json String。
+
+ticket_json/warnings_json/error_json是JSON字符串。前端使用JSON.parse解析一次。外层工作流API若还返回一个data字符串，则先按该API的响应协议解析外层，再解析这三个业务字段，不要把两层混为一谈。
+
+这样设计是为了让结束节点避免携带过深的嵌套Object，也便于本地网页记录完整草稿。
+
+【7. 成功与失败怎么判断】
+
+ok=true、status=draft_ready：有草稿，展示给客服编辑；不能直接视为已批准或已提交。
+ok=false、status=validation_failed：显示error_json中的问题，不保存为正式工单；允许查看原转写并修正或重试。
+工作流自身异常：API可能直接返回平台错误，不会经过B06；后端必须显示“生成失败”，不可把空结果当作成功。
+
+【8. 第一轮调试】
+
+使用“调试数据/P01_工作流B入参.json”。逐节点看：
+B03：只一只杯口缺损；最终诉求退款，不换货；照片未补；金额未知；申请不等于批准。
+B04：商品破损、售后专员、待补充，有照片及金额/处理条件待核验。
+B05：ok=true，但draft_status仍待复核；没有伪造批准或到账。
+
+如果B05说证据不在原文：检查模型是否改了标点/把分开的句子拼成一段；回看B03提示词，不要简单删掉校验。
+如果B05说Object绑定错误：检查是否把B03.facts误绑成了整个输出/文本；优先修绑定，不在代码里悄悄吞掉错误。

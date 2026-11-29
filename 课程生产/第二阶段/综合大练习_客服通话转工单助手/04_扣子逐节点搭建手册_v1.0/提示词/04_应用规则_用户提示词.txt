@@ -1,0 +1,15 @@
+规则版本：{{rule_version}}
+
+<rules>
+{{rules_text}}
+</rules>
+
+<transcript>
+{{transcript}}
+</transcript>
+
+<extracted_facts>
+{{facts}}
+</extracted_facts>
+
+请根据固定规则输出decision。只建议处理，不批准退款或赔偿，不把待核实事项写成事实。

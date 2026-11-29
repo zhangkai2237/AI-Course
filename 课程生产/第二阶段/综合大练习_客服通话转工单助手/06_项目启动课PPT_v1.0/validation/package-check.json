@@ -1,0 +1,12 @@
+{
+  "pptx_sha256": "01198e1eb33817b0a7e5c28a29f37b04b14dec2645936259ba41950bf766a3df",
+  "slides": 10,
+  "notes": 10,
+  "audio": {
+    "channels": 1,
+    "sample_rate": 24000,
+    "seconds": 102.69420833333334
+  },
+  "relative_audio_link_exists": true,
+  "powerpoint_playback_tested": false
+}

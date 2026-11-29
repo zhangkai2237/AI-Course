@@ -1,0 +1,2008 @@
+{
+ "file": "/Users/keivn/Project/AI-Course/课程生产/第二阶段/08_项目四_电商推荐排序优化/03_PPT_正式版/项目四_大模型增强推荐排序/项目四_大模型增强电商推荐重排_正式授课PPT_v1.0.pptx",
+ "mode": "presented",
+ "findings": [
+  {
+   "slide": 7,
+   "text": "TEXT NOT VISIBLE: '能不能进入候选池？  覆盖优先' — line 2 of 4 renders as a flat field with no glyphs in it. Something is painted over the text, or it is the same colour as its ground; check the render",
+   "severity": "error"
+  },
+  {
+   "slide": 7,
+   "text": "TEXT NOT VISIBLE: '哪些候选先淘汰？  效率优先' — line 2 of 4 renders as a flat field with no glyphs in it. Something is painted over the text, or it is the same colour as its ground; check the render",
+   "severity": "error"
+  },
+  {
+   "slide": 7,
+   "text": "TEXT NOT VISIBLE: '单件商品价值多大？  准确优先' — line 2 of 4 renders as a flat field with no glyphs in it. Something is painted over the text, or it is the same colour as its ground; check the render",
+   "severity": "error"
+  },
+  {
+   "slide": 7,
+   "text": "TEXT NOT VISIBLE: '整张列表是否合理？  组合优先' — line 2 of 4 renders as a flat field with no glyphs in it. Something is painted over the text, or it is the same colour as its ground; check the render",
+   "severity": "error"
+  },
+  {
+   "slide": 8,
+   "text": "TEXT PADDING: '浏览·点击·购买 长期偏好与近期序列' (~2 lines) is cramped against (< pad) the card bottom (2.65in) — size the card to the text, shorten, or add bottom padding",
+   "severity": "error"
+  },
+  {
+   "slide": 8,
+   "text": "TEXT PADDING: '类目·价格·质量 库存、评价与关系' (~2 lines) is cramped against (< pad) the card bottom (4.5in) — size the card to the text, shorten, or add bottom padding",
+   "severity": "error"
+  },
+  {
+   "slide": 8,
+   "text": "TEXT PADDING: '时间·地区·页面 促销、库存与入口' (~2 lines) is cramped against (< pad) the card bottom (3.57in) — size the card to the text, shorten, or add bottom padding",
+   "severity": "error"
+  },
+  {
+   "slide": 9,
+   "text": "TEXT NOT VISIBLE: '点击概率 30%' — line 1 of 2 renders as a flat field with no glyphs in it. Something is painted over the text, or it is the same colour as its ground; check the render",
+   "severity": "error"
+  },
+  {
+   "slide": 9,
+   "text": "TEXT NOT VISIBLE: '购买概率 30%' — line 1 of 2 renders as a flat field with no glyphs in it. Something is painted over the text, or it is the same colour as its ground; check the render",
+   "severity": "error"
+  },
+  {
+   "slide": 12,
+   "text": "TEXT PADDING: '机械键盘键帽' (~1 lines) is cramped against (< pad) the card bottom (1.8in) — size the card to the text, shorten, or add bottom padding",
+   "severity": "error"
+  },
+  {
+   "slide": 12,
+   "text": "TEXT PADDING: '游戏鼠标' (~1 lines) is cramped against (< pad) the card bottom (2.23in) — size the card to the text, shorten, or add bottom padding",
+   "severity": "error"
+  },
+  {
+   "slide": 12,
+   "text": "TEXT PADDING: '显示器支架' (~1 lines) is cramped against (< pad) the card bottom (2.66in) — size the card to the text, shorten, or add bottom padding",
+   "severity": "error"
+  },
+  {
+   "slide": 12,
+   "text": "TEXT PADDING: 'USB扩展坞' (~1 lines) is cramped against (< pad) the card bottom (3.09in) — size the card to the text, shorten, or add bottom padding",
+   "severity": "error"
+  },
+  {
+   "slide": 12,
+   "text": "TEXT PADDING: '24英寸行李箱' (~1 lines) is cramped against (< pad) the card bottom (3.52in) — size the card to the text, shorten, or add bottom padding",
+   "severity": "error"
+  },
+  {
+   "slide": 12,
+   "text": "TEXT PADDING: '旅行颈枕' (~1 lines) is cramped against (< pad) the card bottom (3.95in) — size the card to the text, shorten, or add bottom padding",
+   "severity": "error"
+  },
+  {
+   "slide": 12,
+   "text": "TEXT PADDING: '便携行李秤' (~1 lines) is cramped against (< pad) the card bottom (4.38in) — size the card to the text, shorten, or add bottom padding",
+   "severity": "error"
+  },
+  {
+   "slide": 12,
+   "text": "TEXT PADDING: '舒适步行鞋' (~1 lines) is cramped against (< pad) the card bottom (4.81in) — size the card to the text, shorten, or add bottom padding",
+   "severity": "error"
+  },
+  {
+   "slide": 13,
+   "text": "TEXT PADDING: '与“带父母出行”高度相关，但跨类目关系弱' (~1 lines) runs PAST the card bottom (2.37in) — size the card to the text, shorten, or add bottom padding",
+   "severity": "error"
+  },
+  {
+   "slide": 13,
+   "text": "TEXT PADDING: '旅行准备中的潜在必需品，历史行为没有直接点击' (~1 lines) runs PAST the card bottom (3.45in) — size the card to the text, shorten, or add bottom padding",
+   "severity": "error"
+  },
+  {
+   "slide": 13,
+   "text": "TEXT PADDING: '目的地与用途相关，传统相似度难以建立' (~1 lines) runs PAST the card bottom (4.53in) — size the card to the text, shorten, or add bottom padding",
+   "severity": "error"
+  },
+  {
+   "slide": 15,
+   "text": "TEXT NOT VISIBLE: '稳定、重复、数据量大 适合描述品类、品牌、价格带  ' — line 3 of 5 renders as a flat field with no glyphs in it. Something is painted over the text, or it is the same colour as its ground; check the render",
+   "severity": "error"
+  },
+  {
+   "slide": 15,
+   "text": "TEXT NOT VISIBLE: '信号少、变化快、上下文强 适合描述一次性目标与阶段 ' — line 3 of 5 renders as a flat field with no glyphs in it. Something is painted over the text, or it is the same colour as its ground; check the render",
+   "severity": "error"
+  },
+  {
+   "slide": 24,
+   "text": "TEXT PADDING: '1' (~1 lines) is cramped against (< pad) the card bottom (1.87in) — size the card to the text, shorten, or add bottom padding",
+   "severity": "error"
+  },
+  {
+   "slide": 24,
+   "text": "TEXT PADDING: '2' (~1 lines) is cramped against (< pad) the card bottom (2.69in) — size the card to the text, shorten, or add bottom padding",
+   "severity": "error"
+  },
+  {
+   "slide": 24,
+   "text": "TEXT PADDING: '3' (~1 lines) is cramped against (< pad) the card bottom (3.51in) — size the card to the text, shorten, or add bottom padding",
+   "severity": "error"
+  },
+  {
+   "slide": 24,
+   "text": "TEXT PADDING: '4' (~1 lines) is cramped against (< pad) the card bottom (4.33in) — size the card to the text, shorten, or add bottom padding",
+   "severity": "error"
+  },
+  {
+   "slide": 26,
+   "text": "TEXT NOT VISIBLE: '扩充候选  解决：商品没进候选池' — line 2 of 4 renders as a flat field with no glyphs in it. Something is painted over the text, or it is the same colour as its ground; check the render",
+   "severity": "error"
+  },
+  {
+   "slide": 26,
+   "text": "TEXT NOT VISIBLE: '调整单品位置  解决：相关商品排不上来' — line 2 of 4 renders as a flat field with no glyphs in it. Something is painted over the text, or it is the same colour as its ground; check the render",
+   "severity": "error"
+  },
+  {
+   "slide": 26,
+   "text": "TEXT NOT VISIBLE: '检查整张列表  解决：重复、已购与无关项' — line 2 of 4 renders as a flat field with no glyphs in it. Something is painted over the text, or it is the same colour as its ground; check the render",
+   "severity": "error"
+  },
+  {
+   "slide": 28,
+   "text": "TEXT PADDING: '场景文本 ↔ 商品语义' (~1 lines) is cramped against (< pad) the card bottom (2.1in) — size the card to the text, shorten, or add bottom padding",
+   "severity": "error"
+  },
+  {
+   "slide": 28,
+   "text": "TEXT PADDING: '目的地·人群·任务阶段' (~2 lines) runs PAST the card bottom (3.22in) — size the card to the text, shorten, or add bottom padding",
+   "severity": "error"
+  },
+  {
+   "slide": 28,
+   "text": "TEXT PADDING: '安全、合规、强必需品' (~1 lines) is cramped against (< pad) the card bottom (4.34in) — size the card to the text, shorten, or add bottom padding",
+   "severity": "error"
+  },
+  {
+   "slide": 28,
+   "text": "WIDOW: a lone glyph '段' stranded on the last line of '目的地·人群·任务阶段' — widen the box or reword so the last line has company",
+   "severity": "error"
+  },
+  {
+   "slide": 30,
+   "text": "TEXT NOT VISIBLE: '保留更可能与当前任务相关的候选  淘汰明显无关、重复' — line 2 of 4 renders as a flat field with no glyphs in it. Something is painted over the text, or it is the same colour as its ground; check the render",
+   "severity": "error"
+  },
+  {
+   "slide": 30,
+   "text": "WIDOW: a lone glyph '征' stranded on the last line of '粗排阶段：只加入轻量、稳定、可快速计算的场景特征' — widen the box or reword so the last line has company",
+   "severity": "error"
+  },
+  {
+   "slide": 31,
+   "text": "OCCLUSION: '62%' is 100% covered by shape(s) painted after it — the text renders hidden; move them earlier in the build or out of the way",
+   "severity": "error"
+  },
+  {
+   "slide": 31,
+   "text": "OCCLUSION: '18%' is 100% covered by shape(s) painted after it — the text renders hidden; move them earlier in the build or out of the way",
+   "severity": "error"
+  },
+  {
+   "slide": 31,
+   "text": "OCCLUSION: '10%' is 100% covered by shape(s) painted after it — the text renders hidden; move them earlier in the build or out of the way",
+   "severity": "error"
+  },
+  {
+   "slide": 31,
+   "text": "OCCLUSION: '10%' is 100% covered by shape(s) painted after it — the text renders hidden; move them earlier in the build or out of the way",
+   "severity": "error"
+  },
+  {
+   "slide": 31,
+   "text": "TEXT NOT VISIBLE: '相关性 + 场景匹配 − 重复风险' — line 2 of 6 renders as a flat field with no glyphs in it. Something is painted over the text, or it is the same colour as its ground; check the render",
+   "severity": "error"
+  },
+  {
+   "slide": 31,
+   "text": "OVERLAP 0.37x0.15in  AUTO_SHAPE'' x AUTO_SHAPE'' — move/shrink one so they separate (≥0.12in gap) or nest one fully inside the other",
+   "severity": "error"
+  },
+  {
+   "slide": 31,
+   "text": "OVERLAP 0.37x0.15in  AUTO_SHAPE'' x AUTO_SHAPE'' — move/shrink one so they separate (≥0.12in gap) or nest one fully inside the other",
+   "severity": "error"
+  },
+  {
+   "slide": 31,
+   "text": "OVERLAP 0.37x0.15in  AUTO_SHAPE'' x AUTO_SHAPE'' — move/shrink one so they separate (≥0.12in gap) or nest one fully inside the other",
+   "severity": "error"
+  },
+  {
+   "slide": 31,
+   "text": "OVERLAP 0.37x0.15in  AUTO_SHAPE'' x AUTO_SHAPE'' — move/shrink one so they separate (≥0.12in gap) or nest one fully inside the other",
+   "severity": "error"
+  },
+  {
+   "slide": 36,
+   "text": "LOW CONTRAST: 'T−30～T−8' ink #5A6472 on fill #0A1B38 — 2.85:1 (under 3:1, the floor for text at ANY size)",
+   "severity": "error"
+  },
+  {
+   "slide": 36,
+   "text": "LOW CONTRAST: 'T−7～T−1' ink #5A6472 on fill #0A1B38 — 2.85:1 (under 3:1, the floor for text at ANY size)",
+   "severity": "error"
+  },
+  {
+   "slide": 36,
+   "text": "LOW CONTRAST: 'T+1～T+7' ink #5A6472 on fill #0A1B38 — 2.85:1 (under 3:1, the floor for text at ANY size)",
+   "severity": "error"
+  },
+  {
+   "slide": 41,
+   "text": "ORPHANED PUNCTUATION: the last line of '用户场景卡解决“想做什么”，商品语义卡解决“这个商品' is just '。' — widen the box / lower the size / reword so the mark stays attached (避头尾)",
+   "severity": "error"
+  },
+  {
+   "slide": 42,
+   "text": "TEXT NOT VISIBLE: '标题：日本旅行转换插头…… 属性：2500瓦、双US' — line 5 of 7 renders as a flat field with no glyphs in it. Something is painted over the text, or it is the same colour as its ground; check the render",
+   "severity": "error"
+  },
+  {
+   "slide": 44,
+   "text": "WIDOW: a lone glyph '排' stranded on the last line of '召回 → 粗排 → 精排 → 重排' — widen the box or reword so the last line has company",
+   "severity": "error"
+  }
+ ],
+ "warnings": [
+  {
+   "slide": 1,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 2,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 3,
+   "text": "READING ORDER: the title is not first in shape order — screen readers read z-order; reorder so the title is added first",
+   "severity": "warning"
+  },
+  {
+   "slide": 3,
+   "text": "NON-TEXT CONTRAST: icon/chip #0D2345 on #102A50 — 1.09:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 3,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 4,
+   "text": "READING ORDER: the title is not first in shape order — screen readers read z-order; reorder so the title is added first",
+   "severity": "warning"
+  },
+  {
+   "slide": 4,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 5,
+   "text": "READING ORDER: the title is not first in shape order — screen readers read z-order; reorder so the title is added first",
+   "severity": "warning"
+  },
+  {
+   "slide": 5,
+   "text": "NON-TEXT CONTRAST: icon/chip #0D2345 on #102A50 — 1.09:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 5,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 6,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 7,
+   "text": "READING ORDER: the title is not first in shape order — screen readers read z-order; reorder so the title is added first",
+   "severity": "warning"
+  },
+  {
+   "slide": 7,
+   "text": "NON-TEXT CONTRAST: icon/chip #0D2345 on #102A50 — 1.09:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 7,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 8,
+   "text": "READING ORDER: the title is not first in shape order — screen readers read z-order; reorder so the title is added first",
+   "severity": "warning"
+  },
+  {
+   "slide": 8,
+   "text": "NON-TEXT CONTRAST: icon/chip #0D2345 on #102A50 — 1.09:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 8,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 9,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 10,
+   "text": "READING ORDER: the title is not first in shape order — screen readers read z-order; reorder so the title is added first",
+   "severity": "warning"
+  },
+  {
+   "slide": 10,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 11,
+   "text": "READING ORDER: the title is not first in shape order — screen readers read z-order; reorder so the title is added first",
+   "severity": "warning"
+  },
+  {
+   "slide": 11,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 12,
+   "text": "READING ORDER: the title is not first in shape order — screen readers read z-order; reorder so the title is added first",
+   "severity": "warning"
+  },
+  {
+   "slide": 12,
+   "text": "NON-TEXT CONTRAST: icon/chip #F1764E on #3F7DAE — 1.56:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 12,
+   "text": "NON-TEXT CONTRAST: icon/chip #46B4E8 on #3F7DAE — 1.88:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 12,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 13,
+   "text": "NON-TEXT CONTRAST: icon/chip #0D2345 on #102A50 — 1.09:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 13,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 14,
+   "text": "READING ORDER: the title is not first in shape order — screen readers read z-order; reorder so the title is added first",
+   "severity": "warning"
+  },
+  {
+   "slide": 14,
+   "text": "NON-TEXT CONTRAST: icon/chip #0D2345 on #102A50 — 1.09:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 14,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 15,
+   "text": "READING ORDER: the title is not first in shape order — screen readers read z-order; reorder so the title is added first",
+   "severity": "warning"
+  },
+  {
+   "slide": 15,
+   "text": "NON-TEXT CONTRAST: icon/chip #0D2345 on #102A50 — 1.09:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 15,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 16,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 17,
+   "text": "READING ORDER: the title is not first in shape order — screen readers read z-order; reorder so the title is added first",
+   "severity": "warning"
+  },
+  {
+   "slide": 17,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 18,
+   "text": "READING ORDER: the title is not first in shape order — screen readers read z-order; reorder so the title is added first",
+   "severity": "warning"
+  },
+  {
+   "slide": 18,
+   "text": "NON-TEXT CONTRAST: icon/chip #0D2345 on #102A50 — 1.09:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 18,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 19,
+   "text": "READING ORDER: the title is not first in shape order — screen readers read z-order; reorder so the title is added first",
+   "severity": "warning"
+  },
+  {
+   "slide": 19,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 20,
+   "text": "READING ORDER: the title is not first in shape order — screen readers read z-order; reorder so the title is added first",
+   "severity": "warning"
+  },
+  {
+   "slide": 20,
+   "text": "NON-TEXT CONTRAST: icon/chip #0D2345 on #102A50 — 1.09:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 20,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 21,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 22,
+   "text": "READING ORDER: the title is not first in shape order — screen readers read z-order; reorder so the title is added first",
+   "severity": "warning"
+  },
+  {
+   "slide": 22,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 23,
+   "text": "READING ORDER: the title is not first in shape order — screen readers read z-order; reorder so the title is added first",
+   "severity": "warning"
+  },
+  {
+   "slide": 23,
+   "text": "NON-TEXT CONTRAST: icon/chip #0D2345 on #102A50 — 1.09:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 23,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 24,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 25,
+   "text": "READING ORDER: the title is not first in shape order — screen readers read z-order; reorder so the title is added first",
+   "severity": "warning"
+  },
+  {
+   "slide": 25,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 26,
+   "text": "READING ORDER: the title is not first in shape order — screen readers read z-order; reorder so the title is added first",
+   "severity": "warning"
+  },
+  {
+   "slide": 26,
+   "text": "NON-TEXT CONTRAST: icon/chip #0D2345 on #102A50 — 1.09:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 26,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 27,
+   "text": "READING ORDER: the title is not first in shape order — screen readers read z-order; reorder so the title is added first",
+   "severity": "warning"
+  },
+  {
+   "slide": 27,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 28,
+   "text": "READING ORDER: the title is not first in shape order — screen readers read z-order; reorder so the title is added first",
+   "severity": "warning"
+  },
+  {
+   "slide": 28,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 29,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 30,
+   "text": "READING ORDER: the title is not first in shape order — screen readers read z-order; reorder so the title is added first",
+   "severity": "warning"
+  },
+  {
+   "slide": 30,
+   "text": "NON-TEXT CONTRAST: icon/chip #0D2345 on #102A50 — 1.09:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 30,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 31,
+   "text": "READING ORDER: the title is not first in shape order — screen readers read z-order; reorder so the title is added first",
+   "severity": "warning"
+  },
+  {
+   "slide": 31,
+   "text": "NON-TEXT CONTRAST: icon/chip #46B4E8 on #3F7DAE — 1.88:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 31,
+   "text": "NON-TEXT CONTRAST: icon/chip #F1764E on #3F7DAE — 1.56:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 31,
+   "text": "NON-TEXT CONTRAST: icon/chip #F4C563 on #3F7DAE — 2.74:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 31,
+   "text": "NON-TEXT CONTRAST: icon/chip #55D6A6 on #3F7DAE — 2.43:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 31,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 32,
+   "text": "NON-TEXT CONTRAST: icon/chip #0D2345 on #102A50 — 1.09:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 32,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 33,
+   "text": "READING ORDER: the title is not first in shape order — screen readers read z-order; reorder so the title is added first",
+   "severity": "warning"
+  },
+  {
+   "slide": 33,
+   "text": "NON-TEXT CONTRAST: icon/chip #0D2345 on #102A50 — 1.09:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 33,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 34,
+   "text": "READING ORDER: the title is not first in shape order — screen readers read z-order; reorder so the title is added first",
+   "severity": "warning"
+  },
+  {
+   "slide": 34,
+   "text": "NON-TEXT CONTRAST: icon/chip #0D2345 on #102A50 — 1.09:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 34,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 35,
+   "text": "READING ORDER: the title is not first in shape order — screen readers read z-order; reorder so the title is added first",
+   "severity": "warning"
+  },
+  {
+   "slide": 35,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 36,
+   "text": "READING ORDER: the title is not first in shape order — screen readers read z-order; reorder so the title is added first",
+   "severity": "warning"
+  },
+  {
+   "slide": 36,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 37,
+   "text": "NON-TEXT CONTRAST: icon/chip #F1764E on #3F7DAE — 1.56:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 37,
+   "text": "NON-TEXT CONTRAST: icon/chip #46B4E8 on #3F7DAE — 1.88:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 37,
+   "text": "NON-TEXT CONTRAST: icon/chip #55D6A6 on #3F7DAE — 2.43:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 37,
+   "text": "NON-TEXT CONTRAST: icon/chip #F4C563 on #3F7DAE — 2.74:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 37,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 38,
+   "text": "READING ORDER: the title is not first in shape order — screen readers read z-order; reorder so the title is added first",
+   "severity": "warning"
+  },
+  {
+   "slide": 38,
+   "text": "NON-TEXT CONTRAST: icon/chip #0D2345 on #102A50 — 1.09:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 38,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 39,
+   "text": "READING ORDER: the title is not first in shape order — screen readers read z-order; reorder so the title is added first",
+   "severity": "warning"
+  },
+  {
+   "slide": 39,
+   "text": "NON-TEXT CONTRAST: icon/chip #46B4E8 on #3F7DAE — 1.88:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 39,
+   "text": "NON-TEXT CONTRAST: icon/chip #F1764E on #3F7DAE — 1.56:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 39,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 40,
+   "text": "READING ORDER: the title is not first in shape order — screen readers read z-order; reorder so the title is added first",
+   "severity": "warning"
+  },
+  {
+   "slide": 40,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 41,
+   "text": "READING ORDER: the title is not first in shape order — screen readers read z-order; reorder so the title is added first",
+   "severity": "warning"
+  },
+  {
+   "slide": 41,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 42,
+   "text": "READING ORDER: the title is not first in shape order — screen readers read z-order; reorder so the title is added first",
+   "severity": "warning"
+  },
+  {
+   "slide": 42,
+   "text": "NON-TEXT CONTRAST: icon/chip #0D2345 on #102A50 — 1.09:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 42,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 43,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 44,
+   "text": "READING ORDER: the title is not first in shape order — screen readers read z-order; reorder so the title is added first",
+   "severity": "warning"
+  },
+  {
+   "slide": 44,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 45,
+   "text": "READING ORDER: the title is not first in shape order — screen readers read z-order; reorder so the title is added first",
+   "severity": "warning"
+  },
+  {
+   "slide": 45,
+   "text": "NON-TEXT CONTRAST: icon/chip #0D2345 on #102A50 — 1.09:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 45,
+   "text": "NON-TEXT CONTRAST: line #183A63 on #0A1B38 — 1.49:1 (<3:1, WCAG 1.4.11); essential icons/lines need more contrast",
+   "severity": "warning"
+  },
+  {
+   "slide": 31,
+   "text": "UNSOURCED NUMBER: 18%, 62% appear(s) only here, with no source on the slide or in its notes, and nowhere else in the deck is a source stated for them — add deckkit.source_note(), or cite it in the speaker notes. If the attribution is already in prose here, this is a false alarm; if you cannot name where the figure came from, that is the actual problem",
+   "severity": "warning"
+  },
+  {
+   "slide": 36,
+   "text": "UNSOURCED NUMBER: 45\nT appear(s) only here, with no source on the slide or in its notes, and nowhere else in the deck is a source stated for them — add deckkit.source_note(), or cite it in the speaker notes. If the attribution is already in prose here, this is a false alarm; if you cannot name where the figure came from, that is the actual problem",
+   "severity": "warning"
+  }
+ ],
+ "stats_warnings": [
+  "SIZE SPRAWL: slide 2 uses 7 distinct font sizes (8.5, 10, 11, 15, 18, 20, 25) — target ≤3-4 per slide, drawn from the deck's declared type-scale tokens",
+  "SIZE SPRAWL: slide 6 uses 6 distinct font sizes (9, 10.5, 12, 15, 20, 25) — target ≤3-4 per slide, drawn from the deck's declared type-scale tokens",
+  "SIZE SPRAWL: slide 8 uses 5 distinct font sizes (9, 11.5, 13, 17, 25) — target ≤3-4 per slide, drawn from the deck's declared type-scale tokens",
+  "SIZE SPRAWL: slide 9 uses 6 distinct font sizes (9, 10.5, 12, 16, 20, 25) — target ≤3-4 per slide, drawn from the deck's declared type-scale tokens",
+  "TEXT WALL: slide 11 carries a reading load of ~83 words (presented budget ≈40, warn >70) — move prose to speaker notes or split the slide",
+  "TEXT WALL: slide 12 carries a reading load of ~74 words (presented budget ≈40, warn >70) — move prose to speaker notes or split the slide",
+  "CROWDED: slide 12 occupancy 71% — role bands: cover 25-35 · exec/summary 45-60 · technical/dense 55-70; past ~70% the slide reads crowded — subtract or split, don't shrink",
+  "SIZE SPRAWL: slide 13 uses 5 distinct font sizes (9, 11.5, 13, 20, 25) — target ≤3-4 per slide, drawn from the deck's declared type-scale tokens",
+  "TEXT WALL: slide 14 carries a reading load of ~76 words (presented budget ≈40, warn >70) — move prose to speaker notes or split the slide",
+  "SIZE SPRAWL: slide 15 uses 5 distinct font sizes (9, 11.5, 13, 16, 25) — target ≤3-4 per slide, drawn from the deck's declared type-scale tokens",
+  "SIZE SPRAWL: slide 16 uses 5 distinct font sizes (9, 12, 17, 20, 25) — target ≤3-4 per slide, drawn from the deck's declared type-scale tokens",
+  "TEXT WALL: slide 18 carries a reading load of ~76 words (presented budget ≈40, warn >70) — move prose to speaker notes or split the slide",
+  "SIZE SPRAWL: slide 21 uses 5 distinct font sizes (9, 10.5, 11.5, 20, 25) — target ≤3-4 per slide, drawn from the deck's declared type-scale tokens",
+  "SIZE SPRAWL: slide 24 uses 5 distinct font sizes (9, 11.5, 14, 20, 25) — target ≤3-4 per slide, drawn from the deck's declared type-scale tokens",
+  "TEXT WALL: slide 27 carries a reading load of ~108 words (presented budget ≈40, warn >70) — move prose to speaker notes or split the slide",
+  "CROWDED: slide 27 occupancy 75% — role bands: cover 25-35 · exec/summary 45-60 · technical/dense 55-70; past ~70% the slide reads crowded — subtract or split, don't shrink",
+  "SIZE SPRAWL: slide 27 uses 5 distinct font sizes (5.5, 7.5, 11, 12, 25) — target ≤3-4 per slide, drawn from the deck's declared type-scale tokens",
+  "SIZE SPRAWL: slide 28 uses 6 distinct font sizes (9, 11.5, 13, 14, 16, 25) — target ≤3-4 per slide, drawn from the deck's declared type-scale tokens",
+  "TEXT WALL: slide 29 carries a reading load of ~75 words (presented budget ≈40, warn >70) — move prose to speaker notes or split the slide",
+  "SIZE SPRAWL: slide 29 uses 5 distinct font sizes (9, 11.5, 14, 20, 25) — target ≤3-4 per slide, drawn from the deck's declared type-scale tokens",
+  "SIZE SPRAWL: slide 30 uses 5 distinct font sizes (9, 11.5, 13, 17, 25) — target ≤3-4 per slide, drawn from the deck's declared type-scale tokens",
+  "SIZE SPRAWL: slide 32 uses 5 distinct font sizes (9, 11.5, 13, 20, 25) — target ≤3-4 per slide, drawn from the deck's declared type-scale tokens",
+  "SIZE SPRAWL: slide 34 uses 5 distinct font sizes (9, 11.5, 13, 25, 28) — target ≤3-4 per slide, drawn from the deck's declared type-scale tokens",
+  "SIZE SPRAWL: slide 37 uses 5 distinct font sizes (9, 10.5, 12, 20, 25) — target ≤3-4 per slide, drawn from the deck's declared type-scale tokens",
+  "TEXT WALL: slide 42 carries a reading load of ~73 words (presented budget ≈40, warn >70) — move prose to speaker notes or split the slide",
+  "RAGGED LEFT EDGE: slide 39 — '消融实验要回答：究竟是哪一个模块带来了提升？' starts at 0.55in and '配置' directly below it at 0.62in, 7px apart. Too small to read as an indent and too large to look aligned; snap them to one x, or indent deliberately (>0.12in) so it reads as a decision",
+  "RAGGED LEFT EDGE: slide 1 — '大模型增强的 电商推荐排序系统' starts at 0.62in and '从行为信号，到用户场景，再到商品语义匹配' directly below it at 0.66in, 4px apart. Too small to read as an indent and too large to look aligned; snap them to one x, or indent deliberately (>0.12in) so it reads as a decision",
+  "CARD DOMINANCE: 24 of 44 content slides (slides 2, 3, 5, 7, 11, 12, 13, 14, 15, 16, 18, 20, 21, 23, 26, 27, 28, 29, 30, 33, 34, 38, 42, 45) carry their content in large solid panels/cards — the greedy default form; re-form the ones whose idea has a shape (ratio → proportional bar · flip → diagram · division → split · process → roadmap), don't just restyle the boxes",
+  "SMALL TYPE: body-median 12pt is under the ~14pt floor for this 10.0in-wide canvas (≈18-22pt on a standard 13.3in slide) — a presented deck's body text must read from the back of the room; fewer words, bigger type",
+  "CJK-LATIN SPACING: both '中文 Latin' spaced (13×) and '中文Latin' unspaced (55×) boundaries appear — pick ONE convention deck-wide (recommend the space: 全年 ARR 增长 51%)"
+ ],
+ "deck": {
+  "body_median_pt": 12.0,
+  "type_drama": 2.58,
+  "size_tokens": 17,
+  "distinct_skeletons": 36,
+  "builds": 19,
+  "transitions": 0,
+  "avg_occupancy": 0.526,
+  "body_n": 43,
+  "sameness_codes": [
+   "CARD DOMINANCE"
+  ],
+  "timidity_codes": []
+ },
+ "per_slide": [
+  {
+   "slide": 1,
+   "load": 28,
+   "text_cov": 0.411,
+   "ink_cov": 0.428,
+   "max_pt": 31.0,
+   "n_shapes": 12,
+   "n_pic": 0,
+   "n_chart": 0,
+   "build": false,
+   "transition": false,
+   "size_clusters": [
+    10.0,
+    15.0,
+    31.0
+   ],
+   "notes_words": 36,
+   "notes": "今天不把大模型当成一个新的客服入口，而是把它放进推荐链路里。课程从传统推荐排序讲起，再讨论大模型如何把零散行为组织成场景，并将场景用于召回、排序和商品理解。",
+   "n_pic_fg": 0,
+   "content_bottom": 0.764,
+   "lum": 0.141,
+   "sat": 0.77,
+   "col_void": 0.083
+  },
+  {
+   "slide": 2,
+   "load": 65,
+   "text_cov": 0.457,
+   "ink_cov": 0.699,
+   "max_pt": 25.0,
+   "n_shapes": 30,
+   "n_pic": 0,
+   "n_chart": 0,
+   "build": false,
+   "transition": false,
+   "size_clusters": [
+    8.5,
+    10.0,
+    11.0,
+    15.0,
+    18.0,
+    20.0,
+    25.0
+   ],
+   "notes_words": 49,
+   "notes": "先问学生：如果平台有一百万件商品，能否对每件商品都运行最复杂的模型？随后沿着珊瑚色路径解释，推荐系统通过召回、粗排、精排逐步缩小候选范围，最终只留下首页的十个位置。数据来源：本页数量为教学流程示意，不代表真实业务口径。",
+   "n_pic_fg": 0,
+   "content_bottom": 0.871,
+   "lum": 0.238,
+   "sat": 0.678,
+   "col_void": 0.052
+  },
+  {
+   "slide": 3,
+   "load": 53,
+   "text_cov": 0.331,
+   "ink_cov": 0.518,
+   "max_pt": 25.0,
+   "n_shapes": 42,
+   "n_pic": 6,
+   "n_chart": 0,
+   "build": true,
+   "transition": false,
+   "size_clusters": [
+    9.0,
+    10.5,
+    14.0,
+    25.0
+   ],
+   "notes_words": 38,
+   "notes": "课程结构故意先从C端体验出发：推荐为什么不准、怎样构建用户场景、怎样进入完整链路。等学生理解用户侧以后，再把视角抬高到商品侧，理解大模型对整个推荐基础设施的价值。",
+   "n_pic_fg": 6,
+   "content_bottom": 0.734,
+   "lum": 0.15,
+   "sat": 0.762,
+   "col_void": 0.031
+  },
+  {
+   "slide": 4,
+   "load": 21,
+   "text_cov": 0.323,
+   "ink_cov": 0.364,
+   "max_pt": 30.0,
+   "n_shapes": 11,
+   "n_pic": 1,
+   "n_chart": 0,
+   "build": false,
+   "transition": false,
+   "size_clusters": [
+    11.0,
+    14.0,
+    15.0,
+    30.0
+   ],
+   "notes_words": 23,
+   "notes": "进入第1节：推荐排序是怎么工作的。本节建议用时25分钟。先说明这一节的学习任务，再进入案例和练习。",
+   "n_pic_fg": 1,
+   "content_bottom": 0.716,
+   "lum": 0.132,
+   "sat": 0.782,
+   "col_void": 0.094
+  },
+  {
+   "slide": 5,
+   "load": 69,
+   "text_cov": 0.559,
+   "ink_cov": 0.633,
+   "max_pt": 25.0,
+   "n_shapes": 19,
+   "n_pic": 2,
+   "n_chart": 0,
+   "build": false,
+   "transition": false,
+   "size_clusters": [
+    9.0,
+    11.5,
+    13.0,
+    25.0
+   ],
+   "notes_words": 38,
+   "notes": "搜索的起点是用户已经表达的关键词。推荐没有这个起点，所以系统必须根据历史行为、商品信息和当前上下文进行预测。先让学生理解这个差异，后面才能理解为什么场景推断有价值。",
+   "n_pic_fg": 2,
+   "content_bottom": 0.896,
+   "lum": 0.226,
+   "sat": 0.734,
+   "col_void": 0.042
+  },
+  {
+   "slide": 6,
+   "load": 67,
+   "text_cov": 0.492,
+   "ink_cov": 0.526,
+   "max_pt": 25.0,
+   "n_shapes": 24,
+   "n_pic": 0,
+   "n_chart": 0,
+   "build": true,
+   "transition": false,
+   "size_clusters": [
+    9.0,
+    10.5,
+    12.0,
+    15.0,
+    20.0,
+    25.0
+   ],
+   "notes_words": 38,
+   "notes": "如果平台规模很小，当然可以直接对全部商品排序。但在百万商品和高并发场景下，复杂模型无法对全量商品实时计算。各阶段承担不同目标，因此排序只是完整推荐链路中的一个步骤。",
+   "n_pic_fg": 0,
+   "content_bottom": 0.896,
+   "lum": 0.157,
+   "sat": 0.753,
+   "col_void": 0.031
+  },
+  {
+   "slide": 7,
+   "load": 50,
+   "text_cov": 0.522,
+   "ink_cov": 0.64,
+   "max_pt": 25.0,
+   "n_shapes": 29,
+   "n_pic": 4,
+   "n_chart": 0,
+   "build": true,
+   "transition": false,
+   "size_clusters": [
+    9.0,
+    11.5,
+    13.0,
+    25.0
+   ],
+   "notes_words": 35,
+   "notes": "用四个问题帮助学生区分各阶段。特别强调召回与排序的边界：排序只能调整已经进入候选池的商品，因此场景理解如果只在最后重排介入，会漏掉本来就没召回的商品。",
+   "n_pic_fg": 4,
+   "content_bottom": 0.896,
+   "lum": 0.187,
+   "sat": 0.759,
+   "col_void": 0.021
+  },
+  {
+   "slide": 8,
+   "load": 57,
+   "text_cov": 0.371,
+   "ink_cov": 0.444,
+   "max_pt": 25.0,
+   "n_shapes": 26,
+   "n_pic": 3,
+   "n_chart": 0,
+   "build": true,
+   "transition": false,
+   "size_clusters": [
+    9.0,
+    11.5,
+    13.0,
+    17.0,
+    25.0
+   ],
+   "notes_words": 35,
+   "notes": "不要把推荐简单理解成用户画像。用户、商品和上下文共同决定结果。即使用户长期喜欢咖啡，当前是否在促销页、商品是否有库存、最近是否出现新的任务，都可能改变排序。",
+   "n_pic_fg": 3,
+   "content_bottom": 0.896,
+   "lum": 0.152,
+   "sat": 0.764,
+   "col_void": 0.042
+  },
+  {
+   "slide": 9,
+   "load": 56,
+   "text_cov": 0.452,
+   "ink_cov": 0.473,
+   "max_pt": 25.0,
+   "n_shapes": 23,
+   "n_pic": 0,
+   "n_chart": 0,
+   "build": false,
+   "transition": false,
+   "size_clusters": [
+    9.0,
+    10.5,
+    12.0,
+    16.0,
+    20.0,
+    25.0
+   ],
+   "notes_words": 32,
+   "notes": "本页公式只是教学示意。真实系统的目标和特征会更复杂。关键是建立一个边界：推荐分是系统对未来点击或购买的预测，它不是对用户思想的直接读取。",
+   "n_pic_fg": 0,
+   "content_bottom": 0.896,
+   "lum": 0.2,
+   "sat": 0.742,
+   "col_void": 0.073
+  },
+  {
+   "slide": 10,
+   "load": 23,
+   "text_cov": 0.323,
+   "ink_cov": 0.364,
+   "max_pt": 30.0,
+   "n_shapes": 11,
+   "n_pic": 1,
+   "n_chart": 0,
+   "build": false,
+   "transition": false,
+   "size_clusters": [
+    11.0,
+    14.0,
+    15.0,
+    30.0
+   ],
+   "notes_words": 24,
+   "notes": "进入第2节：推荐结果为什么相关却不够准。本节建议用时30分钟。先说明这一节的学习任务，再进入案例和练习。",
+   "n_pic_fg": 1,
+   "content_bottom": 0.716,
+   "lum": 0.136,
+   "sat": 0.777,
+   "col_void": 0.094
+  },
+  {
+   "slide": 11,
+   "load": 83,
+   "text_cov": 0.565,
+   "ink_cov": 0.651,
+   "max_pt": 25.0,
+   "n_shapes": 28,
+   "n_pic": 0,
+   "n_chart": 0,
+   "build": false,
+   "transition": false,
+   "size_clusters": [
+    9.0,
+    10.5,
+    11.5,
+    25.0
+   ],
+   "notes_words": 33,
+   "notes": "先让学生自己判断，不要立即告诉他们用户在准备家庭旅行。过去90天的数码偏好仍然真实，但最近7天出现了新的任务信号，两类信号会同时参与排序。",
+   "n_pic_fg": 0,
+   "content_bottom": 0.896,
+   "lum": 0.173,
+   "sat": 0.746,
+   "col_void": 0.042
+  },
+  {
+   "slide": 12,
+   "load": 74,
+   "text_cov": 0.524,
+   "ink_cov": 0.706,
+   "max_pt": 25.0,
+   "n_shapes": 62,
+   "n_pic": 0,
+   "n_chart": 0,
+   "build": false,
+   "transition": false,
+   "size_clusters": [
+    8.5,
+    10.0,
+    11.0,
+    25.0
+   ],
+   "notes_words": 36,
+   "notes": "这份结果并不是完全错误。数码商品与用户长期偏好高度相关，旅行商品也出现了。但首页头部仍被长期偏好占据，而且已经购买的行李箱再次出现。让学生先找出不合理之处。",
+   "n_pic_fg": 0,
+   "content_bottom": 0.855,
+   "lum": 0.165,
+   "sat": 0.749,
+   "col_void": 0.031
+  },
+  {
+   "slide": 13,
+   "load": 69,
+   "text_cov": 0.526,
+   "ink_cov": 0.642,
+   "max_pt": 25.0,
+   "n_shapes": 24,
+   "n_pic": 3,
+   "n_chart": 0,
+   "build": true,
+   "transition": false,
+   "size_clusters": [
+    9.0,
+    11.5,
+    13.0,
+    20.0,
+    25.0
+   ],
+   "notes_words": 35,
+   "notes": "让学生区分两种失败：排序靠后和完全未召回。插头转换器与用户过去购买的商品并不相似，但与日本旅行这个场景高度相关，这正是后面场景语义召回要解决的问题。",
+   "n_pic_fg": 3,
+   "content_bottom": 0.896,
+   "lum": 0.201,
+   "sat": 0.735,
+   "col_void": 0.031
+  },
+  {
+   "slide": 14,
+   "load": 76,
+   "text_cov": 0.501,
+   "ink_cov": 0.618,
+   "max_pt": 25.0,
+   "n_shapes": 29,
+   "n_pic": 4,
+   "n_chart": 0,
+   "build": true,
+   "transition": false,
+   "size_clusters": [
+    9.0,
+    11.5,
+    13.0,
+    25.0
+   ],
+   "notes_words": 35,
+   "notes": "四类问题就是后面引入大模型的C端价值清单。强调大模型不是简单把某个分数加高，而是帮助系统判断短期任务、任务完成状态、跨类目关联以及少行为下的场景。",
+   "n_pic_fg": 4,
+   "content_bottom": 0.896,
+   "lum": 0.184,
+   "sat": 0.746,
+   "col_void": 0.042
+  },
+  {
+   "slide": 15,
+   "load": 64,
+   "text_cov": 0.539,
+   "ink_cov": 0.621,
+   "max_pt": 25.0,
+   "n_shapes": 21,
+   "n_pic": 2,
+   "n_chart": 0,
+   "build": false,
+   "transition": false,
+   "size_clusters": [
+    9.0,
+    11.5,
+    13.0,
+    16.0,
+    25.0
+   ],
+   "notes_words": 36,
+   "notes": "长期与短期信号都是真实的。问题不是删掉长期画像，而是判断当前场景下哪一种信号应该拥有更高权重。大模型的价值在于组织和解释近期行为，而不是永久改写用户画像。",
+   "n_pic_fg": 2,
+   "content_bottom": 0.896,
+   "lum": 0.225,
+   "sat": 0.736,
+   "col_void": 0.031
+  },
+  {
+   "slide": 16,
+   "load": 46,
+   "text_cov": 0.477,
+   "ink_cov": 0.503,
+   "max_pt": 25.0,
+   "n_shapes": 16,
+   "n_pic": 0,
+   "n_chart": 0,
+   "build": true,
+   "transition": false,
+   "size_clusters": [
+    9.0,
+    12.0,
+    17.0,
+    20.0,
+    25.0
+   ],
+   "notes_words": 39,
+   "notes": "传统模型并非永远无法学习这些差异，但通常需要大量规则、特征和样本。大模型可以结合前后行为，把一次购买放回任务故事中判断：它究竟是持续偏好，还是意味着某个子任务已经完成。",
+   "n_pic_fg": 0,
+   "content_bottom": 0.836,
+   "lum": 0.182,
+   "sat": 0.739,
+   "col_void": 0.031
+  },
+  {
+   "slide": 17,
+   "load": 32,
+   "text_cov": 0.321,
+   "ink_cov": 0.36,
+   "max_pt": 25.0,
+   "n_shapes": 22,
+   "n_pic": 0,
+   "n_chart": 0,
+   "build": true,
+   "transition": false,
+   "size_clusters": [
+    9.0,
+    12.0,
+    17.0,
+    25.0
+   ],
+   "notes_words": 34,
+   "notes": "传统相似度更容易学习同类商品或共同购买关系。场景把不同类目的商品放进同一任务中：它们在商品分类上不相似，但对完成日本旅行准备这件事具有共同价值。",
+   "n_pic_fg": 0,
+   "content_bottom": 0.729,
+   "lum": 0.151,
+   "sat": 0.768,
+   "col_void": 0.042
+  },
+  {
+   "slide": 18,
+   "load": 76,
+   "text_cov": 0.518,
+   "ink_cov": 0.585,
+   "max_pt": 25.0,
+   "n_shapes": 20,
+   "n_pic": 2,
+   "n_chart": 0,
+   "build": false,
+   "transition": false,
+   "size_clusters": [
+    9.0,
+    11.5,
+    13.0,
+    25.0
+   ],
+   "notes_words": 34,
+   "notes": "这是第二节的结论，也是第三节的入口。传统推荐模型可以学习复杂模式，但通常以特征和统计相关性存在；它不天然输出一个可解释、可复用、可更新的用户场景结构。",
+   "n_pic_fg": 2,
+   "content_bottom": 0.896,
+   "lum": 0.221,
+   "sat": 0.728,
+   "col_void": 0.021
+  },
+  {
+   "slide": 19,
+   "load": 26,
+   "text_cov": 0.323,
+   "ink_cov": 0.364,
+   "max_pt": 30.0,
+   "n_shapes": 11,
+   "n_pic": 1,
+   "n_chart": 0,
+   "build": false,
+   "transition": false,
+   "size_clusters": [
+    11.0,
+    14.0,
+    15.0,
+    30.0
+   ],
+   "notes_words": 26,
+   "notes": "进入第3节：让大模型把零散行为组织成用户场景。本节建议用时35分钟。先说明这一节的学习任务，再进入案例和练习。",
+   "n_pic_fg": 1,
+   "content_bottom": 0.716,
+   "lum": 0.141,
+   "sat": 0.765,
+   "col_void": 0.052
+  },
+  {
+   "slide": 20,
+   "load": 68,
+   "text_cov": 0.572,
+   "ink_cov": 0.647,
+   "max_pt": 25.0,
+   "n_shapes": 19,
+   "n_pic": 2,
+   "n_chart": 0,
+   "build": true,
+   "transition": false,
+   "size_clusters": [
+    9.0,
+    11.5,
+    13.0,
+    25.0
+   ],
+   "notes_words": 25,
+   "notes": "不要让大模型把推断写成事实。场景卡的可信度来自可追溯：每一个结论都能回到具体行为证据，并明确这只是当前假设。",
+   "n_pic_fg": 2,
+   "content_bottom": 0.896,
+   "lum": 0.231,
+   "sat": 0.732,
+   "col_void": 0.042
+  },
+  {
+   "slide": 21,
+   "load": 61,
+   "text_cov": 0.512,
+   "ink_cov": 0.684,
+   "max_pt": 25.0,
+   "n_shapes": 22,
+   "n_pic": 0,
+   "n_chart": 0,
+   "build": false,
+   "transition": false,
+   "size_clusters": [
+    9.0,
+    10.5,
+    11.5,
+    20.0,
+    25.0
+   ],
+   "notes_words": 34,
+   "notes": "场景卡不是一段营销文案，而是推荐系统可消费的中间结构。字段包括场景、阶段、已完成任务、潜在需求、证据、置信度和过期机制。生产系统可以根据业务再裁剪字段。",
+   "n_pic_fg": 0,
+   "content_bottom": 0.86,
+   "lum": 0.153,
+   "sat": 0.754,
+   "col_void": 0.042
+  },
+  {
+   "slide": 22,
+   "load": 49,
+   "text_cov": 0.288,
+   "ink_cov": 0.307,
+   "max_pt": 25.0,
+   "n_shapes": 21,
+   "n_pic": 0,
+   "n_chart": 0,
+   "build": true,
+   "transition": false,
+   "size_clusters": [
+    9.0,
+    11.5,
+    25.0
+   ],
+   "notes_words": 38,
+   "notes": "明确交互行为：当搜索、浏览、购买等事件达到触发条件，特征服务组装输入并调用大模型；大模型返回结构化结果；规则层校验证据、字段和风险；最后场景卡带版本号和置信度写回存储。",
+   "n_pic_fg": 0,
+   "content_bottom": 0.754,
+   "lum": 0.139,
+   "sat": 0.77,
+   "col_void": 0.042
+  },
+  {
+   "slide": 23,
+   "load": 63,
+   "text_cov": 0.455,
+   "ink_cov": 0.536,
+   "max_pt": 25.0,
+   "n_shapes": 24,
+   "n_pic": 3,
+   "n_chart": 0,
+   "build": true,
+   "transition": false,
+   "size_clusters": [
+    9.0,
+    11.5,
+    13.0,
+    25.0
+   ],
+   "notes_words": 29,
+   "notes": "生产系统不能把大模型输出直接当成事实。质量门的目标是限制影响范围：无证据不使用，低置信度弱使用，新证据出现后及时更新或撤销。",
+   "n_pic_fg": 3,
+   "content_bottom": 0.896,
+   "lum": 0.18,
+   "sat": 0.753,
+   "col_void": 0.042
+  },
+  {
+   "slide": 24,
+   "load": 60,
+   "text_cov": 0.556,
+   "ink_cov": 0.647,
+   "max_pt": 25.0,
+   "n_shapes": 25,
+   "n_pic": 0,
+   "n_chart": 0,
+   "build": false,
+   "transition": false,
+   "size_clusters": [
+    9.0,
+    11.5,
+    14.0,
+    20.0,
+    25.0
+   ],
+   "notes_words": 26,
+   "notes": "练习重点不是写得丰富，而是遵守事实与推断分离。让学生用U032的行为生成最小场景卡，然后追问每个字段的证据来自哪里。",
+   "n_pic_fg": 0,
+   "content_bottom": 0.855,
+   "lum": 0.144,
+   "sat": 0.765,
+   "col_void": 0.042
+  },
+  {
+   "slide": 25,
+   "load": 28,
+   "text_cov": 0.323,
+   "ink_cov": 0.364,
+   "max_pt": 30.0,
+   "n_shapes": 11,
+   "n_pic": 1,
+   "n_chart": 0,
+   "build": false,
+   "transition": false,
+   "size_clusters": [
+    11.0,
+    14.0,
+    15.0,
+    30.0
+   ],
+   "notes_words": 25,
+   "notes": "进入第4节：用户场景如何贯穿召回、精排和重排。本节建议用时35分钟。先说明这一节的学习任务，再进入案例和练习。",
+   "n_pic_fg": 1,
+   "content_bottom": 0.716,
+   "lum": 0.141,
+   "sat": 0.77,
+   "col_void": 0.052
+  },
+  {
+   "slide": 26,
+   "load": 52,
+   "text_cov": 0.501,
+   "ink_cov": 0.587,
+   "max_pt": 25.0,
+   "n_shapes": 24,
+   "n_pic": 3,
+   "n_chart": 0,
+   "build": true,
+   "transition": false,
+   "size_clusters": [
+    9.0,
+    11.5,
+    13.0,
+    25.0
+   ],
+   "notes_words": 38,
+   "notes": "三种介入解决的是不同问题。召回负责把可能相关的跨类目商品带进来；精排负责提高与当前场景匹配商品的位置；语义重排负责检查最终列表是否重复、是否出现已完成任务商品。",
+   "n_pic_fg": 3,
+   "content_bottom": 0.896,
+   "lum": 0.185,
+   "sat": 0.754,
+   "col_void": 0.042
+  },
+  {
+   "slide": 27,
+   "load": 108,
+   "text_cov": 0.438,
+   "ink_cov": 0.752,
+   "max_pt": 25.0,
+   "n_shapes": 60,
+   "n_pic": 0,
+   "n_chart": 0,
+   "build": false,
+   "transition": false,
+   "size_clusters": [
+    5.5,
+    7.5,
+    11.0,
+    12.0,
+    25.0
+   ],
+   "notes_words": 59,
+   "notes": "这一页是课程的核心架构图。先看用户语义层：行为日志经过大模型和规则校验生成场景卡。再看商品语义层：商品资料生成商品语义卡。两类语义特征都要注入召回、精排和Top N语义判断，最后仍由业务重排控制库存、价格和多样性。大模型不是替代推荐系统，而是提供新的语义信号。",
+   "n_pic_fg": 0,
+   "content_bottom": 0.903,
+   "lum": 0.261,
+   "sat": 0.649,
+   "col_void": 0.042
+  },
+  {
+   "slide": 28,
+   "load": 66,
+   "text_cov": 0.403,
+   "ink_cov": 0.46,
+   "max_pt": 25.0,
+   "n_shapes": 24,
+   "n_pic": 0,
+   "n_chart": 0,
+   "build": true,
+   "transition": false,
+   "size_clusters": [
+    9.0,
+    11.5,
+    13.0,
+    14.0,
+    16.0,
+    25.0
+   ],
+   "notes_words": 28,
+   "notes": "传统召回继续存在。场景语义召回只是新增一路候选来源，通过语义向量、标签倒排和必要规则，把跨类目但场景相关的商品带进候选池。",
+   "n_pic_fg": 0,
+   "content_bottom": 0.896,
+   "lum": 0.172,
+   "sat": 0.747,
+   "col_void": 0.031
+  },
+  {
+   "slide": 29,
+   "load": 75,
+   "text_cov": 0.512,
+   "ink_cov": 0.646,
+   "max_pt": 25.0,
+   "n_shapes": 21,
+   "n_pic": 0,
+   "n_chart": 0,
+   "build": false,
+   "transition": false,
+   "size_clusters": [
+    9.0,
+    11.5,
+    14.0,
+    20.0,
+    25.0
+   ],
+   "notes_words": 25,
+   "notes": "阈值只是教学示意。生产中可通过离线标注和在线实验校准。核心原则是：大模型越不确定，它对召回和排序的影响就越弱。",
+   "n_pic_fg": 0,
+   "content_bottom": 0.896,
+   "lum": 0.155,
+   "sat": 0.755,
+   "col_void": 0.031
+  },
+  {
+   "slide": 30,
+   "load": 51,
+   "text_cov": 0.462,
+   "ink_cov": 0.541,
+   "max_pt": 25.0,
+   "n_shapes": 19,
+   "n_pic": 2,
+   "n_chart": 0,
+   "build": false,
+   "transition": false,
+   "size_clusters": [
+    9.0,
+    11.5,
+    13.0,
+    17.0,
+    25.0
+   ],
+   "notes_words": 26,
+   "notes": "粗排的目标仍然是效率，因此不要在这一层直接调用大模型。场景卡已经离线或异步生成，在线粗排只读取少量结构化特征。",
+   "n_pic_fg": 2,
+   "content_bottom": 0.775,
+   "lum": 0.153,
+   "sat": 0.766,
+   "col_void": 0.042
+  },
+  {
+   "slide": 31,
+   "load": 51,
+   "text_cov": 0.342,
+   "ink_cov": 0.452,
+   "max_pt": 25.0,
+   "n_shapes": 28,
+   "n_pic": 0,
+   "n_chart": 0,
+   "build": false,
+   "transition": false,
+   "size_clusters": [
+    9.0,
+    11.5,
+    13.0,
+    25.0
+   ],
+   "notes_words": 30,
+   "notes": "精排不是把整个候选列表交给大模型。更稳妥的做法是将场景匹配、任务完成和置信度等特征加入现有模型，让原有预测体系继续承担在线打分。",
+   "n_pic_fg": 0,
+   "content_bottom": 0.896,
+   "lum": 0.186,
+   "sat": 0.744,
+   "col_void": 0.021
+  },
+  {
+   "slide": 32,
+   "load": 54,
+   "text_cov": 0.4,
+   "ink_cov": 0.468,
+   "max_pt": 25.0,
+   "n_shapes": 22,
+   "n_pic": 2,
+   "n_chart": 0,
+   "build": true,
+   "transition": false,
+   "size_clusters": [
+    9.0,
+    11.5,
+    13.0,
+    20.0,
+    25.0
+   ],
+   "notes_words": 30,
+   "notes": "只把精排后的少量候选交给大模型，既控制成本，也降低错误影响。大模型输出结构化特征与依据，最终是否调整顺序仍由规则和融合程序决定。",
+   "n_pic_fg": 2,
+   "content_bottom": 0.756,
+   "lum": 0.14,
+   "sat": 0.769,
+   "col_void": 0.031
+  },
+  {
+   "slide": 33,
+   "load": 63,
+   "text_cov": 0.571,
+   "ink_cov": 0.655,
+   "max_pt": 25.0,
+   "n_shapes": 20,
+   "n_pic": 2,
+   "n_chart": 0,
+   "build": false,
+   "transition": false,
+   "size_clusters": [
+    9.0,
+    11.5,
+    13.0,
+    25.0
+   ],
+   "notes_words": 28,
+   "notes": "这是一条重要的系统边界。大模型负责补充语义理解，不负责决定所有业务结果。可售性、合规、多样性和运营规则仍由确定性系统控制。",
+   "n_pic_fg": 2,
+   "content_bottom": 0.896,
+   "lum": 0.229,
+   "sat": 0.738,
+   "col_void": 0.031
+  },
+  {
+   "slide": 34,
+   "load": 57,
+   "text_cov": 0.546,
+   "ink_cov": 0.614,
+   "max_pt": 28.0,
+   "n_shapes": 17,
+   "n_pic": 2,
+   "n_chart": 0,
+   "build": true,
+   "transition": false,
+   "size_clusters": [
+    9.0,
+    11.5,
+    13.0,
+    25.0,
+    28.0
+   ],
+   "notes_words": 34,
+   "notes": "可感知差异不只是把旅行商品向前排，还包括两类改变：删除已经购买或与当前任务无关的商品，以及补回传统召回遗漏的跨类目必需品。这里仍是教学模拟结果。",
+   "n_pic_fg": 2,
+   "content_bottom": 0.818,
+   "lum": 0.244,
+   "sat": 0.736,
+   "col_void": 0.021
+  },
+  {
+   "slide": 35,
+   "load": 26,
+   "text_cov": 0.323,
+   "ink_cov": 0.364,
+   "max_pt": 30.0,
+   "n_shapes": 11,
+   "n_pic": 1,
+   "n_chart": 0,
+   "build": false,
+   "transition": false,
+   "size_clusters": [
+    11.0,
+    14.0,
+    15.0,
+    30.0
+   ],
+   "notes_words": 25,
+   "notes": "进入第5节：怎样证明场景增强真的让推荐更准。本节建议用时30分钟。先说明这一节的学习任务，再进入案例和练习。",
+   "n_pic_fg": 1,
+   "content_bottom": 0.716,
+   "lum": 0.141,
+   "sat": 0.765,
+   "col_void": 0.052
+  },
+  {
+   "slide": 36,
+   "load": 60,
+   "text_cov": 0.356,
+   "ink_cov": 0.435,
+   "max_pt": 25.0,
+   "n_shapes": 28,
+   "n_pic": 0,
+   "n_chart": 0,
+   "build": false,
+   "transition": false,
+   "size_clusters": [
+    9.0,
+    11.5,
+    13.0,
+    25.0
+   ],
+   "notes_words": 28,
+   "notes": "如果把未来点击或购买提前提供给模型，结果会虚高。离线评估必须按时间切分，让场景卡只使用过去证据，再用未来行为验证推荐结果。",
+   "n_pic_fg": 0,
+   "content_bottom": 0.8,
+   "lum": 0.135,
+   "sat": 0.772,
+   "col_void": 0.0
+  },
+  {
+   "slide": 37,
+   "load": 69,
+   "text_cov": 0.387,
+   "ink_cov": 0.455,
+   "max_pt": 25.0,
+   "n_shapes": 29,
+   "n_pic": 0,
+   "n_chart": 0,
+   "build": false,
+   "transition": false,
+   "size_clusters": [
+    9.0,
+    10.5,
+    12.0,
+    20.0,
+    25.0
+   ],
+   "notes_words": 33,
+   "notes": "这些数值是教学模拟。真实项目需要抽样人工标注，重点看场景准确、证据引用、完成状态和过度推断。先评估中间语义，才能定位问题来自场景推断还是排序融合。",
+   "n_pic_fg": 0,
+   "content_bottom": 0.896,
+   "lum": 0.149,
+   "sat": 0.758,
+   "col_void": 0.031
+  },
+  {
+   "slide": 38,
+   "load": 59,
+   "text_cov": 0.567,
+   "ink_cov": 0.655,
+   "max_pt": 25.0,
+   "n_shapes": 24,
+   "n_pic": 3,
+   "n_chart": 0,
+   "build": false,
+   "transition": false,
+   "size_clusters": [
+    9.0,
+    11.5,
+    13.0,
+    25.0
+   ],
+   "notes_words": 34,
+   "notes": "分层指标对应分层模块。召回层看是否补回有效候选，排序层看正确商品的位置和列表质量，业务层再看用户是否真正点击、加购和购买，以及是否产生长期负反馈。",
+   "n_pic_fg": 3,
+   "content_bottom": 0.896,
+   "lum": 0.21,
+   "sat": 0.741,
+   "col_void": 0.031
+  },
+  {
+   "slide": 39,
+   "load": 68,
+   "text_cov": 0.54,
+   "ink_cov": 0.587,
+   "max_pt": 25.0,
+   "n_shapes": 73,
+   "n_pic": 0,
+   "n_chart": 0,
+   "build": false,
+   "transition": false,
+   "size_clusters": [
+    7.5,
+    10.0,
+    16.0,
+    25.0
+   ],
+   "notes_words": 63,
+   "notes": "提醒学生：这是教学模拟数据，不代表真实业务效果。先看开关矩阵，四组实验逐步打开场景召回、场景精排和Top N语义重排。再看指标：场景召回主要提升候选覆盖，场景精排和语义重排继续改善Recall@5与NDCG@5。消融实验的价值是把整体提升拆解到具体模块。数据来源：老师讲义中的教学模拟结果。",
+   "n_pic_fg": 0,
+   "content_bottom": 0.914,
+   "lum": 0.162,
+   "sat": 0.748,
+   "col_void": 0.073
+  },
+  {
+   "slide": 40,
+   "load": 46,
+   "text_cov": 0.381,
+   "ink_cov": 0.395,
+   "max_pt": 25.0,
+   "n_shapes": 17,
+   "n_pic": 0,
+   "n_chart": 0,
+   "build": true,
+   "transition": false,
+   "size_clusters": [
+    9.0,
+    12.0,
+    25.0
+   ],
+   "notes_words": 34,
+   "notes": "离线指标只能说明方案值得进入实验。线上A/B需要随机分桶，并设置延迟、调用成本、投诉和负反馈等护栏。只有核心指标提升且护栏没有恶化，才考虑扩大流量。",
+   "n_pic_fg": 0,
+   "content_bottom": 0.896,
+   "lum": 0.155,
+   "sat": 0.765,
+   "col_void": 0.042
+  },
+  {
+   "slide": 41,
+   "load": 24,
+   "text_cov": 0.323,
+   "ink_cov": 0.364,
+   "max_pt": 30.0,
+   "n_shapes": 11,
+   "n_pic": 1,
+   "n_chart": 0,
+   "build": false,
+   "transition": false,
+   "size_clusters": [
+    11.0,
+    14.0,
+    15.0,
+    30.0
+   ],
+   "notes_words": 24,
+   "notes": "进入第6节：系统不仅要懂用户，还要懂商品。本节建议用时30分钟。先说明这一节的学习任务，再进入案例和练习。",
+   "n_pic_fg": 1,
+   "content_bottom": 0.716,
+   "lum": 0.138,
+   "sat": 0.774,
+   "col_void": 0.052
+  },
+  {
+   "slide": 42,
+   "load": 73,
+   "text_cov": 0.48,
+   "ink_cov": 0.558,
+   "max_pt": 25.0,
+   "n_shapes": 17,
+   "n_pic": 2,
+   "n_chart": 0,
+   "build": true,
+   "transition": false,
+   "size_clusters": [
+    9.0,
+    11.5,
+    13.0,
+    25.0
+   ],
+   "notes_words": 40,
+   "notes": "B端价值不只是自动打标签，而是把标题、属性、详情和评价中的语义整理成统一结构。标签覆盖更广、更新更快，也减少人工维护成本。限制条件必须由规则或可靠字段校验，不能由模型随意生成。",
+   "n_pic_fg": 2,
+   "content_bottom": 0.805,
+   "lum": 0.22,
+   "sat": 0.743,
+   "col_void": 0.021
+  },
+  {
+   "slide": 43,
+   "load": 47,
+   "text_cov": 0.399,
+   "ink_cov": 0.427,
+   "max_pt": 25.0,
+   "n_shapes": 23,
+   "n_pic": 0,
+   "n_chart": 0,
+   "build": true,
+   "transition": false,
+   "size_clusters": [
+    9.0,
+    12.0,
+    20.0,
+    25.0
+   ],
+   "notes_words": 37,
+   "notes": "传统协同过滤依赖点击、购买和共同浏览。新品刚上架时这些数据不存在，因此容易被埋没。商品语义卡让系统在历史数据出现前，先根据用途、场景、人群和限制进入合适的召回通道。",
+   "n_pic_fg": 0,
+   "content_bottom": 0.896,
+   "lum": 0.147,
+   "sat": 0.764,
+   "col_void": 0.031
+  },
+  {
+   "slide": 44,
+   "load": 36,
+   "text_cov": 0.406,
+   "ink_cov": 0.426,
+   "max_pt": 25.0,
+   "n_shapes": 18,
+   "n_pic": 0,
+   "n_chart": 0,
+   "build": true,
+   "transition": false,
+   "size_clusters": [
+    9.0,
+    15.0,
+    16.0,
+    25.0
+   ],
+   "notes_words": 46,
+   "notes": "课程最后把两个方向合起来。用户侧大模型把行为组织成场景，商品侧大模型把资料组织成语义卡；推荐系统负责召回、排序和业务约束；真实反馈再更新场景、商品理解和模型。大模型增强的是语义层，不替代整个推荐系统。",
+   "n_pic_fg": 0,
+   "content_bottom": 0.827,
+   "lum": 0.159,
+   "sat": 0.756,
+   "col_void": 0.042
+  },
+  {
+   "slide": 45,
+   "load": 55,
+   "text_cov": 0.44,
+   "ink_cov": 0.52,
+   "max_pt": 28.0,
+   "n_shapes": 20,
+   "n_pic": 3,
+   "n_chart": 0,
+   "build": false,
+   "transition": false,
+   "size_clusters": [
+    10.0,
+    11.5,
+    13.0,
+    28.0
+   ],
+   "notes_words": 33,
+   "notes": "本次作业不要求实现新的系统。请学生复习之前的推荐系统课程，重点回顾召回、粗排、精排、重排以及离线指标，并记录三个仍然不理解的问题，下节课开场讨论。",
+   "n_pic_fg": 3,
+   "content_bottom": 0.789,
+   "lum": 0.179,
+   "sat": 0.758,
+   "col_void": 0.094
+  }
+ ],
+ "counts": {
+  "findings": 50,
+  "warnings": 110
+ },
+ "pixel_checks": {
+  "ran": true,
+  "reason": null,
+  "not_checked": []
+ }
+}

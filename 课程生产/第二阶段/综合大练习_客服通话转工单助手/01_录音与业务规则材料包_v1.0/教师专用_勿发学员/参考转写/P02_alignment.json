@@ -1,0 +1,135 @@
+{
+  "case_id": "P02",
+  "audio": "学员公开包/录音/P02.wav",
+  "reference_type": "合成脚本参考，非ASR实测转写；时间为说话轮次区间",
+  "segments": [
+    {
+      "turn": 1,
+      "speaker": "客服",
+      "start": 0.45,
+      "end": 5.776,
+      "text": "您好，简木生活教学平台客服，请问有什么可以帮您？",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 2,
+      "speaker": "客户",
+      "start": 6.096,
+      "end": 11.558,
+      "text": "我买的是蓝色收纳盒，打开包裹全是绿色，颜色发错了。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 3,
+      "speaker": "客服",
+      "start": 11.978,
+      "end": 16.258,
+      "text": "请告诉我教学订单号，以及您购买的规格和数量。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 4,
+      "speaker": "客户",
+      "start": 16.578,
+      "end": 23.19,
+      "text": "练习单一零零二。中号蓝色，买了两个，我看袋子标签上也是中号。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 5,
+      "speaker": "客服",
+      "start": 23.61,
+      "end": 27.352,
+      "text": "收到的是两个绿色中号收纳盒，是这样吗？",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 6,
+      "speaker": "客户",
+      "start": 27.672,
+      "end": 33.773,
+      "text": "对，尺寸没错，就是颜色不对。我配柜子的颜色用，绿色不要。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 7,
+      "speaker": "客服",
+      "start": 34.193,
+      "end": 38.8,
+      "text": "您希望退货退款，还是申请换成原来买的蓝色？",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 8,
+      "speaker": "客户",
+      "start": 39.12,
+      "end": 45.22,
+      "text": "我想换成蓝色的两个，不要直接给我退钱。下周收拾房间要用。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 9,
+      "speaker": "客服",
+      "start": 45.64,
+      "end": 54.662,
+      "text": "好的，最终诉求是换货。需要您补充实物、包装标签和订单页面截图，售后确认购买与实收差异。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 10,
+      "speaker": "客户",
+      "start": 54.982,
+      "end": 61.128,
+      "text": "我手机里拍了实物，但还没传。你能不能先保证下周之前送到？",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 11,
+      "speaker": "客服",
+      "start": 61.548,
+      "end": 70.059,
+      "text": "我现在无法查看蓝色库存和实际发货安排，不能保证送达日期，会把您的时间诉求交售后核实。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 12,
+      "speaker": "客户",
+      "start": 70.379,
+      "end": 77.919,
+      "text": "那就先帮我记下，下周前能到最好，不行的话先问我，别自己换成别的颜色。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 13,
+      "speaker": "客服",
+      "start": 78.34,
+      "end": 86.29,
+      "text": "明白，颜色替代需要您确认。我会记录这项要求，照片提交后由售后专员核查换货。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 14,
+      "speaker": "客户",
+      "start": 86.61,
+      "end": 90.538,
+      "text": "运费谁出也问一下，我不想又自己付一笔。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 15,
+      "speaker": "客服",
+      "start": 90.958,
+      "end": 97.036,
+      "text": "运费责任由售后结合核验结果确认，目前记为待确认，不提前承诺。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 16,
+      "speaker": "客户",
+      "start": 97.356,
+      "end": 101.215,
+      "text": "行，我等会儿把照片和截图一起上传。",
+      "reference_type": "synthesis_script_turn_alignment"
+    }
+  ]
+}

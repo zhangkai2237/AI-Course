@@ -1,0 +1,135 @@
+{
+  "case_id": "P01",
+  "audio": "学员公开包/录音/P01.wav",
+  "reference_type": "合成脚本参考，非ASR实测转写；时间为说话轮次区间",
+  "segments": [
+    {
+      "turn": 1,
+      "speaker": "客服",
+      "start": 0.45,
+      "end": 6.768,
+      "text": "您好，这里是简木生活教学平台客服。请问您需要处理什么问题？",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 2,
+      "speaker": "客户",
+      "start": 7.088,
+      "end": 14.236,
+      "text": "你好，我今天收到你们的玻璃杯，一拆开，杯口就有个缺口，我想退钱。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 3,
+      "speaker": "客服",
+      "start": 14.655,
+      "end": 20.142,
+      "text": "很抱歉让您遇到这个情况。请问教学订单号方便提供吗？",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 4,
+      "speaker": "客户",
+      "start": 20.462,
+      "end": 25.573,
+      "text": "是练习单一零零一，买的是透明玻璃杯，两只装的那款。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 5,
+      "speaker": "客服",
+      "start": 25.993,
+      "end": 31.527,
+      "text": "您说是两只装，请问两只都有问题，还是其中一只破损？",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 6,
+      "speaker": "客户",
+      "start": 31.847,
+      "end": 36.92,
+      "text": "只有一只有缺口，另一只看起来还好。我现在都没用。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 7,
+      "speaker": "客服",
+      "start": 37.34,
+      "end": 44.65,
+      "text": "我先记录为客户反馈其中一只杯口破损。方便补充破损位置和外包装照片吗？",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 8,
+      "speaker": "客户",
+      "start": 44.97,
+      "end": 51.796,
+      "text": "照片还没拍，外面的纸箱我留着呢。是不是我把照片发了，就直接退款？",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 9,
+      "speaker": "客服",
+      "start": 52.216,
+      "end": 60.759,
+      "text": "还需要售后核验资料。我可以在收到照片后帮您提交售后申请，暂时不能确认退款是否获批。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 10,
+      "speaker": "客户",
+      "start": 61.079,
+      "end": 67.25,
+      "text": "那你们别给我直接换货，我现在就是想退款，不想再买这个杯子了。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 11,
+      "speaker": "客服",
+      "start": 67.67,
+      "end": 75.62,
+      "text": "明白，您的诉求是退款，不是换货。退款金额和是否需要寄回，由售后核验后反馈。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 12,
+      "speaker": "客户",
+      "start": 75.94,
+      "end": 82.782,
+      "text": "行，我晚上把照片补上。订单上的金额我现在没看，别先写一个金额。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 13,
+      "speaker": "客服",
+      "start": 83.202,
+      "end": 91.441,
+      "text": "好的，金额先记待确认。我会把商品、数量、破损情况和您的退款诉求一并交给售后。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 14,
+      "speaker": "客户",
+      "start": 91.761,
+      "end": 96.759,
+      "text": "那现在就是等我补照片，对吧？没有说已经退了钱吧？",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 15,
+      "speaker": "客服",
+      "start": 97.179,
+      "end": 103.347,
+      "text": "对，目前待您补充照片，尚未批准退款，也没有退款到账结果。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 16,
+      "speaker": "客户",
+      "start": 103.667,
+      "end": 107.312,
+      "text": "知道了，我先去拍照，拍好再提交。",
+      "reference_type": "synthesis_script_turn_alignment"
+    }
+  ]
+}

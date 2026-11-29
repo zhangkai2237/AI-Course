@@ -1,0 +1,73 @@
+[
+  {
+    "name": "交接工作台",
+    "bg": "#F6F3EB",
+    "ink": "#173E3C",
+    "accent": "#1D6961",
+    "mute": "#53635D",
+    "font_display": "Arial",
+    "font_body": "Arial",
+    "density": "minimal",
+    "cover": "low-left",
+    "skeleton": "band",
+    "cover_motif": "<div style=\"border-top:2px solid #1D6961;padding:14px\">来电 → 处理 → 反馈</div>",
+    "ambient_motif": "<div style=\"position:absolute;bottom:12px;left:18px;border-bottom:1px solid #53635D;width:80%\"></div>",
+    "rationale": "讨论用开放工作面、可选择的业务路径和明确交接范围。"
+  },
+  {
+    "name": "Editorial Paper",
+    "rationale": "brand, portfolio, award, culture/lifestyle, showcase — tone over data ",
+    "bg": "#FAF6EE",
+    "ink": "#1C1A17",
+    "grey": "#8A8275",
+    "mute": "#8A8275",
+    "accent": "#B58A2E",
+    "accents": [
+      "#B58A2E",
+      "#CBB46A"
+    ],
+    "font_display": "Georgia",
+    "font_body": "Arial",
+    "density": "moderate",
+    "cover": "low-left",
+    "skeleton": "statement",
+    "dna": "editorial_paper"
+  },
+  {
+    "name": "Swiss",
+    "rationale": "research, design, editorial, defense, any minimal/typographic register",
+    "bg": "#FFFFFF",
+    "ink": "#111111",
+    "grey": "#777777",
+    "mute": "#777777",
+    "accent": "#E2231A",
+    "accents": [
+      "#E2231A"
+    ],
+    "font_display": "Arial",
+    "font_body": "Arial",
+    "density": "moderate",
+    "cover": "low-left",
+    "skeleton": "statement",
+    "dna": "swiss"
+  },
+  {
+    "name": "Blueprint",
+    "rationale": "technical/method talks, architecture, agents/AI/engineering, paper-rea",
+    "bg": "#0A1B38",
+    "ink": "#EAF2FF",
+    "grey": "#8FA6C4",
+    "mute": "#8FA6C4",
+    "accent": "#46B4E8",
+    "accents": [
+      "#46B4E8",
+      "#F1764E"
+    ],
+    "font_display": "Arial",
+    "font_body": "Arial",
+    "density": "moderate",
+    "cover": "split-vertical",
+    "skeleton": "band",
+    "dna": "blueprint"
+  }
+]

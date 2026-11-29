@@ -1,0 +1,24 @@
+{
+  "decision": {
+    "primary_category": "待确认",
+    "secondary_categories": [
+      "关联分类，若无则空数组"
+    ],
+    "suggested_business_status": "待核查",
+    "suggested_owner": "待确认",
+    "collaborators": [
+      "售后专员"
+    ],
+    "pending_items": [
+      "待补或待核实项"
+    ],
+    "next_actions": [
+      "建议的下一步动作及承接方"
+    ],
+    "deadline_text": "相对期限与含义，未知空字符串",
+    "rule_ids": [
+      "R01"
+    ],
+    "reason": "给出本次建议的具体依据"
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "case_id": "P05",
+  "audio": "学员公开包/录音/P05.wav",
+  "reference_type": "合成脚本参考，非ASR实测转写；时间为说话轮次区间",
+  "segments": [
+    {
+      "turn": 1,
+      "speaker": "客服",
+      "start": 0.45,
+      "end": 3.968,
+      "text": "您好，请问需要处理什么售后问题？",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 2,
+      "speaker": "客户",
+      "start": 4.288,
+      "end": 9.414,
+      "text": "那个保温杯盖子裂了，我本来想着直接退钱，太麻烦了。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 3,
+      "speaker": "客服",
+      "start": 9.834,
+      "end": 13.555,
+      "text": "请问教学订单号和受影响的数量是多少？",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 4,
+      "speaker": "客户",
+      "start": 13.875,
+      "end": 20.521,
+      "text": "练习单一零零五，买了一个，杯身没看出问题，就是盖子边上有裂纹。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 5,
+      "speaker": "客服",
+      "start": 20.942,
+      "end": 24.086,
+      "text": "请问您是否拍过商品和裂纹照片？",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 6,
+      "speaker": "客户",
+      "start": 24.406,
+      "end": 30.586,
+      "text": "拍了，刚才我点上传了，界面说上传成功，你们应该能看到吧。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 7,
+      "speaker": "客服",
+      "start": 31.006,
+      "end": 37.933,
+      "text": "我在当前通话中无法核验照片内容，会记录您称已上传，待售后查看确认。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 8,
+      "speaker": "客户",
+      "start": 38.253,
+      "end": 45.304,
+      "text": "我想了想，这个颜色我挺喜欢的。如果能换一个完整的同款，我还是换货吧。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 9,
+      "speaker": "客服",
+      "start": 45.724,
+      "end": 51.541,
+      "text": "确认一下，您的最终诉求从退款变为换同款保温杯，对吗？",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 10,
+      "speaker": "客户",
+      "start": 51.861,
+      "end": 58.298,
+      "text": "对，不退款了，换一个同款。别同时给我开个退款申请，弄乱了。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 11,
+      "speaker": "客服",
+      "start": 58.718,
+      "end": 65.757,
+      "text": "好的，记录最终诉求为同款换货，前面退款是您最初的想法，已经变更。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 12,
+      "speaker": "客户",
+      "start": 66.077,
+      "end": 68.625,
+      "text": "那你们今天就能安排发新的吗？",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 13,
+      "speaker": "客服",
+      "start": 69.045,
+      "end": 76.1,
+      "text": "还需要售后核验照片和换货条件，我只能承诺提交核验，不能保证今天发出。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 14,
+      "speaker": "客户",
+      "start": 76.42,
+      "end": 82.729,
+      "text": "明白，先核验。要是缺别的资料再联系我，不要自己换别的型号。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 15,
+      "speaker": "客服",
+      "start": 83.149,
+      "end": 89.595,
+      "text": "好的，当前记待核查，交售后专员，待核验后反馈具体处理办法。",
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 16,
+      "speaker": "客户",
+      "start": 89.915,
+      "end": 92.799,
+      "text": "可以，就按换同款这个要求记。",
+      "reference_type": "synthesis_script_turn_alignment"
+    }
+  ]
+}

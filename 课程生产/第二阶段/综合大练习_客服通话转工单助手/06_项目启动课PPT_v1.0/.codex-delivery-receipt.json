@@ -1,0 +1,9 @@
+{
+  "schema": "slide-maker-codex-delivery-receipt/v1",
+  "status": "PASS",
+  "created_at": "2026-11-29T08:36:07.137443+00:00",
+  "pptx": "\u7535\u5546\u552e\u540e\u4e1a\u52a1\u63d0\u6548\u4e0e\u5b9e\u6218\u9879\u76ee\u53d1\u5e03.pptx",
+  "pptx_sha256": "01198e1eb33817b0a7e5c28a29f37b04b14dec2645936259ba41950bf766a3df",
+  "evidence_sha256": "f2c1d0f40f5884937ea2132920ca60052f58484a56d4f571d6bf3cd5efc18658",
+  "build_script_sha256": "4b5368eec9c1aa4746f95505b2177c29afe24fcd4c260b656a602d3b656f3529"
+}

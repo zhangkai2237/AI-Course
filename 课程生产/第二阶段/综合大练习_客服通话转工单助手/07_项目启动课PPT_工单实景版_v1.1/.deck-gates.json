@@ -1,0 +1,449 @@
+{
+ "delivery": "presented",
+ "content": {
+  "slides": [
+   {
+    "slide": 1,
+    "role": "cover",
+    "takeaway": "从业务场景中寻找可验证的提效机会",
+    "evidence": [
+     "validation/source-brief.txt:2",
+     "build_deck.py:slide_01"
+    ],
+    "units": 2
+   },
+   {
+    "slide": 2,
+    "role": "context",
+    "takeaway": "售后处理需要同时理解客户、客服和接手人",
+    "evidence": [
+     "validation/source-brief.txt:3",
+     "build_deck.py:slide_02"
+    ],
+    "units": 3
+   },
+   {
+    "slide": 3,
+    "role": "process",
+    "takeaway": "理解整个业务过程才知道机会在哪里",
+    "evidence": [
+     "validation/source-brief.txt:4",
+     "build_deck.py:slide_03"
+    ],
+    "units": 8
+   },
+   {
+    "slide": 4,
+    "role": "discussion",
+    "takeaway": "用环节、工作、使用者和证据说具体问题",
+    "evidence": [
+     "validation/source-brief.txt:5",
+     "build_deck.py:slide_04"
+    ],
+    "units": 4
+   },
+   {
+    "slide": 5,
+    "role": "experience",
+    "takeaway": "交接记录要让没有听过电话的人能够继续办",
+    "evidence": [
+     "validation/source-brief.txt:6",
+     "build_deck.py:slide_05"
+    ],
+    "units": 2
+   },
+   {
+    "slide": 6,
+    "role": "comparison",
+    "takeaway": "机会选择要兼顾价值、条件、首版、验证与错误接手",
+    "evidence": [
+     "validation/source-brief.txt:7",
+     "build_deck.py:slide_06"
+    ],
+    "units": 5
+   },
+   {
+    "slide": 7,
+    "role": "conclusion",
+    "takeaway": "本次统一练习聚焦通话后的整理、核对与交接",
+    "evidence": [
+     "validation/source-brief.txt:8",
+     "build_deck.py:slide_07"
+    ],
+    "units": 3
+   },
+   {
+    "slide": 8,
+    "role": "evidence",
+    "takeaway": "工单形成后仍需持续跟进、更新状态和协同处理",
+    "evidence": [
+     "assets/sourced/credits.txt",
+     "https://help.zhichi.com/pages/c11783/"
+    ],
+    "units": 1
+   },
+   {
+    "slide": 9,
+    "role": "assignment",
+    "takeaway": "本地产品须可核对、修正、确认、保存和再次查询",
+    "evidence": [
+     "validation/source-brief.txt:9",
+     "build_deck.py:slide_08"
+    ],
+    "units": 3
+   },
+   {
+    "slide": 10,
+    "role": "transfer",
+    "takeaway": "独立把JD整理成有原文依据的比较与归纳",
+    "evidence": [
+     "validation/source-brief.txt:10",
+     "build_deck.py:slide_09"
+    ],
+    "units": 3
+   },
+   {
+    "slide": 11,
+    "role": "closing",
+    "takeaway": "先明确范围、提出方案并安排第一步验证",
+    "evidence": [
+     "validation/source-brief.txt:11",
+     "build_deck.py:slide_10"
+    ],
+    "units": 3
+   }
+  ],
+  "arc": {
+   "chosen": "业务发散后收敛",
+   "shape": "scqa",
+   "candidates": [
+    {
+     "name": "业务发散后收敛",
+     "shape": "scqa",
+     "roles": [
+      "context",
+      "problem",
+      "discussion",
+      "experience",
+      "comparison",
+      "conclusion",
+      "call-to-action"
+     ],
+     "audience_question": "怎样从真实工作找到一个可验证的首版机会？",
+     "objection": "怕老师先给解法，最后只是照着做。",
+     "closing_ask": "带着自己的范围、方案和验证安排启动项目。",
+     "evidence": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C10"
+     ]
+    },
+    {
+     "name": "任务委托先行",
+     "shape": "recommendation-first",
+     "roles": [
+      "conclusion",
+      "scope",
+      "evidence",
+      "method",
+      "roadmap"
+     ],
+     "audience_question": "我接到什么任务，最终需要交什么成品？",
+     "objection": "不知道课程项目要做到什么程度。",
+     "closing_ask": "按委托书完成本地产品并准备验收演示。",
+     "evidence": [
+      "C7",
+      "C8",
+      "C9",
+      "C10",
+      "C2",
+      "C3",
+      "C5",
+      "C6"
+     ]
+    },
+    {
+     "name": "录音体验开场",
+     "shape": "worked-example",
+     "roles": [
+      "case-study",
+      "experience",
+      "diagnosis",
+      "framework",
+      "conclusion"
+     ],
+     "audience_question": "听到电话以后，为何无法直接交给同事？",
+     "objection": "认为把录音转成文字已经足够。",
+     "closing_ask": "先完成一个可靠的交接记录再设计工具。",
+     "evidence": [
+      "C5",
+      "C3",
+      "C2",
+      "C4",
+      "C6",
+      "C7",
+      "C8",
+      "C9",
+      "C10"
+     ]
+    }
+   ],
+   "rejected": [
+    {
+     "name": "任务委托先行",
+     "why_lost": "提前发布答案，压缩业务发散。"
+    },
+    {
+     "name": "录音体验开场",
+     "why_lost": "过早把整课带到记录环节。"
+    }
+   ]
+  },
+  "checkpoint": {
+   "mode": "approved",
+   "record": "用户明确指定第三张工单处理截图插入既有PPT；位置选在项目范围之后，常规实施无需再次确认。"
+  }
+ },
+ "design_plan": {
+  "concept": {
+   "chosen": "把一通电话放回完整业务路径，并选择一段可交接的工作",
+   "via": "业务连续性、信息交接、范围取舍 → 路径与开放工作面 → 业务流程及被框选的工作段",
+   "rejected": [
+    {
+     "concept": "AI机器人替客服回答",
+     "why_lost": "会把全流程机会讨论提前收窄为智能客服。"
+    },
+    {
+     "concept": "预先填好的工单截图",
+     "why_lost": "会直接给学员字段与解法，削弱独立设计。"
+    }
+   ]
+  },
+  "boldness": "balanced+",
+  "signature_move": "让整条业务路径在第7页变成可选的工作范围，开放的录音工作面在第5页由学员自行填充。",
+  "carried_by": [
+   3,
+   5,
+   7
+  ],
+  "form_ledger": [
+   "question-led cover",
+   "open role columns",
+   "serpentine process",
+   "question plus interview rail",
+   "listening and open handoff paper",
+   "criteria table",
+   "scope window in business flow",
+   "full source screenshot",
+   "assignment columns",
+   "three-stage process plus constraints",
+   "action rail"
+  ],
+  "icon_family": "lucide outline, existing semantic category marks now on slides 2 and 9",
+  "palette": "TEXT #173E3C=10.58:1, #1D6961=5.84:1, #53635D=5.72:1 on #F6F3EB; TEXT #F6F3EB=10.58:1, #C7D9CE=7.95:1 on #173E3C. FILL only: #E3EBE3 and #FFFFFF work surfaces. Lines #79897E on light, #8CA79B on dark clear 3:1.",
+  "type_scale": {
+   "display": 34,
+   "title": 26,
+   "body": 16
+  },
+  "signature_proof": [
+   {
+    "role": "signature",
+    "slide": 7,
+    "path": "render/slide07.png",
+    "sha256": "cfa6941a0c0a7e07a70bee8e9c64c0e3dcb8bca89016f2bac51ce2895c3940d9",
+    "pptx_sha256": "1c7cdedb4435df80ab74326ce2b2ef9e3e3c5aa7c75e4bc7f3e133c514ec9dd0"
+   },
+   {
+    "role": "complex",
+    "slide": 9,
+    "path": "render/slide09.png",
+    "sha256": "e097423b81cc49073ca5381f708a48c83d3b0bfdec40e60b7e30cf844cd3bea5",
+    "pptx_sha256": "1c7cdedb4435df80ab74326ce2b2ef9e3e3c5aa7c75e4bc7f3e133c514ec9dd0"
+   },
+   {
+    "role": "data",
+    "slide": 3,
+    "path": "render/slide03.png",
+    "sha256": "93953f3f5b828411dfaed8be064f8672820822c28dce5bdf8f2f1d5a3c803583",
+    "pptx_sha256": "1c7cdedb4435df80ab74326ce2b2ef9e3e3c5aa7c75e4bc7f3e133c514ec9dd0"
+   }
+  ],
+  "style_pick": "bespoke 交接工作台 for 电商业务讨论教学 · beat editorial_paper because native process and open work surfaces support participation · anti-pick avoided: neon robot AI cliché",
+  "build_shape": "solo — ten-page teaching narrative uses one coordinated build script to preserve reveal order",
+  "build_script": "/Users/keivn/Project/AI-Course/课程生产/第二阶段/综合大练习_客服通话转工单助手/07_项目启动课PPT_工单实景版_v1.1/build_deck.py",
+  "checkpoint": {
+   "mode": "approved",
+   "record": "用户指定采用第三张图片，沿用已批准视觉风格；作为第8页独立全图展示，来源随页保留。"
+  },
+  "interior_register": "深绿小节题、开放工作面、统一底部细线及页码",
+  "motif_generates": {
+   "background": "浅暖工作面承载讨论、深绿承载明确项目范围",
+   "markers": "顺序数字仅表示业务顺序，图标仅表示角色与交付类别",
+   "page": "第3页完整路径、第5页开放记录面、第7页范围窗口"
+  },
+  "density": "planned median about 40 CJK-word-equivalents, 0 over 70; process/scope diagrams on 3,7,9",
+  "material_probe": {
+   "png": "anchor_render/slide02.png",
+   "safe_version": "默认方案会用三个等宽步骤框；本页把选定工作段放大成深绿范围窗口，两端保留课堂产品的业务边界。"
+  },
+  "form_reach": {
+   "waived": "已检查组件目录并采用table、flow_chain、columns和connect_boxes。第3页蛇形业务路径、第5页未预填的记录工作面和第7页范围窗口需要本课专用几何；统一scorecard、hub或卡片组件会暗示评分、中心或标准字段，损害练习目标。"
+  }
+ },
+ "provenance": {
+  "claims": [
+   {
+    "id": "C1",
+    "claim": "从业务场景中寻找可验证的提效机会",
+    "source": "validation/source-brief.txt:2",
+    "verified": true,
+    "verdict": "CONFIRMED"
+   },
+   {
+    "id": "C2",
+    "claim": "售后处理需要同时理解客户、客服和接手人",
+    "source": "validation/source-brief.txt:3",
+    "verified": true,
+    "verdict": "CONFIRMED"
+   },
+   {
+    "id": "C3",
+    "claim": "理解整个业务过程才知道机会在哪里",
+    "source": "validation/source-brief.txt:4",
+    "verified": true,
+    "verdict": "CONFIRMED"
+   },
+   {
+    "id": "C4",
+    "claim": "用环节、工作、使用者和证据说具体问题",
+    "source": "validation/source-brief.txt:5",
+    "verified": true,
+    "verdict": "CONFIRMED"
+   },
+   {
+    "id": "C5",
+    "claim": "交接记录要让没有听过电话的人能够继续办",
+    "source": "validation/source-brief.txt:6",
+    "verified": true,
+    "verdict": "CONFIRMED"
+   },
+   {
+    "id": "C6",
+    "claim": "机会选择要兼顾价值、条件、首版、验证与错误接手",
+    "source": "validation/source-brief.txt:7",
+    "verified": true,
+    "verdict": "CONFIRMED"
+   },
+   {
+    "id": "C7",
+    "claim": "本次统一练习聚焦通话后的整理、核对与交接",
+    "source": "validation/source-brief.txt:8",
+    "verified": true,
+    "verdict": "CONFIRMED"
+   },
+   {
+    "id": "C8",
+    "claim": "本地产品须可核对、修正、确认、保存和再次查询",
+    "source": "validation/source-brief.txt:9",
+    "verified": true,
+    "verdict": "CONFIRMED"
+   },
+   {
+    "id": "C9",
+    "claim": "独立把JD整理成有原文依据的比较与归纳",
+    "source": "validation/source-brief.txt:10",
+    "verified": true,
+    "verdict": "CONFIRMED"
+   },
+   {
+    "id": "C10",
+    "claim": "先明确范围、提出方案并安排第一步验证",
+    "source": "validation/source-brief.txt:11",
+    "verified": true,
+    "verdict": "CONFIRMED"
+   },
+   {
+    "id": "C11",
+    "claim": "用户选定的第三张截图取自智齿官方帮助文档。",
+    "source": "https://help.zhichi.com/pages/c11783/",
+    "verdict": "CONFIRMED",
+    "primary_sources": [
+     "https://help.zhichi.com/pages/c11783/"
+    ]
+   }
+  ],
+  "waived": "本稿全部来自已批准的课堂设计和本地两项任务书，非网页研究材料，也不包含外部产品现状、市场数据或效果结论；逐项源文件与定位保留在content evidence中，因此不编造primary-source URL。"
+ },
+ "density": {
+  "planned_median": 40,
+  "planned_over70": 0
+ },
+ "critic": {
+  "verdict": "consent",
+  "reviews_seen": 1,
+  "blockers": 0,
+  "majors": 0,
+  "source": "/Users/keivn/Project/AI-Course/课程生产/第二阶段/综合大练习_客服通话转工单助手/07_项目启动课PPT_工单实景版_v1.1/critic-general.json",
+  "sha256": "ab315bdcfd76f56bea6d5007ccae68c644ab200d628c15e80349dde7224c570a",
+  "reviews": [
+   "/Users/keivn/Project/AI-Course/课程生产/第二阶段/综合大练习_客服通话转工单助手/07_项目启动课PPT_工单实景版_v1.1/critic-general.json"
+  ],
+  "recorded_by": "validate_review.py"
+ },
+ "render_selfcheck": {
+  "slides": [
+   {
+    "n": 1,
+    "verdict": "问题式深色封面，标题两行完整，正文与底部题名留有距离。"
+   },
+   {
+    "n": 2,
+    "verdict": "三方角色图标和说明齐整，中文无缺字。"
+   },
+   {
+    "n": 3,
+    "verdict": "八个业务节点完整，蛇形箭头顺序正确，未提前高亮项目。"
+   },
+   {
+    "n": 4,
+    "verdict": "左侧讨论指令和右侧四项追问均可读。"
+   },
+   {
+    "n": 5,
+    "verdict": "音频入口与开放记录面区分，未显示字段或参考答案。"
+   },
+   {
+    "n": 6,
+    "verdict": "五项比较标准表格完整，行文没有溢出。"
+   },
+   {
+    "n": 7,
+    "verdict": "范围窗口显示被选择的一段工作，两端边界明确。"
+   },
+   {
+    "n": 8,
+    "verdict": "新增工单截图整图嵌入，标题、源图和来源脚注互不覆盖，主要分栏可辨，页码08正确。前7页PNG与原版逐字节一致，后3页页码顺延。"
+   },
+   {
+    "n": 9,
+    "verdict": "材料、产品与交付三栏对齐，数字与要求完整。"
+   },
+   {
+    "n": 10,
+    "verdict": "JD三个业务任务及样本、原文约束可读。"
+   },
+   {
+    "n": 11,
+    "verdict": "三项启动行动与日期安排清晰，深色背景对比足够。"
+   }
+  ]
+ }
+}

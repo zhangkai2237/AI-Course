@@ -1,0 +1,57 @@
+{
+  "pairs": [
+    {
+      "a": "业务发散后收敛",
+      "b": "任务委托先行",
+      "matched_axes": [],
+      "too_similar": false,
+      "ask_overlap": 0.0,
+      "question_overlap": 0.0,
+      "objection_overlap": 0.0,
+      "a_opening": "context->problem->discussion",
+      "b_opening": "conclusion->scope->evidence"
+    },
+    {
+      "a": "业务发散后收敛",
+      "b": "录音体验开场",
+      "matched_axes": [],
+      "too_similar": false,
+      "ask_overlap": 0.0,
+      "question_overlap": 0.0,
+      "objection_overlap": 0.0,
+      "a_opening": "context->problem->discussion",
+      "b_opening": "case-study->experience->diagnosis"
+    },
+    {
+      "a": "任务委托先行",
+      "b": "录音体验开场",
+      "matched_axes": [],
+      "too_similar": false,
+      "ask_overlap": 0.03,
+      "question_overlap": 0.0,
+      "objection_overlap": 0.0,
+      "a_opening": "conclusion->scope->evidence",
+      "b_opening": "case-study->experience->diagnosis"
+    }
+  ],
+  "flagged": [],
+  "sketches": [],
+  "count": 3,
+  "no_ledger": false,
+  "unknown_roles": [
+    "context",
+    "discussion",
+    "experience",
+    "scope"
+  ],
+  "shapes": {
+    "业务发散后收敛": "scqa",
+    "任务委托先行": "recommendation-first",
+    "录音体验开场": "worked-example"
+  },
+  "evidence": {
+    "业务发散后收敛": 10,
+    "任务委托先行": 8,
+    "录音体验开场": 9
+  }
+}

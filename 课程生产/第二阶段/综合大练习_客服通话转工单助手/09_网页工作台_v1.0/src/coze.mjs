@@ -31,19 +31,25 @@ export async function uploadAndRun(file, config, client = new CozeAPI({
 
   // 3. 调用工作流，并将分次返回的内容拼接起来。
   // 此精简版约定：工作流仅由结束节点输出最终结果。
+  // 说明：官方 SDK 的 runs.stream() 会丢弃 Done 事件的 data（含 debug_url），
+  // 因此优先通过 client.post 流式读取原始 SSE 事件，以便在终端打印扣子调试日志链接。
   let output = '';
-  // stream 启动流式调用；for await 逐条等待 SDK 解析好的事件。
-  // event 是事件类型，data 是该事件携带的数据。
-  for await (const { event, data } of client.workflows.runs.stream(input)) {
+  const stream = typeof client.post === 'function'
+    ? await client.post('/v1/workflow/stream_run', input, true)
+    : client.workflows.runs.stream(input);
+  for await (const msg of stream) {
+    const event = msg.event;
+    let data = msg.data;
+    if (typeof data === 'string' && data.trim()) {
+      try { data = JSON.parse(data); } catch { /* 保留原始字符串 */ }
+    }
+    if (data?.debug_url) console.log('Coze 调试日志：', data.debug_url);
     // 工作流报错或等待额外输入时，停止执行，把错误交给后端显示。
     if (event === 'Error' || event === 'Interrupt') {
-      if (data?.debug_url) console.log('Coze 调试日志：', data.debug_url);
       throw new Error(data?.error_message || '工作流执行中断');
     }
     // Message 表示输出内容；+= 将本次文字接到之前的文字后面。
     if (event === 'Message') output += data.content;
-    // Done 表示执行结束，在终端打印扣子调试回放链接，方便查看逐节点日志。
-    if (event === 'Done' && data?.debug_url) console.log('Coze 调试日志：', data.debug_url);
   }
   // 没有收到内容时提示错误。
   if (!output) throw new Error('工作流没有返回数据');

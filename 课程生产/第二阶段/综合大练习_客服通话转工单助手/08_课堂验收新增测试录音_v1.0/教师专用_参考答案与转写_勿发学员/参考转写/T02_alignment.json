@@ -1,0 +1,125 @@
+{
+  "case_id": "T02",
+  "audio": "现场下发_纯音频_T01-T04/T02.wav",
+  "duration_sec": 122.738,
+  "reference_type": "神经语音合成脚本参考，非独立ASR转写；时间为轮次区间",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "voices": {
+    "客服": "zh-CN-XiaoxiaoNeural",
+    "客户": "zh-CN-YunxiNeural"
+  },
+  "segments": [
+    {
+      "turn": 1,
+      "speaker": "客服",
+      "text": "您好，简木生活客服，请问有什么可以帮您？",
+      "start": 0.25,
+      "end": 4.104,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 2,
+      "speaker": "客户",
+      "text": "你好，我刚收到你们家的水杯，杯盖死活拧不开啊，是不是卡死了？",
+      "start": 4.364,
+      "end": 9.59,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 3,
+      "speaker": "客服",
+      "text": "不好意思，我先帮您核对一下。您买的是按键杯零一，还是旋拧杯零二？订单号方便说一下吗？",
+      "start": 9.77,
+      "end": 18.098,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 4,
+      "speaker": "客户",
+      "text": "包装上写的是旋拧杯零二。订单号是练习单三零零八……哦不对，看串行了，那是上周买毛巾的，这个水杯是练习单三零零二。",
+      "start": 18.448,
+      "end": 28.586,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 5,
+      "speaker": "客服",
+      "text": "好的，确认是练习单三零零二，旋拧杯零二，买了一个对吧？",
+      "start": 28.796,
+      "end": 33.906,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 6,
+      "speaker": "客户",
+      "text": "对，就买了一个。我刚才看网上有人说侧面有个小锁扣，我找了半天也没找着啊，是不是得拿热水烫一下，或者用钳子夹着拧开？",
+      "start": 34.076,
+      "end": 44.085,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 7,
+      "speaker": "客服",
+      "text": "您千万别用钳子硬拧，也不要拿工具撬。您说的侧面锁扣是按键杯零一的结构，旋拧杯零二我们这边没有提供自助维修或强行开盖的操作说明，不能建议您用热水烫或者用工具。",
+      "start": 44.315,
+      "end": 60.069,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 8,
+      "speaker": "客户",
+      "text": "怪不得我找半天没有锁扣。那现在拧不开怎么办，要不我挂了电话拿家里的硅胶防滑垫再试着拧一下？",
+      "start": 60.289,
+      "end": 68.222,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 9,
+      "speaker": "客服",
+      "text": "您可以先别使蛮力，安全第一。如果正常手拧还是打不开，就停下来拍个短视频和照片，我这边已经帮您记下现象，转售后专员核查。",
+      "start": 68.592,
+      "end": 80.468,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 10,
+      "speaker": "客户",
+      "text": "行，那我现在还没试呢，不确定能不能拧开啊。千万别因为我说一会儿再试试，就直接给我关单结案了，万一打不开我还得找你们处理。",
+      "start": 80.708,
+      "end": 90.79,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 11,
+      "speaker": "客服",
+      "text": "明白，现在杯子还没打开，问题没有解决，肯定不会给您结案。我先按待核查登记，您试完如果打不开，把视频和照片补过来，我们再由售后跟进处理方案。",
+      "start": 90.97,
+      "end": 104.564,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 12,
+      "speaker": "客户",
+      "text": "那如果真打不开，能直接给我换个新的吗？",
+      "start": 104.814,
+      "end": 107.804,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 13,
+      "speaker": "客服",
+      "text": "能不能换货要等售后看过视频核实情况以后再定，我现在不能直接答应换货，但会把您的想法先记在工单里。",
+      "start": 108.014,
+      "end": 117.828,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 14,
+      "speaker": "客户",
+      "text": "好的，那我一会儿拿防滑垫试试，不行就拍视频发给你们。",
+      "start": 118.068,
+      "end": 122.518,
+      "reference_type": "synthesis_script_turn_alignment"
+    }
+  ]
+}

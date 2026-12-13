@@ -1,0 +1,157 @@
+{
+  "case_id": "T03",
+  "audio": "现场下发_纯音频_T01-T04/T03.wav",
+  "duration_sec": 139.88,
+  "reference_type": "神经语音合成脚本参考，非独立ASR转写；时间为轮次区间",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "voices": {
+    "客服": "zh-CN-XiaoxiaoNeural",
+    "客户": "zh-CN-YunxiNeural"
+  },
+  "segments": [
+    {
+      "turn": 1,
+      "speaker": "客服",
+      "text": "您好，简木生活客服，您说。",
+      "start": 0.25,
+      "end": 2.819,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 2,
+      "speaker": "客户",
+      "text": "喂，我那个木质餐具盒还没找到呢。昨天我就打过一次电话了，今天这是第二次联系你们了！",
+      "start": 3.079,
+      "end": 10.233,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 3,
+      "speaker": "客服",
+      "text": "实在抱歉让您重复联系。麻烦再提供一下订单号，我核对一下情况。",
+      "start": 10.413,
+      "end": 16.509,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 4,
+      "speaker": "客户",
+      "text": "订单是练习单三零零三，就买了一套木质餐具盒。物流上面写着前天就已经在小区驿站签收了。",
+      "start": 16.859,
+      "end": 24.66,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 5,
+      "speaker": "客服",
+      "text": "您去驿站问过了吗？有没有可能是放错货架或者家里人代取了？",
+      "start": 24.87,
+      "end": 30.58,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 6,
+      "speaker": "客户",
+      "text": "昨天就问过了，刚才下班又去翻了一遍，驿站老板查了入库记录，根本没我这个件，家里也没人拿。驿站让我找你们发货方查物流底单。",
+      "start": 30.75,
+      "end": 41.047,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 7,
+      "speaker": "客服",
+      "text": "好的，您这边确认没有收到货，驿站也反馈未找到。您手边有对应的快递单号吗？",
+      "start": 41.277,
+      "end": 48.43,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 8,
+      "speaker": "客户",
+      "text": "有，我念给你听啊，快递单号是。",
+      "start": 48.65,
+      "end": 51.572,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 9,
+      "speaker": "客户",
+      "text": "[信号中断，未听清的内容不可恢复]",
+      "start": 51.942,
+      "end": 53.442,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 10,
+      "speaker": "客服",
+      "text": "喂？喂？您刚才念快递单号那段信号断了，完全没听清。方便再报一遍吗？",
+      "start": 53.682,
+      "end": 61.362,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 11,
+      "speaker": "客户",
+      "text": "哎呀，我在地铁里信号差，手机马上也没电了，单号我也背不下来，等我出站充上电把物流页面截图发给你们吧。",
+      "start": 61.542,
+      "end": 69.257,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 12,
+      "speaker": "客服",
+      "text": "好的，快递单号没听清我先标记待补充，不会替您瞎填。因为您这是同一问题第二次联系还没解决，我这边给您升级到售后主管跟进，同时安排物流专员一起核查底单和签收去向。",
+      "start": 69.507,
+      "end": 85.595,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 13,
+      "speaker": "客户",
+      "text": "行，那你们查清楚啊，要是真寄丢了，优先给我补发一套；实在没法补发再给我退款。别拖着不管，总得给个准信吧？",
+      "start": 85.805,
+      "end": 95.524,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 14,
+      "speaker": "客服",
+      "text": "明白，您的诉求是先查包裹，确认丢失后再协商补发，实在不行再申请退款。现在还没查清，暂时不能定性为丢件，也不能直接答应补发或退款。",
+      "start": 95.764,
+      "end": 109.58,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 15,
+      "speaker": "客户",
+      "text": "那多久能给我回复啊？别又石沉大海。",
+      "start": 109.8,
+      "end": 112.921,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 16,
+      "speaker": "客服",
+      "text": "我提交主管和物流专员后，四十八小时内给您反馈核查进度。不过四十八小时是反馈进度的时间，不是保证四十八小时内一定找到或者补发到货。",
+      "start": 113.121,
+      "end": 126.303,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 17,
+      "speaker": "客户",
+      "text": "行吧，那你把第二次联系和还没收到货都写明白，我出站就把物流截图传过去。",
+      "start": 126.483,
+      "end": 132.635,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 18,
+      "speaker": "客服",
+      "text": "好的，已经完整记录，交售后主管统筹、物流专员核查，等您补发截图。",
+      "start": 132.935,
+      "end": 139.62,
+      "reference_type": "synthesis_script_turn_alignment"
+    }
+  ]
+}

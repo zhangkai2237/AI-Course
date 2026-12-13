@@ -1,0 +1,173 @@
+{
+  "case_id": "T01",
+  "audio": "现场下发_纯音频_T01-T04/T01.wav",
+  "duration_sec": 144.062,
+  "reference_type": "神经语音合成脚本参考，非独立ASR转写；时间为轮次区间",
+  "engine": "Microsoft Edge neural TTS via edge-tts",
+  "voices": {
+    "客服": "zh-CN-XiaoxiaoNeural",
+    "客户": "zh-CN-YunxiNeural"
+  },
+  "segments": [
+    {
+      "turn": 1,
+      "speaker": "客服",
+      "text": "您好，简木生活客服，请问有什么可以帮您？",
+      "start": 0.25,
+      "end": 4.104,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 2,
+      "speaker": "客户",
+      "text": "你好，我同一笔订单里两样东西都有问题，挺麻烦的，你帮我分开记一下吧。",
+      "start": 4.364,
+      "end": 10.363,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 3,
+      "speaker": "客服",
+      "text": "好的，您别急，先提供一下订单号，我把两件事分开记录清楚。",
+      "start": 10.543,
+      "end": 15.945,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 4,
+      "speaker": "客户",
+      "text": "订单是练习单三零零一。我买了一套一米八浅灰色的棉麻四件套，还有两个便携折叠衣架。",
+      "start": 16.295,
+      "end": 23.851,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 5,
+      "speaker": "客服",
+      "text": "嗯，练习单三零零一，一套四件套和两个折叠衣架。具体分别是什么情况呢？",
+      "start": 24.061,
+      "end": 31.326,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 6,
+      "speaker": "客户",
+      "text": "先说四件套吧，发错了，寄过来是一米五深蓝色的，尺寸和颜色都不对。我床是一米八的，根本套不上。",
+      "start": 31.496,
+      "end": 40.198,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 7,
+      "speaker": "客服",
+      "text": "明白了，您买的一米八浅灰，实际收到一米五深蓝。四件套这边您是想换货还是退款？",
+      "start": 40.428,
+      "end": 48.31,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 8,
+      "speaker": "客户",
+      "text": "四件套我要换成原来买的一米八浅灰，千万别直接给我退钱啊，我家里等着铺呢。",
+      "start": 48.53,
+      "end": 53.907,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 9,
+      "speaker": "客服",
+      "text": "好的，四件套按换回一米八浅灰记录，不按退款处理。那两个折叠衣架呢？",
+      "start": 54.277,
+      "end": 61.123,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 10,
+      "speaker": "客户",
+      "text": "衣架颜色型号倒是对的，但拆开看有一个卡扣已经掰断了，合不上；另一个好好的，能正常用。",
+      "start": 61.363,
+      "end": 69.179,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 11,
+      "speaker": "客服",
+      "text": "那就是两个衣架里有一个破损，另一个完好。衣架这边您希望怎么处理？",
+      "start": 69.359,
+      "end": 75.76,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 12,
+      "speaker": "客户",
+      "text": "好的那个我留着用，坏的这一个直接帮我退掉就行，不用再寄个新的折腾了。",
+      "start": 76.01,
+      "end": 81.397,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 13,
+      "speaker": "客服",
+      "text": "明白，四件套申请换货，折叠衣架申请单退破损的那一个。这两样的实物照片和包装标签您拍了吗？",
+      "start": 81.607,
+      "end": 91.177,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 14,
+      "speaker": "客户",
+      "text": "刚才拿手机拍好了，不过这会儿在外面，还没上传呢，晚上回家一起传。",
+      "start": 91.417,
+      "end": 96.587,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 15,
+      "speaker": "客服",
+      "text": "好的，照片先标记待补充。另外您还需要附一下订单截图，方便售后一起核实。",
+      "start": 96.807,
+      "end": 104.252,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 16,
+      "speaker": "客户",
+      "text": "对了，四件套寄回去的运费肯定是你们出吧？还有能不能保证两天内把新四件套送到？",
+      "start": 104.452,
+      "end": 111.388,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 17,
+      "speaker": "客服",
+      "text": "运费怎么承担、单个衣架怎么核算退款，以及库存和换货时效，都要等售后看完照片后确认，我现在不能直接答应免运费或者两天送到。",
+      "start": 111.568,
+      "end": 123.422,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 18,
+      "speaker": "客户",
+      "text": "行，那你把两件事分别写清楚，别给我弄成整单全退了，也别写成两个衣架全坏了。",
+      "start": 123.722,
+      "end": 130.437,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 19,
+      "speaker": "客服",
+      "text": "放心，已经分开记录了。四件套换货、衣架退坏的一个，等您补传照片和截图后转售后专员核查，目前都还没批准。",
+      "start": 130.697,
+      "end": 141.171,
+      "reference_type": "synthesis_script_turn_alignment"
+    },
+    {
+      "turn": 20,
+      "speaker": "客户",
+      "text": "好的，晚上我上传完再等消息。",
+      "start": 141.351,
+      "end": 143.712,
+      "reference_type": "synthesis_script_turn_alignment"
+    }
+  ]
+}

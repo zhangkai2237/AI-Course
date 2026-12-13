@@ -37,10 +37,13 @@ export async function uploadAndRun(file, config, client = new CozeAPI({
   for await (const { event, data } of client.workflows.runs.stream(input)) {
     // 工作流报错或等待额外输入时，停止执行，把错误交给后端显示。
     if (event === 'Error' || event === 'Interrupt') {
-      throw new Error(data.error_message || '工作流执行中断');
+      if (data?.debug_url) console.log('Coze 调试日志：', data.debug_url);
+      throw new Error(data?.error_message || '工作流执行中断');
     }
     // Message 表示输出内容；+= 将本次文字接到之前的文字后面。
     if (event === 'Message') output += data.content;
+    // Done 表示执行结束，在终端打印扣子调试回放链接，方便查看逐节点日志。
+    if (event === 'Done' && data?.debug_url) console.log('Coze 调试日志：', data.debug_url);
   }
   // 没有收到内容时提示错误。
   if (!output) throw new Error('工作流没有返回数据');
